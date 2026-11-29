@@ -1,0 +1,234 @@
+{
+  "generated_at": "2026-11-29T07:53:48.990492+00:00",
+  "date": "2026-11-29",
+  "total_items": 14,
+  "next_chunk": "archive/blog/daily/2026-11-28.json",
+  "items": [
+    {
+      "title": "Open Source AI Tools for Extracting URLs",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://github.com/OpenSourceAGI\">https://github.com/OpenSourceAGI</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685673\">https://news.ycombinator.com/item?id=50685673</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://github.com/OpenSourceAGI",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T07:05:02+00:00",
+      "published_ts": 1795935902,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Finish engineering \u2013 the half AI doesn't make cheap",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://roderick.dev/writing/2026-11-28-finish-engineering/\">https://roderick.dev/writing/2026-11-28-finish-engineering/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685347\">https://news.ycombinator.com/item?id=50685347</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+      "link": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T05:46:39+00:00",
+      "published_ts": 1795931199,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "summary": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\" So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills, plugins, subagents (that refreshes every 6 hours) and you can search in plain words (ex. \"help me test my app\") you click install, and thats it. It works with -Claude Code -Codex -Cursor -Copilot -Gemini -Claude desktop you never have to touch a json/toml ever again. What calyban can do (spoiler: alot ) - Saftey checks: everything (and I mean everything) gets checked before it even sees your agent, prompt injection, hidden text, download and run scripts, and credential theft along with ~250,000 known malicious npm and pypi packages. - Installing: You can install everything in the 12,300 catalog with 1 click, and also undo everything with one click and you configs go back exactly to how they were - its free - updates with one click, your apis carry over. - you can add capabilities to either 1 folder/project or the entire agent - sees what you already have installed so you don't download 2 of the same things - mirror (one of my favorite settings) with a couple clicks you can copy your entire claude code setup into cursor (or codex or what ever) - setups and environments: your red team and blue team and work codex never mix with each other. - nuke button that deletes any connection to the internet, still allowing you to use calybans core features. Calyban never goes online ever again. - feature to show what skills/mcps/plugins are being used most, your api equivalent costs and how much skills are saving you in tokens - literally so much more.... Free no accounts no trials no paid tiers runs locally on your machine no telemetry no analytics no user date right now only for windows and linux, mac is in testing. welcoming any and ALL feedback. https://calyban.com For the nerdy nerds: config edits are surgical: JSON/JSONC patched at the exact key so comments, key order and formatting survive; codex's TOML gets whole [mcp_servers.*] tables appended/removed without re-serializing the file. every install goes into a local ledger, every config is backed up before its first edit, and a failed update rolls back transactionally. catalog recipes can only launch an allowlisted runner (npx, uvx, bunx, pnpx, pipx, docker), connect over https, or copy files from github at a pinned commit SHA, never a moving branch. the safety check is a deterministic rule engine, not an LLM judging another LLM: findings are re-weighted by file role (instructions, hooks, code, docs, tests), review marks are bound to a SHA-256 of the checked files so one changed byte brings the flag back, typosquats are caught with damerau-levenshtein distance 1 after confusable-character folding, and malware signatures come from OpenSSF Malicious Packages OSV records (PEP 503 normalized, ETag cached, works offline). MCP tool descriptions are fingerprinted per server, so a rug pull (server changes its tools after you trusted it) gets flagged. renderer is sandboxed with context isolation behind one validated IPC method. it also ships its own MCP server (JSON-RPC 2.0 over stdio, read-only tools) so your agent can search for its own tools and ask you to approve the install. it's pattern matching, so someone determined can write around it. i'd rather say that than have you find out. the full rule list is at calyban.com/blog/what-calyban-safety-check-looks-for (my hopes is to make this into a better tool, privacy and saftey always coming first)",
+      "summary_html": "<p>few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\"<p>So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills, plugins, subagents (that refreshes every 6 hours) and you can search in plain words (ex. \"help me test my app\")<p>you click install, and thats it.<p>It works with<p>-Claude Code\n-Codex\n-Cursor\n-Copilot\n-Gemini \n-Claude desktop<p>you never have to touch a json/toml ever again.<p>What calyban can do (spoiler: <i>alot</i>)<p>- Saftey checks: everything (and I mean everything) gets checked before it even sees your agent, prompt injection, hidden text, download and run scripts, and credential theft along with ~250,000 known malicious npm and pypi packages.<p>- Installing: You can install everything in the 12,300 catalog with 1 click, and also undo everything with one click and you configs go back exactly to how they were<p>- its <i>free</i><p>- updates with one click, your apis carry over.<p>- you can add capabilities to either 1 folder/project or the entire agent<p>- sees what you already have installed so you don't download 2 of the same things<p>- mirror (one of my favorite settings) with a couple clicks you can copy your entire claude code setup into cursor (or codex or what ever)<p>- setups and environments: your red team and blue team and work codex never mix with each other.<p>- nuke button that deletes any connection to the internet, still allowing you to use calybans core features. Calyban never goes online ever again.<p>- feature  to show what skills/mcps/plugins are being used most, your api equivalent costs and how much skills are saving you in tokens<p>- literally so much more....<p>Free\nno accounts\nno trials\nno paid tiers\nruns locally on your machine\nno telemetry\nno analytics\nno user date<p>right now only for windows and linux, mac is in testing. welcoming any and ALL feedback.<p><a href=\"https://calyban.com\">https://calyban.com</a><p>For the nerdy nerds:<p>config edits are surgical: JSON/JSONC patched at the exact key so comments, key order and formatting survive; codex's TOML gets whole [mcp_servers.*] tables appended/removed without re-serializing the file. every install goes into a local ledger, every config is backed up before its first edit, and a failed update rolls back transactionally. catalog recipes can only launch an allowlisted runner (npx, uvx, bunx, pnpx, pipx, docker), connect over https, or copy files from github at a pinned commit SHA, never a moving branch. the safety check is a deterministic rule engine, not an LLM judging another LLM: findings are re-weighted by file role (instructions, hooks, code, docs, tests), review marks are bound to a SHA-256 of the checked files so one changed byte brings the flag back, typosquats are caught with damerau-levenshtein distance 1 after confusable-character folding, and malware signatures come from OpenSSF Malicious Packages OSV records (PEP 503 normalized, ETag cached, works offline). MCP tool descriptions are fingerprinted per server, so a rug pull (server changes its tools after you trusted it) gets flagged. renderer is sandboxed with context isolation behind one validated IPC method. it also ships its own MCP server (JSON-RPC 2.0 over stdio, read-only tools) so your agent can search for its own tools and ask you to approve the install.<p>it's pattern matching, so someone determined can write around it. i'd rather say that than have you find out. the full rule list is at calyban.com/blog/what-calyban-safety-check-looks-for<p>(my hopes is to make this into a better tool, privacy and saftey always coming first)</p>\n\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685265\">https://news.ycombinator.com/item?id=50685265</a></p>\n<p>Points: 2</p>\n<p># Comments: 2</p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p>",
+      "link": "https://calyban.com/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T05:27:07+00:00",
+      "published_ts": 1795930027,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1\">https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685253\">https://news.ycombinator.com/item?id=50685253</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T05:24:19+00:00",
+      "published_ts": 1795929859,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Evolving Profile \u2013 Local-First AI Memory OS for Claude Code and Codex",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://github.com/ccygod/evolving-profile\">https://github.com/ccygod/evolving-profile</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685191\">https://news.ycombinator.com/item?id=50685191</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://github.com/ccygod/evolving-profile",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T05:11:13+00:00",
+      "published_ts": 1795929073,
+      "smart_groups": [
+        "Coding & dev tools"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Human tutors beat AI at difficult maths teaching",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.bbc.com/news/articles/c6pw47q19kngo\">https://www.bbc.com/news/articles/c6pw47q19kngo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685165\">https://news.ycombinator.com/item?id=50685165</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+      "link": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T05:08:00+00:00",
+      "published_ts": 1795928880,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Beyond the AI Black Box (AnjouRan)",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001\">https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685152\">https://news.ycombinator.com/item?id=50685152</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T05:02:30+00:00",
+      "published_ts": 1795928550,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685113\">https://news.ycombinator.com/item?id=50685113</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T04:54:01+00:00",
+      "published_ts": 1795928041,
+      "smart_groups": [
+        "Vision, audio & video"
+      ],
+      "curated": false,
+      "story_id": "8958bdf616d1",
+      "story_size": 2
+    },
+    {
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "summary": "I just ran into this when I posted a \"Show HN\" and tried replying to some comments. I was using AI to help me draft replies, and dang let me know that this is completely banned on HN. If your post or comment gets classified as genai then your comment is killed immediately and no-one can see it. He shared the tip that they send to users about this: Write any text that you post to HN by hand. Don't use an LLM to generate any of it (not even a tiny bit, including to edit or spruce it up). Reason: the community is super fussy about this right now, and LLM language has a certain quality that is generating quite some backlash when it appears on HN itself. This is a big dividing line at present! See: https://news.ycombinator.com/newsguidelines.html#genai I didn't realize it was so strict, so I just thought I would let everyone know! (Even if many people are already aware of this.) P.S. No AI was used at all during the writing of this post. It actually feels a bit strange to write everything by hand again",
+      "summary_html": "<p>I just ran into this when I posted a \"Show HN\" and tried replying to some comments. I was using AI to help me draft replies, and dang let me know that this is completely banned on HN. If your post or comment gets classified as genai then your comment is killed immediately and no-one can see it.<p>He shared the tip that they send to users about this:<p>Write any text that you post to HN by hand. Don't use an LLM to generate any of it (not even a tiny bit, including to edit or spruce it up). Reason: the community is super fussy about this right now, and LLM language has a certain quality that is generating quite some backlash when it appears on HN itself. This is a big dividing line at present!<p>See: https://news.ycombinator.com/newsguidelines.html#genai<p>I didn't realize it was so strict, so I just thought I would let everyone know! (Even if many people are already aware of this.)<p>P.S. No AI was used at all during the writing of this post. It actually feels a bit strange to write everything by hand again</p>\n\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685061\">https://news.ycombinator.com/item?id=50685061</a></p>\n<p>Points: 18</p>\n<p># Comments: 25</p></p></p></p></p></p>",
+      "link": "https://news.ycombinator.com/item?id=50685061",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T04:43:45+00:00",
+      "published_ts": 1795927425,
+      "smart_groups": [
+        "Policy & government"
+      ],
+      "curated": false
+    },
+    {
+      "title": "FLEY AI Web Version",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://fleyaiweb.netlify.app/\">https://fleyaiweb.netlify.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685047\">https://news.ycombinator.com/item?id=50685047</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+      "link": "https://fleyaiweb.netlify.app/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T04:40:11+00:00",
+      "published_ts": 1795927211,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main\">https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685014\">https://news.ycombinator.com/item?id=50685014</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T04:31:31+00:00",
+      "published_ts": 1795926691,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html\">https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50684898\">https://news.ycombinator.com/item?id=50684898</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+      "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T04:05:39+00:00",
+      "published_ts": 1795925139,
+      "smart_groups": [
+        "Research & papers"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster\">https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50684534\">https://news.ycombinator.com/item?id=50684534</a></p>\n<p>Points: 23</p>\n<p># Comments: 7</p>",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T02:49:46+00:00",
+      "published_ts": 1795920586,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI bots wreak havoc with UK restaurant bookings",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse\">https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50684252\">https://news.ycombinator.com/item?id=50684252</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+      "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-11-29T01:59:35+00:00",
+      "published_ts": 1795917575,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    }
+  ]
+}
