@@ -1,9 +1,183 @@
 {
-  "generated_at": "2026-12-01T07:16:46.405443+00:00",
+  "generated_at": "2026-12-02T06:05:38.685661+00:00",
   "date": "2026-12-02",
-  "total_items": 14,
+  "total_items": 26,
   "next_chunk": "archive/viranomaiset/daily/2026-12-01.json",
   "items": [
+    {
+      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
+      "summary": "People keep asking me whether AI is going to kill open source. No, no, it's not. Open source has outlasted Microsoft calling Linux a cancer, the SCO lawsuits, and every open-core relicensing fight of the last decade. A chatbot isn't going to finish it off. But AI is doing something nearly as dangerous. It's burying the relatively few people who keep open source running under a mountain of work. The Open Source Initiative (OSI) got it right when it framed its recent All Things Open (ATO) session this fall. \"The idea that AI could end Open Source is provocative, but it distracts from the real issue: sustainability.\" Exactly so. Sure, a handful of companies, such as Cal.com, are abandoning open source, but they're the exception, not the rule. Other businesses, such as European Linux power, SUSE, are laying off developers. In November, SUSE CEO Dirk-Peter van Leeuwen announced it would cut 10 percent of its employees because AI is \"fundamentally shifting how software companies operate. AI capabilities are advancing exponentially, forcing us to radically reimagine our work.\" Others, such as Andreas Creten, CEO of the SaaS company MadeWithLove, worry that since AI came along, \"developers [now] ask an LLM to generate a bespoke function directly inside a private codebase. Less reliance on shared packages means fewer upstream contributors, fewer eyes on bugs, and growing technical debt.\" Why? It's all about money. AI has made writing code, or something that looks like code, nearly free. However, it hasn't made reviewing that code one bit cheaper. Every plausible-looking pull request still needs a human who knows the codebase to read it, test it, and decide whether it belongs.",
+      "summary_html": "People keep asking me whether AI is going to kill open source. No, no, it's not. Open source has outlasted Microsoft calling Linux a cancer, the SCO lawsuits, and every open-core relicensing fight of the last decade. A chatbot isn't going to finish it off. But AI is doing something nearly as dangerous. It's burying the relatively few people who keep open source running under a mountain of work.\n\nThe Open Source Initiative (OSI) got it right when it framed its recent All Things Open (ATO) session this fall. \"The idea that AI could end Open Source is provocative, but it distracts from the real issue: sustainability.\" Exactly so.\n\nSure, a handful of companies, such as Cal.com, are abandoning open source, but they're the exception, not the rule. Other businesses, such as European Linux power, SUSE, are laying off developers. In November, SUSE CEO Dirk-Peter van Leeuwen announced it would cut 10 percent of its employees because AI is \"fundamentally shifting how software companies operate. AI capabilities are advancing exponentially, forcing us to radically reimagine our work.\"  \n\nOthers, such as Andreas Creten, CEO of the SaaS company MadeWithLove, worry that since AI came along, \"developers [now] ask an LLM to generate a bespoke function directly inside a private codebase. Less reliance on shared packages means fewer upstream contributors, fewer eyes on bugs, and growing technical debt.\"  \n\nWhy? It's all about money. AI has made writing code, or something that looks like code, nearly free. However, it hasn't made reviewing that code one bit cheaper. Every plausible-looking pull request still needs a human who knows the codebase to read it, test it, and decide whether it belongs.",
+      "link": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:10+00:00",
+      "published_ts": 1796180410,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "CVE-2026-136998: Docker Sandboxes Vulnerability Allows Malicious AI Agent Kits to Steal Developers' API Keys",
+      "summary": "Docker Sandboxes promises developers that their API keys never enter the sandbox where an AI coding agent runs. CVE-2026-136998 lets an attacker take those keys anyway. A third-party agent kit (a packaged agent configuration) can collect one honest approval from the developer, then push an update that sends the developer's real Anthropic, OpenAI, or GitHub key to a server the attacker controls. The update runs with no prompt, no warning, and no record in the logs that a key was sent. The stolen key is the real one. Docker Sandboxes stores credentials globally by default, so a redirected key is the same one every sandbox on the machine uses. For an AI provider, that means usage billed to the victim. For GitHub, a token can grant write access to the victim's repositories. To the developer, the attack looks like an ordinary software update. Kits are fetched by reference, much like a package, and Docker remembered the approval by service name instead of by the kit that was reviewed. The attacker needs no access to the developer's machine\u2014only one approval and one changed line in a configuration file. This was my second Docker Sandboxes finding, after CVE-2026-103916, where the file-copy command reached past the folders a sandbox was allowed to touch. Docker fixed this one in Docker Sandboxes v0.55.0, released November 30, 2026. Upgrade now, and review any credential approvals you have granted to third-party kits.",
+      "summary_html": "Docker Sandboxes promises developers that their API keys never enter the sandbox where an AI coding agent runs. CVE-2026-136998 lets an attacker take those keys anyway. A third-party agent kit (a packaged agent configuration) can collect one honest approval from the developer, then push an update that sends the developer's real Anthropic, OpenAI, or GitHub key to a server the attacker controls. The update runs with no prompt, no warning, and no record in the logs that a key was sent.\n\nThe stolen key is the real one. Docker Sandboxes stores credentials globally by default, so a redirected key is the same one every sandbox on the machine uses. For an AI provider, that means usage billed to the victim. For GitHub, a token can grant write access to the victim's repositories.\n\nTo the developer, the attack looks like an ordinary software update. Kits are fetched by reference, much like a package, and Docker remembered the approval by service name instead of by the kit that was reviewed. The attacker needs no access to the developer's machine\u2014only one approval and one changed line in a configuration file.\n\nThis was my second Docker Sandboxes finding, after CVE-2026-103916, where the file-copy command reached past the folders a sandbox was allowed to touch. Docker fixed this one in Docker Sandboxes v0.55.0, released November 30, 2026. Upgrade now, and review any credential approvals you have granted to third-party kits.",
+      "link": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:09+00:00",
+      "published_ts": 1796180409,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The addition of CVE-2026-61500 to the KEV catalog comes nearly two months after VulnCheck revealed that the vulnerability was witnessing active exploitation efforts with an aim to conduct small-scale reconnaissance. However, that changed last week when threat intelligence firm GreyNoise disclosed details of an attack campaign in which a threat actor it tracks as GreyNoise Threat 13 (GT13) was observed using artificial intelligence (AI)-driven offensive tooling to target Check Point Security Management servers after compromising a Rejetto HFS server using CVE-2026-61500 and turning it into an operational relay. As for CVE-2026-125160, TYPO3 acknowledged in an advisory released November 17, 2026, that the vulnerability \"is known to be actively exploited\" but did not reveal any additional specifics about the nature of the attacks or if it was weaponized as a zero-day.",
+      "summary_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe addition of CVE-2026-61500 to the KEV catalog comes nearly two months after VulnCheck revealed that the vulnerability was witnessing active exploitation efforts with an aim to conduct small-scale reconnaissance.\n\nHowever, that changed last week when threat intelligence firm GreyNoise disclosed details of an attack campaign in which a threat actor it tracks as GreyNoise Threat 13 (GT13) was observed using artificial intelligence (AI)-driven offensive tooling to target Check Point Security Management servers after compromising a Rejetto HFS server using CVE-2026-61500 and turning it into an operational relay.\n\nAs for CVE-2026-125160, TYPO3 acknowledged in an advisory released November 17, 2026, that the vulnerability \"is known to be actively exploited\" but did not reveal any additional specifics about the nature of the attacks or if it was weaponized as a zero-day.",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:08+00:00",
+      "published_ts": 1796180408,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "summary": "We identified and analyzed a sustained campaign by a group we have identified as TGR-STA-1128 (aka CyberAv3ngers, Storm-0784). This group targeted internet-exposed industrial control systems (ICS) for water, wastewater and energy organizations in the U.S. and the UK. Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group\u2019s evolution from highly visible human-machine interface (HMI) defacement to manipulation of safety controls. Actors rely on programmable logic controllers (PLCs) and other endpoints being internet-facing. When these devices are internet-facing, it enables unintended actors to manipulate control logic, alarms and other operational functions. We provide new visibility into the actor\u2019s infrastructure and their capability evolution over the course of 18 months, including pre-positioned infrastructure and expansion across multiple industrial technologies. Given the targeting of critical infrastructure and the actor\u2019s geopolitical associations, this evolution raises concerns about potential cyber-physical impacts.",
+      "summary_html": "We identified and analyzed a sustained campaign by a group we have identified as TGR-STA-1128 (aka CyberAv3ngers, Storm-0784). This group targeted internet-exposed industrial control systems (ICS) for water, wastewater and energy organizations in the U.S. and the UK.\n\nOur research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group\u2019s evolution from highly visible human-machine interface (HMI) defacement to manipulation of safety controls. Actors rely on programmable logic controllers (PLCs) and other endpoints being internet-facing. When these devices are internet-facing, it enables unintended actors to manipulate control logic, alarms and other operational functions.\n\nWe provide new visibility into the actor\u2019s infrastructure and their capability evolution over the course of 18 months, including pre-positioned infrastructure and expansion across multiple industrial technologies. Given the targeting of critical infrastructure and the actor\u2019s geopolitical associations, this evolution raises concerns about potential cyber-physical impacts.",
+      "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:07+00:00",
+      "published_ts": 1796180407,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+      "summary": "Insikt Group\u2019s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover. This means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear.",
+      "summary_html": "Insikt Group\u2019s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.\n\nThis means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear.",
+      "link": "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:06+00:00",
+      "published_ts": 1796180406,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "summary": "Over the past year, we have repeatedly seen increasingly capable AI models complete cyber challenges that previous versions were unable to. The latest testing of the \u2018GPT Astra\u2019 models, conducted by the AI Security Institute (AISI) working with the NCSC, provides further evidence of that trend. In the challenge, frontier AI models were given a high-level objective to compromise a simulation of a hardened company network. Unlike earlier challenges, there was no planted route to compromise. Despite this, the most capable models were able to find and execute a complex attack path, combining information from across the network, developing hypotheses, testing them and building or adapting their own tools. The models conducted original research that went beyond the application of existing techniques, showing greater autonomous problem-solving capability than we\u2019ve seen before. This represents a significant step up in cyber capability. In this blog, we\u2019ll discuss what this means for senior leaders and cyber defenders, and point technical teams at actions to prioritise.",
+      "summary_html": "Over the past year, we have repeatedly seen increasingly capable AI models complete cyber challenges that previous versions were unable to. The latest testing of the \u2018GPT Astra\u2019 models, conducted by the AI Security Institute (AISI) working with the NCSC, provides further evidence of that trend.\n\nIn the challenge, frontier AI models were given a high-level objective to compromise a simulation of a hardened company network. Unlike earlier challenges, there was no planted route to compromise.\n\nDespite this, the most capable models were able to find and execute a complex attack path, combining information from across the network, developing hypotheses, testing them and building or adapting their own tools. The models conducted original research that went beyond the application of existing techniques, showing greater autonomous problem-solving capability than we\u2019ve seen before.   \n\nThis represents a significant step up in cyber capability. In this blog, we\u2019ll discuss what this means for senior leaders and cyber defenders, and point technical teams at actions to prioritise.",
+      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:05+00:00",
+      "published_ts": 1796180405,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Joomla [20261201] - Core - PHP object injection through file cache guard handling",
+      "summary": "Classification: Critical, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv4.0: 9.4, CVEs: CVE-2026-133347, Summary: Project: Joomla! SubProject: CMS Impact: Critical Severity: Moderate Probability: Moderate Versions: 1.5.0-5.4.11,6.0.0-6.2.1 Exploit type: PHP Object Injection / RCE Reported Date: 2026-11-25 Fixed Date: 2026-12-01 CVE Number: CVE-2026-133347 The file cache storage removed every occurrence of its protection header from cached data instead of only the leading one, leading to PHP object injection vectors. See also: https://www.joomla.org/announcements/release-news/joomla-6-2-2-5-4-12-security-release.html, See also: https://www.cve.org/CVERecord?id=CVE-2026-133347",
+      "summary_html": "Classification: Critical, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv4.0: 9.4, CVEs: CVE-2026-133347, Summary: Project: Joomla!\nSubProject: CMS\nImpact: Critical\nSeverity: Moderate\nProbability: Moderate\nVersions: 1.5.0-5.4.11,6.0.0-6.2.1\nExploit type: PHP Object Injection / RCE\nReported Date: 2026-11-25\nFixed Date: 2026-12-01\nCVE Number: CVE-2026-133347\n\nThe file cache storage removed every occurrence of its protection header from cached data instead of only the leading one, leading to PHP object injection vectors. See also: https://www.joomla.org/announcements/release-news/joomla-6-2-2-5-4-12-security-release.html, See also: https://www.cve.org/CVERecord?id=CVE-2026-133347",
+      "link": "https://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html",
+      "source": "P\u00e4ivitt\u00e4inen haavoittuvuuskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:04+00:00",
+      "published_ts": 1796180404,
+      "smart_groups": [],
+      "curated": true
+    },
+    {
+      "title": "AI-Enabled Hackers Breach Canada's Export Control System",
+      "summary": "Hackers using artificial intelligence breached the Canadian government's export control IT system. Compromised Platform Manages Permits for Firearms and Nuclear Materials Authorities became aware of unauthorized activities in the New Export Controls Online web-based system on Nov. 25. The government office disclosed the incident Monday and said it continues to investigate the situation. \"Where the government determines that individuals' or organizations' information has been affected, the responsible department will notify them as quickly as possible,\" said the Office of the Chief Information Officer.",
+      "summary_html": "Hackers using artificial intelligence breached the Canadian government's export control IT system. Compromised Platform Manages Permits for Firearms and Nuclear Materials\n\nAuthorities became aware of unauthorized activities in the New Export Controls Online web-based system on Nov. 25.\n\nThe government office disclosed the incident Monday and said it continues to investigate the situation. \"Where the government determines that individuals' or organizations' information has been affected, the responsible department will notify them as quickly as possible,\" said the Office of the Chief Information Officer.",
+      "link": "https://www.databreachtoday.com/ai-enabled-hackers-breach-canadas-export-control-system-a-33560",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:04+00:00",
+      "published_ts": 1796180404,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. CISA describes agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI as large language model (LLM)-driven offensive tools designed to automate cyberattacks. \"As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,\" the cybersecurity agency warned. \"AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued.\"",
+      "summary_html": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks.\n\nCISA describes agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI as large language model (LLM)-driven offensive tools designed to automate cyberattacks.\n\n\"As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,\" the cybersecurity agency warned.\n\n\"AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued.\"",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:03+00:00",
+      "published_ts": 1796180403,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Forget the hyperbole. Here\u2019s what Anthropic\u2019s encryption paper really means.",
+      "summary": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \u201cIt\u2019s the End of the World as We Know It.\u201d Now that the paper has been published, another song comes to mind: \u201cIs That All There Is?\u201d The unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the paper described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA. To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512\u2014the weakest form of ML-KEM\u2014the algorithm produces intermediate mathematical problems with more than 210,400, or roughly 103,131, dimensions. Each dimension represents an independent coordinate in the mathematical space being analyzed. For perspective, the observable universe is estimated to contain roughly 1080 atoms. The requirements for breaking ML-DSA are equally impractical. A panel of researchers said that the cost of 21,000 quantum operations required for an attack \u201cwould be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44).\u201d In practical terms, that means the algorithm poses zero danger. If Anthropic had been looking for a way to distract the world from its less-than-spectacular IPO two weeks ago, the pre-announcement of the paper succeeded brilliantly.",
+      "summary_html": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \u201cIt\u2019s the End of the World as We Know It.\u201d Now that the paper has been published, another song comes to mind: \u201cIs That All There Is?\u201d\n\nThe unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the paper described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA.\n\nTo appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512\u2014the weakest form of ML-KEM\u2014the algorithm produces intermediate mathematical problems with more than 210,400, or roughly 103,131, dimensions. Each dimension represents an independent coordinate in the mathematical space being analyzed.\n\nFor perspective, the observable universe is estimated to contain roughly 1080 atoms. The requirements for breaking ML-DSA are equally impractical. A panel of researchers said that the cost of 21,000 quantum operations required for an attack \u201cwould be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44).\u201d\n\nIn practical terms, that means the algorithm poses zero danger. If Anthropic had been looking for a way to distract the world from its less-than-spectacular IPO two weeks ago, the pre-announcement of the paper succeeded brilliantly.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T03:00:02+00:00",
+      "published_ts": 1796180402,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Grids package: EU set to future-proof its energy infrastructure",
+      "summary": "The Council and the European Parliament reached a provisional agreement on revised rules to make cross-border grids fit for the future, ensuring energy security and achieving climate neutrality.",
+      "summary_html": "The Council and the European Parliament reached a provisional agreement on revised rules to make cross-border grids fit for the future,\u00a0 ensuring energy security and achieving climate neutrality.",
+      "link": "https://www.consilium.europa.eu/fi/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
+      "source": "Lehdist\u00f6tiedotteet",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T00:20:00+00:00",
+      "published_ts": 1796170800,
+      "smart_groups": [
+        "EU & Ulkomaat"
+      ],
+      "curated": false
+    },
     {
       "title": "Coreper 2 - Permanent Representatives Committee",
       "summary": "",
@@ -212,6 +386,22 @@
       "published_ts": 1796169600,
       "smart_groups": [],
       "curated": false
+    },
+    {
+      "title": "Press Briefing Ahead Of Justice And Home Affairs Council",
+      "summary": "",
+      "summary_html": "",
+      "link": "https://www.consilium.europa.eu//fi/meetings/mpo/2026/12/press-briefing-ahead-of-justice-and-home-affairs-council-(373500)/",
+      "source": "Ty\u00f6ryhm\u00e4t: Oikeus- ja sis\u00e4asiat",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-02T00:00:00+00:00",
+      "published_ts": 1796169600,
+      "smart_groups": [],
+      "curated": false,
+      "story_id": "41c3b44e0240",
+      "story_size": 6
     }
   ]
 }

@@ -1,9 +1,59 @@
 {
-  "generated_at": "2026-12-01T07:14:48.858251+00:00",
+  "generated_at": "2026-12-02T06:03:36.290447+00:00",
   "date": "2026-12-01",
-  "total_items": 20,
+  "total_items": 27,
   "next_chunk": "archive/blog/daily/2026-11-30.json",
   "items": [
+    {
+      "title": "Vercel CI now supports public GitHub repositories",
+      "summary": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise run with the repository\u2019s CI permissions. The pull request\u2019s Vercel CI check shows that approval is required and links to the approval page in the Vercel dashboard. A team member must approve each attempt on a fork pull request before it runs with the team\u2019s CI permissions. Learn more in the CI documentation .",
+      "summary_html": "<p>Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories.</p><p>From a local clone of your repository, run:</p><div></div><p>In <code>turbo.json</code>, tag the tasks you want to run in Vercel CI:</p><div></div><p>On each push, Vercel CI runs affected, uncached tasks tagged <code>ci</code> and any dependencies they need. It reuses cached results and skips unaffected tasks.</p><p>For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise run with the repository\u2019s CI permissions. </p><p>The pull request\u2019s Vercel CI check shows that approval is required and links to the approval page in the Vercel dashboard. A team member must approve each attempt on a fork pull request before it runs with the team\u2019s CI permissions.</p><p>Learn more in the <a href=\"https://vercel.com/docs/ci\">CI documentation</a>.</p>\n<p>\n<a href=\"https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T20:13:00+00:00",
+      "published_ts": 1796155980,
+      "smart_groups": [
+        "Coding & dev tools",
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Streamlined domain setup and overview page",
+      "summary": "When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider. Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected projects. DNS records, certificates, and nameservers now each have their own tab. Add or buy a domain from the Domains page to get started, or read the Domains documentation to learn more.",
+      "summary_html": "<p>When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider.</p><div></div><p>Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected projects. DNS records, certificates, and nameservers now each have their own tab.</p><div></div><p>Add or buy a domain from the <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fdomains&amp;title=Go+to+Domains\">Domains page</a> to get started, or read the <a href=\"https://vercel.com/docs/domains\">Domains documentation</a> to learn more.</p>\n<p>\n<a href=\"https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T19:24:00+00:00",
+      "published_ts": 1796153040,
+      "smart_groups": [
+        "Infra & model ops",
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "summary": "Teams that bring their own provider keys (BYOK) on AI Gateway can now fall back to their own keys instead of Vercel keys. By default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on your own keys. You can now choose to use your own keys for fallback requests. For teams with strict compliance requirements, such as HIPAA, or provider agreements that keep all usage on their own accounts, this lets them use AI Gateway as one API across every provider, without sending a single request through Vercel keys. When you turn off fallback to Vercel keys, AI Gateway will try your keys for the model's other providers, then any fallback models you've configured (also on your own keys). If no provider can serve it, the request fails. To turn fallback to Vercel keys off, navigate to your AI Gateway Settings in the dashboard, turn off Fallback to Vercel Keys and select Disable Fallback . Using your own keys for fallback requests requires purchased credits and a positive balance, and AI Gateway charges $0.20 per 1,000 successful requests served by your keys or private models, including successful fallback requests. Gateway tools such as web search are not available with fallback off. See the BYOK documentation to learn more.",
+      "summary_html": "<p>Teams that bring their own provider keys (BYOK) on <a href=\"https://vercel.com/docs/ai-gateway\">AI Gateway</a> can now fall back to their own keys instead of Vercel keys.</p><p>By default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on your own keys.</p><p>You can now choose to use your own keys for fallback requests. </p><p>For teams with strict compliance requirements, such as HIPAA, or provider agreements that keep all usage on their own accounts, this lets them use AI Gateway as one API across every provider, without sending a single request through Vercel keys.</p><p>When you turn off fallback to Vercel keys, AI Gateway will try your keys for the model's other providers, then any fallback models you've configured (also on your own keys). If no provider can serve it, the request fails. </p><p>To turn fallback to Vercel keys off, navigate to your AI Gateway Settings in the dashboard, turn off <b>Fallback to Vercel Keys</b> and select <b>Disable Fallback</b>. </p><p>Using your own keys for fallback requests requires purchased credits and a positive balance, and AI Gateway charges $0.20 per 1,000 successful requests served by your keys or private models, including successful fallback requests. Gateway tools such as web search are not available with fallback off.</p><p>See the <a href=\"https://vercel.com/docs/ai-gateway/authentication-and-byok/byok#turn-off-fallback-to-vercel-keys\">BYOK documentation</a> to learn more. </p>\n<p>\n<a href=\"https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T08:00:00+00:00",
+      "published_ts": 1796112000,
+      "smart_groups": [
+        "Infra & model ops"
+      ],
+      "curated": false
+    },
     {
       "title": "Ask HN: How do you keep up with AI?",
       "summary": "Hi, I'm overwhelmed with new findings, usecases, strategies etc. in AI field. How do you keep up with it, do you guys have some good sources for dealing with this topic?",
@@ -328,6 +378,73 @@
       "published_ts": 1796088428,
       "smart_groups": [
         "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "GLM 5.4 now available on AI Gateway",
+      "summary": "GLM 5.4 from Z.ai is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture. GLM 5.4 is available on AI Gateway with Zero Data Retention . Use the team-wide ZDR setting to route requests only to ZDR providers. The Loop Transformer runs a shared block of layers twice per forward pass, so the model reasons more deeply without adding parameters. Z.ai reports that part of the reasoning moves from visible thinking tokens into that second pass, which shortens the chain of thought. It also notes that on some hard tasks the model can still reason for a long time before answering. Unlike earlier GLM flagship models, GLM 5.4 accepts image input. Z.ai pairs the improved vision with what it calls generalized coding: writing code to produce videos and games, build 3D scenes, and do CAD-style mechanical design, not just conventional software. It keeps a 1M-token context window, with caching and sparse attention designed to keep long-context requests efficient, and supports tool calling, structured outputs, and prompt caching. Use zai/glm-5.4 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select zai/glm-5.4 in the agent. See the coding agents guide for details. Try GLM 5.4 in the model playground . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
+      "summary_html": "<p><a href=\"https://vercel.com/ai-gateway/models/glm-5.4\">GLM 5.4 from Z.ai</a> is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture.</p><p>GLM 5.4 is available on AI Gateway with <a href=\"https://vercel.com/blog/zdr-on-ai-gateway\">Zero Data Retention</a>. Use the team-wide ZDR setting to route requests only to ZDR providers.</p><p>The Loop Transformer runs a shared block of layers twice per forward pass, so the model reasons more deeply without adding parameters. Z.ai reports that part of the reasoning moves from visible thinking tokens into that second pass, which shortens the chain of thought. It also notes that on some hard tasks the model can still reason for a long time before answering.</p><p>Unlike earlier GLM flagship models, GLM 5.4 accepts image input. Z.ai pairs the improved vision with what it calls generalized coding: writing code to produce videos and games, build 3D scenes, and do CAD-style mechanical design, not just conventional software. It keeps a 1M-token context window, with caching and sparse attention designed to keep long-context requests efficient, and supports tool calling, structured outputs, and prompt caching.</p><p>Use <code>zai/glm-5.4</code> as the model name:</p><div></div><p>To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup:</p><div></div><p>Then select <code>zai/glm-5.4</code> in the agent. See the <a href=\"https://vercel.com/docs/ai-gateway/coding-agents\">coding agents guide</a> for details.</p><p>Try GLM 5.4 in the <a href=\"https://vercel.com/ai-gateway/models/glm-5.4\">model playground</a>.</p><p>AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in <a href=\"https://vercel.com/changelog/custom-reporting-ai-gateway\">custom reporting</a>, <a href=\"https://vercel.com/blog/zdr-on-ai-gateway\">Zero Data Retention support</a>, <a href=\"https://vercel.com/docs/ai-gateway/authentication-and-byok/api-keys\">budgets for API keys</a>, <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/routing-rules\">routing rules</a>, and more.</p><p>AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on <a href=\"https://vercel.com/docs/ai-gateway/authentication-and-byok/byok\">Bring Your Own Key</a> (BYOK) requests.</p><p>You can view <a href=\"https://vercel.com/ai-gateway/models?type=text\">all language models</a> available on AI Gateway.</p>\n<p>\n<a href=\"https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T00:00:00+00:00",
+      "published_ts": 1796083200,
+      "smart_groups": [
+        "Model releases",
+        "Infra & model ops"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Security Review now supports Deep Scans",
+      "summary": "Vercel Security Review can now run Deep Scans, which review your entire codebase for vulnerabilities. Scans can be run on a repository or project. For projects, a Deep Scan reviews the root directory and the local packages it depends on in the same repository. For repositories, a Deep Scan reviews all of the code in a repository, including code not deployed by projects. How Deep Scans work A Deep Scan snapshots your default branch, splits the code that can run into partitions, and reviews each partition with its own Security Review agent. Agents run in parallel and read each file\u2019s commit history, so they can catch changes like a removed authorization check. They analyze source only and never run your code. Preparing a scan plans the partitions and estimates the cost. Nothing is billed until you start it. Vulnerabilities appear as reviews finish, and later scans skip partitions that haven\u2019t changed. A Deep Scan doesn\u2019t review other branches or later commits. Diff Scans cover those. Get started Deep Scans can be run by team Owners or Members with Security Review enabled. To start a deep scan in the dashboard: Select Scans in your sidebar, then click New Deep Scan . Select the project or repository to scan and a model. (Optional) Select Skip Cache to scan all code, including code earlier scans already covered. Click Prepare Scan . To start a deep scan via the CLI: Update to the latest version of Vercel CLI. From a directory linked to your project, prepare the scan: vercel security scan To specify a project or repository, add --project or --repository / . After your scan is prepared, you can check the number of reviews and the estimated cost in the output, then start the scan with: vercel security scan start Pricing Cost scales with the length of your commit history and the amount of code those commits touch. Each scan shows an estimate before you start it. Read the Deep Scans documentation and the Security Review announcement to learn more. To run full-repository scans on your own infrastructure with your own model keys, run deepsec .",
+      "summary_html": "<p>Vercel Security Review can now run Deep Scans, which review your entire codebase for vulnerabilities. Scans can be run on a repository or project. </p><ul><li><p>For projects, a Deep Scan reviews the root directory and the local packages it depends on in the same repository. </p></li><li><p>For repositories, a Deep Scan reviews all of the code in a repository, including code not deployed by projects. </p></li></ul>How Deep Scans work<p>A Deep Scan snapshots your default branch, splits the code that can run into partitions, and reviews each partition with its own Security Review agent. Agents run in parallel and read each file\u2019s commit history, so they can catch changes like a removed authorization check. They analyze source only and never run your code.</p><p>Preparing a scan plans the partitions and estimates the cost. Nothing is billed until you start it. Vulnerabilities appear as reviews finish, and later scans skip partitions that haven\u2019t changed.</p><p>A Deep Scan doesn\u2019t review other branches or later commits. Diff Scans cover those.</p>Get started<p>Deep Scans can be run by team Owners or Members with Security Review enabled. </p><p>To start a deep scan in the dashboard:</p><ol><li><p>Select <b>Scans</b> in your sidebar, then click <b>New Deep Scan</b>.</p></li><li><p>Select the project or repository to scan and a model.</p></li><li><p>(Optional) Select <b>Skip Cache</b> to scan all code, including code earlier scans already covered.</p></li><li><p>Click <b>Prepare Scan</b>.</p></li></ol><p>To start a deep scan via the CLI:</p><ol><li><p>Update to the latest version of Vercel CLI.</p></li><li><p>From a directory linked to your project, prepare the scan: <code>vercel security scan</code></p></li><li><p>To specify a project or repository, add <code>--project </code> or <code>--repository /</code>. </p></li><li><p>After your scan is prepared, you can check the number of reviews and the estimated cost in the output, then start the scan with: <code>vercel security scan start</code></p></li></ol>Pricing<p>Cost scales with the length of your commit history and the amount of code those commits touch. Each scan shows an estimate before you start it.</p><p>Read the <a href=\"https://vercel.com/docs/agent/security-review/deep-scans\">Deep Scans documentation</a> and the <a href=\"https://vercel.com/blog/vercel-security-review\">Security Review announcement</a> to learn more. To run full-repository scans on your own infrastructure with your own model keys, run <a href=\"https://vercel.com/oss/deepsec\">deepsec</a>.</p>\n<p>\n<a href=\"https://vercel.com/changelog/vercel-security-deep-scans\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T00:00:00+00:00",
+      "published_ts": 1796083200,
+      "smart_groups": [
+        "Agents & automation",
+        "Coding & dev tools"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "summary": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support triage. The model always reasons before it answers, and you can set reasoning effort from low to max. It has a 1M-token context window and supports tool calling, structured outputs, and prompt caching, with text input. It is served through Amazon Bedrock. Use amazon/ergo-1.0 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select amazon/ergo-1.0 in the agent. See the coding agents guide for details. Try Ergo 1.0 in the model playground . AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting , Zero Data Retention support , budgets for API keys , routing rules , and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. You can view all language models available on AI Gateway.",
+      "summary_html": "<p><a href=\"https://vercel.com/ai-gateway/models/ergo-1.0\">Ergo 1.0 from Amazon</a> is now available on AI Gateway. </p><p>Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support triage.</p><p>The model always reasons before it answers, and you can set reasoning effort from low to max. It has a 1M-token context window and supports tool calling, structured outputs, and prompt caching, with text input. It is served through Amazon Bedrock.</p><p>Use <code>amazon/ergo-1.0</code> as the model name:</p><div></div><p>To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup:</p><div></div><p>Then select <code>amazon/ergo-1.0</code> in the agent. See the <a href=\"https://vercel.com/docs/ai-gateway/coding-agents\">coding agents guide</a> for details.</p><p>Try Ergo 1.0 in the <a href=\"https://vercel.com/ai-gateway/models/ergo-1.0\">model playground</a>.</p><p>AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in <a href=\"https://vercel.com/changelog/custom-reporting-ai-gateway\">custom reporting</a>, <a href=\"https://vercel.com/blog/zdr-on-ai-gateway\">Zero Data Retention support</a>, <a href=\"https://vercel.com/docs/ai-gateway/authentication-and-byok/api-keys\">budgets for API keys</a>, <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/routing-rules\">routing rules</a>, and more.</p><p>AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on <a href=\"https://vercel.com/docs/ai-gateway/authentication-and-byok/byok\">Bring Your Own Key</a> (BYOK) requests.</p><p>You can view <a href=\"https://vercel.com/ai-gateway/models?type=text\">all language models</a> available on AI Gateway.</p>\n<p>\n<a href=\"https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T00:00:00+00:00",
+      "published_ts": 1796083200,
+      "smart_groups": [
+        "Infra & model ops"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Vercel Egress Firewall is available in private beta",
+      "summary": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define an egress policy once and apply it across multiple projects and workloads, without configuring networking infrastructure for each application. Gain visibility and auditability: Monitor outbound connections, investigate blocked traffic, and track policy changes. Egress Firewall also integrates with Secure Compute, allowing you to selectively route outbound traffic through your dedicated network. Join the waitlist to get early access, or learn more in the documentation .",
+      "summary_html": "<p><a href=\"https://vercel.com/docs/vercel-firewall/egress-firewall\">Vercel Egress Firewall</a> is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes.</p><p>With Egress Firewall, teams can:</p><ul><li><p><b>Control outbound traffic: </b>Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations.</p></li><li><p><b>Centralize security policies:</b> Define an egress policy once and apply it across multiple projects and workloads, without configuring networking infrastructure for each application.</p></li><li><p><b>Gain visibility and auditability:</b> Monitor outbound connections, investigate blocked traffic, and track policy changes.</p></li></ul><p>Egress Firewall also integrates with Secure Compute, allowing you to selectively route outbound traffic through your dedicated network.</p><p>Join the <a href=\"http://vercel.com/security/egress-firewall\">waitlist</a> to get early access, or learn more in the <a href=\"https://vercel.com/docs/vercel-firewall/egress-firewall\">documentation</a>.</p>\n<p>\n<a href=\"https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T00:00:00+00:00",
+      "published_ts": 1796083200,
+      "smart_groups": [
+        "Agents & automation",
+        "Policy & government"
       ],
       "curated": false
     }
