@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T06:03:36.290447+00:00",
+  "generated_at": "2026-12-03T10:32:00.743410+00:00",
   "date": "2026-12-01",
-  "total_items": 27,
+  "total_items": 28,
   "next_chunk": "archive/blog/daily/2026-11-30.json",
   "items": [
     {
@@ -35,6 +35,22 @@
       "smart_groups": [
         "Infra & model ops",
         "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+      "summary": "Vercel MCP now supports Claude auto-connect via Claude-issued Enterprise-managed Authentication (EMA). Previously, Claude users were required to sign in and authenticate Vercel individually. Now an admin can connect Vercel once for an entire Claude organization, giving eligible members access to Vercel MCP automatically. How it works Once added, confirmed Vercel team members whose primary or verified secondary email matches their Claude account are connected to Vercel MCP automatically in Claude. Claude signs an identity assertion for each member, and Vercel exchanges it for a short-lived access token scoped to that member's Vercel role, project access, and the installed app's permissions. When a token expires, Claude requests a new one automatically without prompting the user to sign in again. Because Claude signs the assertion itself, you don't need an identity provider that supports Cross App Access. Teams already using Okta for Cross App Access can keep using it alongside Claude auto-connect, since a Vercel team can trust multiple issuers. Get started To give your Claude organization access to Vercel MCP: In Claude, go to Organization settings > Connectors and click Set up auto-connect next to Vercel. Under Identity source , select Claude-issued , then click Connect Vercel . Sign in to Vercel, select your Vercel team, and choose all projects or specific ones. Click Install . Back in Claude, click Run test , select Continue , choose which roles get the connector, and click Save . Vercel installs the Claude app and registers your Claude organization as a trusted issuer automatically\u2014no URLs or client IDs to copy. Claude auto-connect requires a Claude Team or Enterprise plan, a Claude admin, and a Vercel team owner (or member with settings and app-installation permissions). Read the Vercel MCP documentation to get started.",
+      "summary_html": "<p><a href=\"https://vercel.com/docs/agent-resources/vercel-mcp#enterprise-managed-authentication\">Vercel MCP</a> now supports <a href=\"https://vercel.com/docs/agent-resources/vercel-mcp#set-up-claude-auto-connect\">Claude auto-connect</a> via Claude-issued Enterprise-managed Authentication (EMA).</p><p>Previously, Claude users were required to sign in and authenticate Vercel individually. Now an admin can connect Vercel once for an entire Claude organization, giving eligible members access to Vercel MCP automatically.</p>How it works<p>Once added, confirmed Vercel team members whose primary or verified secondary email matches their Claude account are connected to Vercel MCP automatically in Claude.</p><p>Claude signs an identity assertion for each member, and Vercel exchanges it for a short-lived access token scoped to that member's Vercel role, project access, and the installed app's permissions. When a token expires, Claude requests a new one automatically without prompting the user to sign in again.</p><p>Because Claude signs the assertion itself, you don't need an identity provider that supports Cross App Access. Teams already using Okta for Cross App Access can keep using it alongside Claude auto-connect, since a Vercel team can trust multiple issuers.</p>Get started<p>To give your Claude organization access to Vercel MCP:</p><ol><li><p>In Claude, go to <b>Organization settings &gt; Connectors</b> and click <b>Set up auto-connect</b> next to Vercel.</p></li><li><p>Under <b>Identity source</b>, select <b>Claude-issued</b>, then click <b>Connect Vercel</b>.</p></li><li><p>Sign in to Vercel, select your Vercel team, and choose all projects or specific ones.</p></li><li><p>Click <b>Install</b>.</p></li><li><p>Back in Claude, click <b>Run test</b>, select <b>Continue</b>, choose which roles get the connector, and click <b>Save</b>.</p></li></ol><p>Vercel installs the Claude app and registers your Claude organization as a trusted issuer automatically\u2014no URLs or client IDs to copy.</p><p>Claude auto-connect requires a Claude Team or Enterprise plan, a Claude admin, and a Vercel team owner (or member with settings and app-installation permissions). Read the <a href=\"https://vercel.com/docs/agent-resources/vercel-mcp#enterprise-managed-authentication\">Vercel MCP documentation</a> to get started.</p>\n<p>\n<a href=\"https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-01T13:00:00+00:00",
+      "published_ts": 1796130000,
+      "smart_groups": [
+        "Agents & automation"
       ],
       "curated": false
     },
