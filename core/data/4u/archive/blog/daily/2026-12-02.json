@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T08:46:03.358206+00:00",
+  "generated_at": "2026-12-08T05:19:39.211107+00:00",
   "date": "2026-12-02",
-  "total_items": 26,
+  "total_items": 27,
   "next_chunk": "archive/blog/daily/2026-12-01.json",
   "items": [
     {
@@ -51,6 +51,23 @@
       "published_ts": 1796221719,
       "smart_groups": [
         "Agents & automation"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Monitor MCP servers in Vercel Observability",
+      "summary": "You can now monitor Model Context Protocol (MCP) servers in Vercel Observability . This is available in public beta on Hobby, Pro, and Enterprise plans. Previously, traffic to an MCP route such as /mcp appeared only as standard HTTP requests, where a response can return HTTP 200 even when a tool call fails. The new MCP tab in project Observability tracks tool call volume, failure reasons, P50/P75/P95 latency, and client usage, with links from every chart and table row to the matching traces. We use it to monitor Vercel MCP, which handles millions of tool calls a day. MCP Observability reads standard OpenTelemetry MCP SERVER spans with no Vercel-specific attributes required. On Vercel Functions, this works with mcp-handler 2.4.0 or later. Register OpenTelemetry in instrumentation.ts and add a sampling rule for your MCP route in Settings > Tracing: You can also filter and query MCP traffic from the Vercel CLI. Vercel automatically derives the vercel.rpc.duration_ms metric from your MCP spans for vercel metrics , and you can inspect individual spans with vercel traces search : MCP spans are billed as standard Vercel Tracing spans with no separate add-on or Observability Plus requirement, following your plan's trace retention (3 days on Hobby, 14 days on Pro and Enterprise). Read the MCP Observability documentation or open the MCP tab in your project dashboard to get started.",
+      "summary_html": "<p>You can now monitor Model Context Protocol (MCP) servers in <a href=\"https://vercel.com/docs/observability\">Vercel Observability</a>. This is available in public beta on Hobby, Pro, and Enterprise plans.</p><p>Previously, traffic to an MCP route such as <code>/mcp</code> appeared only as standard HTTP requests, where a response can return HTTP 200 even when a tool call fails. The new <b>MCP</b> tab in project <b>Observability</b> tracks tool call volume, failure reasons, P50/P75/P95 latency, and client usage, with links from every chart and table row to the matching traces. We use it to monitor Vercel MCP, which handles millions of tool calls a day.</p><div></div><p>MCP Observability reads standard OpenTelemetry MCP <code>SERVER</code> spans with no Vercel-specific attributes required. On Vercel Functions, this works with <code>mcp-handler</code> 2.4.0 or later. Register OpenTelemetry in <code>instrumentation.ts</code> and add a sampling rule for your MCP route in Settings &gt; Tracing:</p><div></div><p>You can also filter and query MCP traffic from the Vercel CLI. Vercel automatically derives the <code>vercel.rpc.duration_ms</code> metric from your MCP spans for <code>vercel metrics</code>, and you can inspect individual spans with <code>vercel traces search</code>:</p><div></div><p>MCP spans are billed as standard <a href=\"https://vercel.com/docs/tracing/configure-tracing#usage-and-pricing\">Vercel Tracing</a> spans with no separate add-on or Observability Plus requirement, following your plan's trace retention (3 days on Hobby, 14 days on Pro and Enterprise).</p><p>Read the <a href=\"https://vercel.com/docs/observability/mcp\">MCP Observability documentation</a> or open the <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%5Bproject%5D%2Fobservability%2Fmcp&amp;title=Open+MCP+Observability\">MCP tab</a> in your project dashboard to get started.</p>\n<p>\n<a href=\"https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-02T13:00:00+00:00",
+      "published_ts": 1796216400,
+      "smart_groups": [
+        "Agents & automation",
+        "Infra & model ops"
       ],
       "curated": false
     },
