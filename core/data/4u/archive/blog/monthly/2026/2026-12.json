@@ -1,5 +1,343 @@
 [
   {
+    "title": "Preview seed fixture (rolling)",
+    "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@327c5808c106 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.",
+    "summary_html": "<p>Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@327c5808c106 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d  --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.</p>",
+    "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
+    "source": "AutoGPT Releases - GitHub releases for AutoGPT",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T06:22:44+00:00",
+    "published_ts": 1797229364,
+    "smart_groups": [
+      "Agents & automation",
+      "Data & analytics"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://aslo.dev/\">https://aslo.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50886075\">https://news.ycombinator.com/item?id=50886075</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://aslo.dev/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T06:16:33+00:00",
+    "published_ts": 1797228993,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Show HN: AI Slop Machine, a satirical browser clicker game",
+    "summary": "AI Slop Machine is a short incremental game about growing a tiny AI lab from zero to the moon. After me it's youр turn to create slop clicking a prompt button and trying to create the best slop model... Sloppy! I wanted the game to be fun, sarcastic and interesting. Did I succeed? According to me and my friends who played it - yes, but the truth will come out when all the words against AI comes to light. This is my first browser incremental and I had a lot of fun putting it together. Any feedback is really appreciated!",
+    "summary_html": "<p>AI Slop Machine is a short incremental game about growing a tiny AI lab from zero to the moon.<p>After me it's youр turn to create slop clicking a prompt button and trying to create the best slop model... Sloppy!<p>I wanted the game to be fun, sarcastic and interesting. Did I succeed? According to me and my friends who played it - yes, but the truth will come out when all the words against AI comes to light.<p>This is my first browser incremental and I had a lot of fun putting it together.<p>Any feedback is really appreciated!</p>\n\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885757\">https://news.ycombinator.com/item?id=50885757</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p></p></p></p></p>",
+    "link": "https://ai-slop-machine.pages.dev/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T05:38:02+00:00",
+    "published_ts": 1797226682,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Batman's theme AI generated video is dope as hell",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=QtYaN5FlaOI\">https://www.youtube.com/watch?v=QtYaN5FlaOI</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885681\">https://news.ycombinator.com/item?id=50885681</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "link": "https://www.youtube.com/watch?v=QtYaN5FlaOI",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T05:26:29+00:00",
+    "published_ts": 1797225989,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Show HN: Planckstar Agents – memory for AI agents that you can open in 3D",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://agent.planckstar.com\">https://agent.planckstar.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885656\">https://news.ycombinator.com/item?id=50885656</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://agent.planckstar.com",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T05:23:39+00:00",
+    "published_ts": 1797225819,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Building a personal AI pipeline to translate comics",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://kana.haicon.moe/\">https://kana.haicon.moe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885452\">https://news.ycombinator.com/item?id=50885452</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "link": "https://kana.haicon.moe/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T04:58:43+00:00",
+    "published_ts": 1797224323,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "The pitfalls of autonomous AI scientists",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/\">https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885426\">https://news.ycombinator.com/item?id=50885426</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T04:54:56+00:00",
+    "published_ts": 1797224096,
+    "smart_groups": [
+      "Health & science"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Anthropic says 'we don't know how' AI models work",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo\">https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885355\">https://news.ycombinator.com/item?id=50885355</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T04:46:55+00:00",
+    "published_ts": 1797223615,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "AI Broke Cybersecurity – Can It Fix It? [video]",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=AwqbYqltMbI\">https://www.youtube.com/watch?v=AwqbYqltMbI</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884943\">https://news.ycombinator.com/item?id=50884943</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:53:18+00:00",
+    "published_ts": 1797220398,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "India's AI boom runs through a strand of glass",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand\">https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884869\">https://news.ycombinator.com/item?id=50884869</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:44:06+00:00",
+    "published_ts": 1797219846,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Foomsday – 11 months until AI improvement becomes a chain reaction",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://foomsday.com/\">https://foomsday.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884846\">https://news.ycombinator.com/item?id=50884846</a></p>\n<p>Points: 2</p>\n<p># Comments: 2</p>",
+    "link": "https://foomsday.com/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:41:52+00:00",
+    "published_ts": 1797219712,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "A Brief History of Modern AI Systems",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems\">https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884843\">https://news.ycombinator.com/item?id=50884843</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:41:06+00:00",
+    "published_ts": 1797219666,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Gsong.ai",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.gsong.ai/\">https://www.gsong.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884834\">https://news.ycombinator.com/item?id=50884834</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://www.gsong.ai/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:40:21+00:00",
+    "published_ts": 1797219621,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Openbrowser-AI solved all 48 levels of I'm Not a Robot Game UNDER 1 MINUTE",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://docs.openbrowser.me/blog/not-a-robot-speedrun\">https://docs.openbrowser.me/blog/not-a-robot-speedrun</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884766\">https://news.ycombinator.com/item?id=50884766</a></p>\n<p>Points: 2</p>\n<p># Comments: 2</p>",
+    "link": "https://docs.openbrowser.me/blog/not-a-robot-speedrun",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:29:33+00:00",
+    "published_ts": 1797218973,
+    "smart_groups": [
+      "Robotics & autonomy"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Show HN: Agentscm.ai – less agent rework and runner minutes for CI/CD",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://agentscm.ai/\">https://agentscm.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884737\">https://news.ycombinator.com/item?id=50884737</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "link": "https://agentscm.ai/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:26:16+00:00",
+    "published_ts": 1797218776,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Pure-Rust 3D modeling engine for AI agents",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://github.com/wrong-nebula/sculta\">https://github.com/wrong-nebula/sculta</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884637\">https://news.ycombinator.com/item?id=50884637</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://github.com/wrong-nebula/sculta",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:13:59+00:00",
+    "published_ts": 1797218039,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "AI Is Just Digital Plastic",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://hassanshaikley.com/digital-plastic/\">https://hassanshaikley.com/digital-plastic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884557\">https://news.ycombinator.com/item?id=50884557</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+    "link": "https://hassanshaikley.com/digital-plastic/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T03:04:46+00:00",
+    "published_ts": 1797217486,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Ask HN: What did you change your mind about AI in the last 12 months?",
+    "summary": "",
+    "summary_html": "<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884249\">https://news.ycombinator.com/item?id=50884249</a></p>\n<p>Points: 3</p>\n<p># Comments: 3</p>",
+    "link": "https://news.ycombinator.com/item?id=50884249",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T02:26:11+00:00",
+    "published_ts": 1797215171,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Kalanthyx – On-device AI IP for embedded chips and FPGAs",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://kalanthyx.ai/\">https://kalanthyx.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884245\">https://news.ycombinator.com/item?id=50884245</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "link": "https://kalanthyx.ai/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T02:25:38+00:00",
+    "published_ts": 1797215138,
+    "smart_groups": [
+      "Chips & hardware",
+      "Infra & model ops"
+    ],
+    "curated": false
+  },
+  {
+    "title": "AI OS running Qwen4-35B-A3B on a bootable flash disk",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://github.com/alesha-pro/llm.asm\">https://github.com/alesha-pro/llm.asm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884232\">https://news.ycombinator.com/item?id=50884232</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "link": "https://github.com/alesha-pro/llm.asm",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T02:24:18+00:00",
+    "published_ts": 1797215058,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Eventlex – Continuously verified telemetry ontology for SIEMs and AI",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://github.com/sahiljain443/eventlex\">https://github.com/sahiljain443/eventlex</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50884138\">https://news.ycombinator.com/item?id=50884138</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "link": "https://github.com/sahiljain443/eventlex",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-14T02:10:54+00:00",
+    "published_ts": 1797214254,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
     "title": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage",
     "summary": "",
     "summary_html": "<p>Article URL: <a href=\"https://twitter.com/theinformation/status/2131871749402755167\">https://twitter.com/theinformation/status/2131871749402755167</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876188\">https://news.ycombinator.com/item?id=50876188</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
@@ -319,23 +657,6 @@
     "published_ts": 1797146696,
     "smart_groups": [
       "Agents & automation"
-    ],
-    "curated": false
-  },
-  {
-    "title": "Preview seed fixture (rolling)",
-    "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@b0b7d66505d3 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.",
-    "summary_html": "<p>Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@b0b7d66505d3 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d  --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.</p>",
-    "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
-    "source": "AutoGPT Releases - GitHub releases for AutoGPT",
-    "feed_type": "blog",
-    "type": "media-tech-analysis",
-    "type_label": "Media & Tech Analysis",
-    "published": "2026-12-13T04:47:49+00:00",
-    "published_ts": 1797137269,
-    "smart_groups": [
-      "Agents & automation",
-      "Data & analytics"
     ],
     "curated": false
   },
