@@ -1,9 +1,73 @@
 {
-  "generated_at": "2026-12-14T06:44:16.965762+00:00",
+  "generated_at": "2026-12-15T05:32:27.274668+00:00",
   "date": "2026-12-14",
-  "total_items": 21,
+  "total_items": 26,
   "next_chunk": "archive/blog/daily/2026-12-13.json",
   "items": [
+    {
+      "title": "Vercel Agent can now clean up Vercel Flags",
+      "summary": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add --vercel-agent to have Vercel Agent open the pull request for you to review and merge. You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days. Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it reports why. Flags Cleanup Automation is in public beta on Pro and Enterprise plans and requires a connected GitHub repository and Vercel Agent. Cleanup runs are billed as Vercel Agent usage at standard rates , with no free allowance. Read the Flag Lifecycle and Cleanup documentation to get started.",
+      "summary_html": "<p><a href=\"https://vercel.com/docs/agent\">Vercel Agent</a> can now clean up rolled-out flags by opening a pull request that removes the flag from your code.</p><p>Run <code>vercel flags stale</code> to list stale flags with a reason for each. Then run <code>vercel flags cleanup</code> to check whether a flag is ready to remove, and add <code>--vercel-agent</code> to have Vercel Agent open the pull request for you to review and merge.</p><div></div><p>You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days.</p><div></div><p>Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it reports why.</p><p>Flags Cleanup Automation is in public beta on Pro and Enterprise plans and requires a connected GitHub repository and Vercel Agent. Cleanup runs are billed as <a href=\"https://vercel.com/docs/agent/pricing\">Vercel Agent usage at standard rates</a>, with no free allowance.</p><p>Read the <a href=\"https://vercel.com/docs/flags/vercel-flags/dashboard/flag-lifecycle\">Flag Lifecycle and Cleanup documentation</a> to get started.</p>\n<p>\n<a href=\"https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-14T17:18:00+00:00",
+      "published_ts": 1797268680,
+      "smart_groups": [
+        "Coding & dev tools",
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Vercel Terraform provider supports OIDC token exchange",
+      "summary": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token. To authenticate with OIDC, create a Vercel CLI OIDC policy that matches your workload and grants the permissions Terraform needs. Set team in the provider and pass the OIDC token with oidc_token or oidc_token_file_path . See the provider\u2019s OIDC documentation for setup details.",
+      "summary_html": "<p>You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the <a href=\"https://registry.terraform.io/providers/vercel/vercel/latest/docs\">Vercel Terraform provider</a> supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token.</p><p>To authenticate with OIDC, create a <a href=\"https://vercel.com/docs/cli/oidc\">Vercel CLI OIDC policy</a> that matches your workload and grants the permissions Terraform needs. Set <code>team</code> in the provider and pass the OIDC token with <code>oidc_token</code> or <code>oidc_token_file_path</code>.</p><p>See the <a href=\"https://registry.terraform.io/providers/vercel/vercel/latest/docs#authenticating-with-oidc\">provider\u2019s OIDC documentation</a> for setup details.</p>\n<p>\n<a href=\"https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-14T16:49:00+00:00",
+      "published_ts": 1797266940,
+      "smart_groups": [
+        "Policy & government",
+        "Work & society"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Test connections from Secure Compute networks",
+      "summary": "You can now run DNS resolution and TCP connection tests on your Secure Compute network directly from the Vercel dashboard. Previously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you start a test in the dashboard, Vercel runs it from each of the selected network's two private subnets. The subnets are in different Availability Zones, and you get a result from each. You can test a public host or a private service. For example, after peering your network with the VPC that hosts your database: DNS lookup: See which IPv4 and IPv6 addresses the database hostname resolves to from each subnet. TCP connection: See whether each subnet can open a connection to the database port on the IPv4 addresses tested. Read the Secure Compute connection testing documentation to get started.",
+      "summary_html": "<p>You can now run DNS resolution and TCP connection tests on your <a href=\"https://vercel.com/docs/networking/secure-compute\">Secure Compute</a> network directly from the Vercel dashboard.</p><p>Previously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you start a test in the dashboard, Vercel runs it from each of the selected network's two private subnets. The subnets are in different Availability Zones, and you get a result from each.</p><p>You can test a public host or a private service. For example, after peering your network with the VPC that hosts your database:</p><ul><li><p><b>DNS lookup:</b> See which IPv4 and IPv6 addresses the database hostname resolves to from each subnet.</p></li><li><p><b>TCP connection:</b> See whether each subnet can open a connection to the database port on the IPv4 addresses tested.</p></li></ul><p>Read the <a href=\"https://vercel.com/docs/networking/secure-compute#test-connections-from-a-secure-compute-network\">Secure Compute connection testing documentation</a> to get started.</p>\n<p>\n<a href=\"https://vercel.com/changelog/test-connections-from-secure-compute-networks\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-14T13:00:00+00:00",
+      "published_ts": 1797253200,
+      "smart_groups": [
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Builds now finish 8s faster at P99",
+      "summary": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects with larger build outputs see the biggest time savings. For Vercel\u2019s documentation site, for example, this reduced production build times by 1 minute 25 seconds. The improvement applies automatically across all plans. If your custom build scripts hardcode /vercel/path0 or /vercel/path1 , replace those references with paths relative to your project root. Learn more in the builds documentation .",
+      "summary_html": "<p>Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99.</p><p>We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects with larger build outputs see the biggest time savings. For Vercel\u2019s documentation site, for example, this reduced production build times by 1 minute 25 seconds.</p><p>The improvement applies automatically across all plans. If your custom build scripts hardcode <code>/vercel/path0</code> or <code>/vercel/path1</code>, replace those references with paths relative to your project root.</p><p>Learn more in the <a href=\"https://vercel.com/docs/builds\">builds documentation</a>.</p>\n<p>\n<a href=\"https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-14T07:00:00+00:00",
+      "published_ts": 1797231600,
+      "smart_groups": [],
+      "curated": false
+    },
     {
       "title": "Preview seed fixture (rolling)",
       "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@327c5808c106 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database \u2014 it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.",
@@ -131,7 +195,18 @@
       "smart_groups": [
         "Security & misuse"
       ],
-      "curated": false
+      "curated": false,
+      "story_id": "14b937b280ea",
+      "story_size": 2,
+      "story_primary": true,
+      "story_others": [
+        {
+          "source": "News on Artificial Intelligence and Machine Learning - The latest news on Artificial Intelligence and Machine Learning",
+          "title": "Anthropic CEO warns 'we don't know how' AI models work",
+          "link": "https://techxplore.com/news/2026-12-anthropic-ceo-dont-ai.html",
+          "published_ts": 1797241381
+        }
+      ]
     },
     {
       "title": "AI Broke Cybersecurity \u2013 Can It Fix It? [video]",
@@ -339,6 +414,23 @@
       "published_ts": 1797214254,
       "smart_groups": [
         "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+      "summary": "DeepSeek V4.1 Flash 1214 is now available on AI Gateway. The December 14 update improves coding, computer use, and multi-step agent workflows. The model supports parallel tool calls, allowing an agent to request several operations in one turn. Compared with Flash 1017, DeepSeek reports shorter end-to-end task times with similar output lengths. Computer use requires an agent harness, computer-control tools, and the appropriate permissions. Zero Data Retention is available through some providers. See the provider list for current support. Use deepseek/deepseek-v4.1-flash-1214 as the model name: To connect Claude Code, Codex, Cursor, or another supported coding agent to AI Gateway, run: Follow the setup instructions, then select deepseek/deepseek-v4.1-flash-1214 in the agent. See the coding agents guide for setup details. Try the model in the playground , or browse all language models .",
+      "summary_html": "<p><a href=\"https://vercel.com/ai-gateway/models/deepseek-v4.1-flash-1214\">DeepSeek V4.1 Flash 1214</a> is now available on AI Gateway. The December 14 update improves coding, computer use, and multi-step agent workflows.</p><p>The model supports parallel tool calls, allowing an agent to request several operations in one turn. Compared with Flash 1017, DeepSeek reports shorter end-to-end task times with similar output lengths. </p><p>Computer use requires an agent harness, computer-control tools, and the appropriate permissions.</p><p>Zero Data Retention is available through some providers. See the <a href=\"https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214#providers\">provider list</a> for current support.</p><p>Use <code>deepseek/deepseek-v4.1-flash-1214</code> as the model name: </p><div></div><p>To connect Claude Code, Codex, Cursor, or another supported coding agent to AI Gateway, run:</p><div></div><p>Follow the setup instructions, then select <code>deepseek/deepseek-v4.1-flash-1214</code> in the agent. See the <a href=\"https://vercel.com/docs/ai-gateway/coding-agents\">coding agents guide</a> for setup details.</p><p>Try the model in the <a href=\"https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214#playground\">playground</a>, or browse <a href=\"https://vercel.com/ai-gateway/models?type=text\">all language models</a>.</p>\n<p>\n<a href=\"https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-14T00:00:00+00:00",
+      "published_ts": 1797206400,
+      "smart_groups": [
+        "Model releases",
+        "Infra & model ops"
       ],
       "curated": false
     }
