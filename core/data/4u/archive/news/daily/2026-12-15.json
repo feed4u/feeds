@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T03:57:08.867197+00:00",
+  "generated_at": "2026-12-16T19:07:14.633988+00:00",
   "date": "2026-12-15",
-  "total_items": 962,
+  "total_items": 967,
   "next_chunk": "archive/news/daily/2026-12-14.json",
   "items": [
     {
@@ -712,6 +712,20 @@
       "smart_groups": [
         "Work & society"
       ],
+      "curated": false
+    },
+    {
+      "title": "Florida time zones; Florida, of course, is special",
+      "summary": "[",
+      "summary_html": "<!-- \n<div style=\"min-height: 30px;\">\n[social4i size=\"small\" align=\"align-left\"]\n</div>\n-->\n<div>\n[This article was first published on  <strong><a href=\"https://onlinecollegemathteacher.blogspot.com/2026/12/florida-time-zones-florida-of-course-is.html\"> Online College Math Teacher</a></strong>, and kindly contributed to <a href=\"https://www.r-bloggers.com/\">R-bloggers</a>].  (You can report issue about the content on this page <a href=\"https://www.r-bloggers.com/contact-us/\">here</a>)\nWant to share your content on R-bloggers?<a href=\"https://www.r-bloggers.com/add-your-blog/\"> click here</a> if you have a blog, or <a href=\"http://r-posts.com/\"> here</a> if you don't.\n</div>\n\n\u00a0\u00a0\u00a0\u00a0\u00a0\nWe have time zones because the Earth rotates 360 degrees every 24 hours (about 15 degrees per hour), while sunlight illuminates only one side of the Earth at a time. To keep morning, noon, and night occurring at roughly similar clock times, regions are grouped into time zones that typically differ by one hour. <p>\n\n\u00a0\u00a0\u00a0\u00a0\u00a0\nThe contiguous United States span about 60 degrees of longitude, and we have four major time zones (Eastern, Central, Mountain, and Pacific), spaced one hour apart. <p>\n  \n\u00a0\u00a0\u00a0\u00a0\u00a0  \nFlorida, of course, is special. <p>\n\n\u00a0\u00a0\u00a0\u00a0\u00a0 \nMany Floridians may not realize that the state spans two time zones, and one county is actually divided between them.  <p>\n \n\u00a0\u00a0\u00a0\u00a0\u00a0\nOf Florida\u2019s 67 counties, 57 are entirely in Eastern Time, 9 northwestern Florida Panhandle counties are entirely in Central Time, and Gulf County is divided between both. <p>\n<div><a href=\"https://i1.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJKuumvCCQL9lERmHl4UEwu1uJfZ1SIW_B2SooaFPp7OL3bO3TmUf1y968rX7cpub1TJ5pGxdHlHR-0tPENdk_pLAL_FRO3Stw6AUuJXmwd4d6opstIQapu6fmjTH-Xhv-au8gE0EXcvKtYAYRnjCDVkxPYtMQOQkAksv5V0J9O_-sYvUphaZRMC1xxyU/s754/florida1.png?ssl=1\"></a></div>\n\n\u00a0\u00a0\u00a0\u00a0\u00a0\nThe 9 Florida counties that are entirely in the Central Time Zone are:  Bay, Calhoun, Escambia, Holmes, Jackson, Okaloosa, Santa Rosa, Walton, and Washington.  For most of its course, the boundary between the Eastern and Central time zones follows the Apalachicola River. Eastern Time is sometimes informally called \u201cfast time,\u201d while Central Time is sometimes called \u201cslow time.\u201d  <p>\n<div><a href=\"https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaOYjyfXdzudiTlBmJ92WeJuzHFIVyiVpOIdz73xOe6I_3mxgl6C02wzzNtsb2K3XoIqqYhO18fnKSwrywKxnqIgx69isVbhUlHSAYEKJ6kKL0lScot8H732fiG4qdOa-fF_h64XtzgexGLvtkPaGA7Ic8TwxXuVo2SREnallktkrEiP9BxPHS-nZO_30/s868/florida2.png?ssl=1\"></a></div>\n\n\u00a0\u00a0\u00a0\u00a0\u00a0\nThe 2025 estimated Florida populations by time zone are:\n\n<pre>\nTime Zone  Population  Counties  \nEastern    22,272,317     57\nCentral     1,174,258      9\nSplit          15,943      1\nTotal      23,462,518     67\n</pre> \n\n\u00a0\u00a0\u00a0\u00a0\u00a0\nHere is an unusual piece of trivia: \nEvery year on the first Sunday in November, when Daylight Saving Time ends, the Florida counties on Central Time and most of Malheur County, Oregon, on Mountain Time display the same clock time for one hour.  <p>\n  \n\n\u00a0\u00a0\u00a0\u00a0\u00a0  \nThere are 14 states that are split between two time zones:  \nAlaska, Florida, Idaho, Indiana, Kansas, Kentucky, Michigan, Nebraska, Nevada, North Dakota, Oregon, South Dakota, Tennessee, Texas.\n (Some sources add Arizona because the Navajo Nation has a different observance.)\nBesides Florida, the following states have a county that is split between two time zones:  Idaho, Nebraska, Nevada, North Dakota, Oregon, South Dakota.  (Some sources exclude Nevada which is split by a single city rather than a full county.) <p>\n  \n\u00a0\u00a0\u00a0\u00a0\u00a0\nIn the United States, time zone boundaries are determined at the federal level by Congress and the U.S. Department of Transportation. States and counties cannot unilaterally change their time zones on their own.\nHowever, state law can exempt an entire state, or the portion of a state within a particular time zone, from observing Daylight Saving Time. <p>\n  \n\n\n\n\n\u00a0\u00a0\u00a0\u00a0\u00a0\nThe R packages sf and tigris make mapping and geographic analysis easy. Here is the R code:  \n\n  \n<pre>\n# FL pop:  https://www.census.gov/data/tables/time-series/demo/popest/2020s-counties-total.html\n\nlibrary(readxl)\nlibrary(tidyverse)\nlibrary(sf)   # manipulate, merge, and map boundaries\nlibrary(tigris)   # county boundaries\n\ncentral &lt;- c(\"Bay\", \"Calhoun\", \"Escambia\", \"Holmes\", \"Jackson\", \"Okaloosa\", \"Santa Rosa\", \"Walton\", \"Washington\")\n\ndf &lt;- read_excel(\"C:/Users/Jerry/Desktop/R_files/co-est2025-pop-12.xlsx\")\ncolnames(df)[1] &lt;- \"COUNTY\"\ncolnames(df)[8] &lt;- \"POP\"\ndf &lt;- df |&gt; \n  slice(-c(1:4, 72:77))    %&gt;% \n  select(-(2:7))  %&gt;%\n  mutate(across(1, ~ str_remove_all(.x, \"^\\\\.| County, Florida$\")))  %&gt;%\n  mutate(\n    TIMEZONE = case_when(\n      COUNTY %in% central ~ \"central\",\n      COUNTY == \"Gulf\" ~ \"split\",\n      .default = \"eastern\"\n    )\n  )\nhead(df)\ns &lt;- sum(df[[\"POP\"]], na.rm = TRUE)\ncat(\"Total Pop\", s, \"\\n\")\nwhich(is.na(df$POP))\n\ndf_sum &lt;- df %&gt;% group_by(TIMEZONE) %&gt;%\n  summarize(\n    TOTAL_POP = sum(POP, na.rm = TRUE),\n    Counties = n())\ncat(\"Summary by time zone:\\n\")\nprint(df_sum)\n\ndf &lt;- df[, c('COUNTY', 'TIMEZONE')]\nfl_counties &lt;- tigris::counties(state = \"FL\", cb = TRUE, class = \"sf\")   # county boundaries (returns an 'sf' object)\nfl_counties &lt;- fl_counties %&gt;% \n  rename(COUNTY = NAME) %&gt;%\n  select(COUNTY, geometry)\nhead(fl_counties)\n\nfl_mapped &lt;- fl_counties %&gt;%\n  left_join(df, by = \"COUNTY\")\n\nggplot(data = fl_mapped) +\n  geom_sf(aes(fill = TIMEZONE), color = \"white\", size = 0.2) +\n  scale_fill_manual(\n    values = c(\"central\" = \"#DE0100\", \"eastern\" = \"#56B4E9\", \"split\" = \"#AA3377\"), \n    na.value = \"grey90\", \n    name = \"Time Zone\"\n  ) +\n  theme_void() +\n  labs(\n    title = \"     Time zone map in Florida\"\n  ) +\n  theme(\n    plot.title = element_text(face = \"bold\", size = 13),\n    legend.position = c(0.05, 0.25),        # 5% from left, 25% from bottom\n    legend.justification = c(0, 0.25),         # Anchor bottom-left corner of legend box\n    legend.title = element_text(face = \"bold\", size = 13),\n    legend.text = element_text(face = \"bold\", size = 13)\n  )\n\n\npanhandle_10 &lt;- fl_mapped |&gt;\n  filter(TIMEZONE %in% c(\"central\", \"split\"))\n\ncb_10 &lt;- c(\n  \"#332288\", \"#88CCEE\", \"#44AA99\", \"#117733\", \"#999933\",\n  \"#DDCC77\", \"#CC6677\", \"#882255\", \"#AA4499\", \"#DDDDDD\"\n)\n\nggplot(panhandle_10) +\n  geom_sf(aes(fill = COUNTY), color = \"white\", linewidth = 0.4) +\n  geom_sf_text(\n    aes(label = paste0(COUNTY, \"\\n\")),\n    size = 3.7,\n    color = \"black\",\n    fontface = \"bold\",\n  ) +\n  scale_fill_manual(values = cb_10) +\n  labs(\n    title = \"          Florida Central &amp; Split Time Zone Counties\",\n    subtitle = \"          9 Central Time counties plus Gulf County (split)\"\n  ) + \n  theme_void() +\n  theme(\n    plot.title = element_text(face = \"bold\", size = 13),\n    plot.subtitle = element_text(face = \"bold\", size = 13),\n    legend.position = \"none\"\n  )\n\n</pre>\n<p>\nEnd\n</p></p></p></p></p></p></p></p></p></p>\n<div>\n<div>To <strong>leave a comment</strong> for the author, please follow the link and comment on their blog: <strong><a href=\"https://onlinecollegemathteacher.blogspot.com/2026/12/florida-time-zones-florida-of-course-is.html\"> Online College Math Teacher</a></strong>.</div>\n\n<a href=\"https://www.r-bloggers.com/\">R-bloggers.com</a> offers <strong><a href=\"https://feedburner.google.com/fb/a/mailverify?uri=RBloggers\">daily e-mail updates</a></strong> about <a href=\"https://www.r-project.org/\">R</a> news and tutorials about <a href=\"https://www.r-bloggers.com/how-to-learn-r-2/\">learning R</a> and many other topics. <a href=\"https://www.r-users.com/\">Click here if you're looking to post or find an R/data-science job</a>.\n\nWant to share your content on R-bloggers?<a href=\"https://www.r-bloggers.com/add-your-blog/\"> click here</a> if you have a blog, or <a href=\"http://r-posts.com/\"> here</a> if you don't.\n</div><strong>Continue reading</strong>: <a href=\"https://www.r-bloggers.com/2026/12/florida-time-zones-florida-of-course-is-special/\">Florida time zones; Florida, of course, is special</a>",
+      "link": "https://www.r-bloggers.com/2026/12/florida-time-zones-florida-of-course-is-special/",
+      "source": "R-bloggers - R news and tutorials contributed by hundreds of R bloggers",
+      "feed_type": "news",
+      "type": "data-science-mlops",
+      "type_label": "Data Science & MLOps",
+      "published": "2026-12-15T21:32:29+00:00",
+      "published_ts": 1797370349,
+      "smart_groups": [],
       "curated": false
     },
     {
@@ -2117,7 +2131,18 @@
       "smart_groups": [
         "Policy & government"
       ],
-      "curated": false
+      "curated": false,
+      "story_id": "31e470a463a1",
+      "story_size": 2,
+      "story_primary": true,
+      "story_others": [
+        {
+          "source": "Analytics India Magazine",
+          "title": "Trump 'Totally Rejects' Global AI Rules - He Wants to Deal With China Instead",
+          "link": "https://www.youtube.com/shorts/RCwhxek9o-I",
+          "published_ts": 1797429603
+        }
+      ]
     },
     {
       "title": "UK orders Meta to let rival AI agents on WhatsApp",
@@ -2136,7 +2161,7 @@
       ],
       "curated": false,
       "story_id": "237b07b6f59b",
-      "story_size": 5
+      "story_size": 7
     },
     {
       "title": "Imagine any character, and this tool can make it move",
@@ -2676,6 +2701,23 @@
       "curated": false
     },
     {
+      "title": "Anthropic CEO Amodei Spending More Time on AI Lab's Biology Work",
+      "summary": "Anthropic PBC Chief Executive Officer Dario Amodei has become \u201cvery involved\u201d in the company\u2019s efforts to make its artificial intelligence models more useful for biology research, according to co-founder Jack Clark, signaling these projects are becoming a key priority for the firm.Amodei now spends much of his time on Anthropic\u2019s nascent scientific work, sitting in on daily meetings with the team focusing on life sciences, Clark said during a media roundtable in London on Tuesday. Clark, Anthrop",
+      "summary_html": "Anthropic PBC Chief Executive Officer Dario Amodei\u00a0has become \u201cvery involved\u201d in the company\u2019s\u00a0efforts to make its artificial intelligence models more useful for biology research, according to co-founder Jack Clark, signaling these projects are becoming a key priority for the firm.Amodei now spends\u00a0much of his time on Anthropic\u2019s nascent scientific work, sitting in on daily meetings with the team focusing on life sciences, Clark said during a media roundtable in London on Tuesday. Clark, Anthrop",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
+      "source": "Bloomberg Technology - Bloomberg Technology",
+      "feed_type": "news",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-15T15:27:41+00:00",
+      "published_ts": 1797348461,
+      "smart_groups": [
+        "Business & funding",
+        "Health & science"
+      ],
+      "curated": false
+    },
+    {
       "title": "Self-learning AI worms: A hard-to-stop threat",
       "summary": "Large language models (LLMs) are becoming ever more powerful and autonomous. This also means the threat of cyberattacks is growing. An international research team used a hybrid computer worm to show how monitoring and kill switches can give a false sense of security and why stronger countermeasures are urgently needed. Phillip Rieger of the Institute of Information Security at Graz University of Technology (TU Graz) was one of the main contributors. The worm is a decentralized form of AI-based malware that can replicate, withstand disruptions and improve on its own.",
       "summary_html": "Large language models (LLMs) are becoming ever more powerful and autonomous. This also means the threat of cyberattacks is growing. An international research team used a hybrid computer worm to show how monitoring and kill switches can give a false sense of security and why stronger countermeasures are urgently needed. Phillip Rieger of the Institute of Information Security at Graz University of Technology (TU Graz) was one of the main contributors. The worm is a decentralized form of AI-based malware that can replicate, withstand disruptions and improve on its own.",
@@ -2739,7 +2781,18 @@
         "Chips & hardware",
         "Policy & government"
       ],
-      "curated": false
+      "curated": false,
+      "story_id": "809a3077f821",
+      "story_size": 2,
+      "story_primary": true,
+      "story_others": [
+        {
+          "source": "Silicon RepublicSilicon Republic - Silicon Republic is a leading source for technology, science and start-up news, information and resources for people who are passionate \u2026",
+          "title": "Nvidia reportedly halts more AI chip sales to China",
+          "link": "https://www.siliconrepublic.com/business/nvidia-reportedly-halts-more-ai-chip-sales-to-china",
+          "published_ts": 1797422795
+        }
+      ]
     },
     {
       "title": "Gradient Descent: The Mathematics That Teaches AI to Learn",
@@ -3495,6 +3548,22 @@
       "curated": false
     },
     {
+      "title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can\u2019t Tell You",
+      "summary": "Table 1 is the reading order for every outcome the monitor can produce, including the ones that aren't drift.",
+      "summary_html": "Table 1 is the reading order for every outcome the monitor can produce, including the ones that aren't drift.",
+      "link": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/",
+      "source": "Blog - Making developers awesome at machine learning",
+      "feed_type": "news",
+      "type": "general-news",
+      "type_label": "General News",
+      "published": "2026-12-15T13:00:00+00:00",
+      "published_ts": 1797339600,
+      "smart_groups": [
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
       "title": "Court documents reveal Meta's plans to buy and destroy millions of books to train AI",
       "summary": "Recently unsealed court documents acquired by 404 Media outline how Meta planned to push beyond Anthropic's previously reported practice of scanning and destroying books to train AI models. Rather than rely on the commercial scanning industry, Meta aimed to buy book suppliers outright and hire an \"army of contractors\" to... Read Entire Article",
       "summary_html": "<a href=\"https://www.techspot.com/news/114963-court-documents-reveal-meta-plans-buy-destroy-millions.html\"></a><br/>Recently unsealed court documents acquired by 404 Media outline how Meta planned to push beyond Anthropic's previously reported practice of scanning and destroying books to train AI models. Rather than rely on the commercial scanning industry, Meta aimed to buy book suppliers outright and hire an \"army of contractors\" to...<br/><br/><a href=\"https://www.techspot.com/news/114963-court-documents-reveal-meta-plans-buy-destroy-millions.html\">Read Entire Article</a><br/><br/>",
@@ -3510,7 +3579,7 @@
       ],
       "curated": false,
       "story_id": "69fc90d25d53",
-      "story_size": 3
+      "story_size": 4
     },
     {
       "title": "Cyber-attacks are on the rise: how are you adapting?",
@@ -3547,7 +3616,7 @@
       ],
       "curated": false,
       "story_id": "237b07b6f59b",
-      "story_size": 5
+      "story_size": 7
     },
     {
       "title": "India\u2019s Biggest Deep Tech Bets That Hit Roadblocks in 2026",
@@ -3584,7 +3653,7 @@
       ],
       "curated": false,
       "story_id": "237b07b6f59b",
-      "story_size": 5
+      "story_size": 7
     },
     {
       "title": "Apple\u2019s first \u2018Made in the USA\u2019 Mac minis ship next week",
@@ -3988,7 +4057,18 @@
       "published": "2026-12-15T11:01:57+00:00",
       "published_ts": 1797332517,
       "smart_groups": [],
-      "curated": false
+      "curated": false,
+      "story_id": "402977250815",
+      "story_size": 2,
+      "story_primary": true,
+      "story_others": [
+        {
+          "source": "Bloomberg Technology - Bloomberg Technology",
+          "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-plunges-50-from-high-on-huang-scrutiny-video",
+          "published_ts": 1797437723
+        }
+      ]
     },
     {
       "title": "Nvidia halts China shipment of export-compliant AI chips",
@@ -4036,7 +4116,7 @@
       ],
       "curated": false,
       "story_id": "237b07b6f59b",
-      "story_size": 5,
+      "story_size": 7,
       "story_primary": true,
       "story_others": [
         {
@@ -4062,6 +4142,18 @@
           "title": "UK orders Meta to let rival AI agents on WhatsApp",
           "link": "https://techxplore.com/news/2026-12-uk-meta-rival-ai-agents.html",
           "published_ts": 1797355208
+        },
+        {
+          "source": "Analytics India Magazine - Artificial Intelligence, Emerging Tech, Data Science",
+          "title": "Meta\u2019s Muse Arrives in India After WhatsApp Restricts Rival AI Agents",
+          "link": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents",
+          "published_ts": 1797400800
+        },
+        {
+          "source": "gHacks Technology News - The independent technology news blog",
+          "title": "Meta Must Let Rival AI Agents Back on WhatsApp in the UK, CMA Orders",
+          "link": "https://www.ghacks.net/2026/12/16/whatsapp-rival-ai-agents-cma-meta-order/",
+          "published_ts": 1797436629
         }
       ]
     },
@@ -4483,6 +4575,22 @@
       "type_label": "Media & Tech Analysis",
       "published": "2026-12-15T06:28:36+00:00",
       "published_ts": 1797316116,
+      "smart_groups": [
+        "Agents & automation"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Kea by Heard Labs",
+      "summary": "The platform for real-time conversational agents Discussion | Link",
+      "summary_html": "<p>\n            The platform for real-time conversational agents\n          </p>\n<p>\n<a href=\"https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1362430?app_id=339\">Link</a>\n</p>",
+      "link": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "source": "Product Hunt \u2014 The best new products, every day",
+      "feed_type": "news",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-15T06:21:12+00:00",
+      "published_ts": 1797315672,
       "smart_groups": [
         "Agents & automation"
       ],
@@ -15969,6 +16077,20 @@
         "Research & papers",
         "Data & analytics"
       ],
+      "curated": false
+    },
+    {
+      "title": "Making the Most of Your Outreachy Contribution Phase: Lessons from BugSigDB Interns",
+      "summary": "[",
+      "summary_html": "<!-- \n<div style=\"min-height: 30px;\">\n[social4i size=\"small\" align=\"align-left\"]\n</div>\n-->\n<div>\n[This article was first published on  <strong><a href=\"https://blog.bioconductor.org/posts/2026-12-15-outreachy/\"> Bioconductor community blog</a></strong>, and kindly contributed to <a href=\"https://www.r-bloggers.com/\">R-bloggers</a>].  (You can report issue about the content on this page <a href=\"https://www.r-bloggers.com/contact-us/\">here</a>)\nWant to share your content on R-bloggers?<a href=\"https://www.r-bloggers.com/add-your-blog/\"> click here</a> if you have a blog, or <a href=\"http://r-posts.com/\"> here</a> if you don't.\n</div>\n\nIntroduction\n<p>The complexity and diversity of microbiome research make it difficult to consolidate and evaluate existing knowledge. <a href=\"https://bugsigdb.org/\">BugSigDB</a> is an open-source, open-science platform built on MediaWiki, the same technology that powers Wikipedia. It records the key metadata and microbial signatures reported in published microbiome studies in a standardized way, so that findings can be compared across studies.</p>\n<p>BugSigDB is maintained by a global network of hundreds of curators. Among them are contributors and interns who joined the project through <a href=\"https://bioconductor.org/\">Bioconductor\u2019s</a> participation in <a href=\"https://www.outreachy.org/\">Outreachy</a>, a program that provides paid, remote internships in open source and open science to people who face systemic bias or are underrepresented in the tech industry. Outreachy pairs interns with mentors from participating projects, giving them hands-on experience while helping the projects grow. For BugSigDB, this strengthens both the quality of the curated data and the diversity of the community behind it.</p>\n<p>For applicants, the contribution phase is the first step into this community. Because the phase is demanding and many of its challenges are avoidable, we asked our past interns and current mentors to share what they wished they had known at the start. Their lessons, collected below, offer practical guidance for making the most of it.</p>\n\n\nUnderstanding the Outreachy Contribution Phase\n<p>By <a href=\"http://linkedin.com/in/chioma-onyido\">Chioma Oselu</a></p>\n<p>The <a href=\"https://www.outreachy.org/docs/applicant/#application-prep\">Outreachy contribution phase</a> is a four-week, hands-on period in which you learn by doing. You curate published studies for the Microbiome Study Curation Project (BugSigDB) and work within the Bioconductor community. Applicants curate papers, review one another\u2019s work and take part in discussions, while mentors observe how efficiently and consistently each person contributes, how they learn, how they take feedback and how they work with others.</p>\n<p>Every signature you curate becomes part of a public resource that researchers use to compare and analyze microbiome findings, so getting each detail right is essential. A good curator approaches each study with patience, precision and curiosity, and asks questions, especially when a paper reports complex metadata or data.</p>\n<p>Many contributors struggle with the same parts of this phase. In the following sections, we discuss:</p>\n<ol>\n<li><strong>Quality over quantity:</strong> reading one paper at a time, covering every section and curating it accurately</li>\n<li><strong>Collaboration:</strong> communicating clearly with your assigned curation partner and supporting fellow contributors</li>\n<li><strong>Peer review:</strong> giving precise and thoughtful reviews and seeking them for your work</li>\n<li><strong>Receiving and applying feedback:</strong> reading corrections closely and applying them precisely</li>\n<li><strong>Communication and community participation:</strong> joining discussions on Zulip and engaging respectfully</li>\n<li><strong>Time management and commitment:</strong> planning your contributions and keeping your workload realistic</li>\n</ol>\n\n\nQuality Over Quantity\n<p>By <a href=\"http://linkedin.com/in/this-is-peace-daniel\">Peace Daniel</a></p>\n<p>A common mistake contributors make is thinking that more is better. Not in this case. Open source and open science rely on collaboration and make knowledge, software and research transparent, free and accessible. The focus should be on producing accurate, high-quality contributions rather than accumulating numbers.</p>\n<p>BugSigDB mentors look at five key areas when reviewing a curated paper:</p>\n<ul>\n<li><strong>Study design:</strong> This part can be tricky, so read thoroughly, consult the <a href=\"https://bugsigdb.org/Help:Study_Design\">Study Design help page</a> and ask the community when unsure. Supplementary materials, methods and results often hold the clues you need.</li>\n<li><strong>Statistical methods:</strong> Pay attention to the statistical tests, <a href=\"https://peace-daniel.hashnode.dev/series-1-what-is-curatable\">data transformations</a>, sequencing details, multiple hypothesis testing (MHT), and significance thresholds, which can differ per comparison.</li>\n<li><strong>Total experiment count:</strong> Curate all significant <a href=\"https://bugsigdb.org/Curation_Policy#Experiment\">comparisons</a> from figures, tables and/or text without irrelevant experiments.</li>\n<li><strong>Signature entry and source:</strong> Record <a href=\"https://bugsigdb.org/Curation_Policy#Add_a_new_Signature\">signatures</a> correctly. Increased ones are enriched in group 1 (cases), decreased ones in group 0 (reference).</li>\n<li><strong>Use of NCBI Taxonomy Browser:</strong> Enter taxa carefully. Read the <a href=\"https://peace-daniel.hashnode.dev/series-5-resolving-taxa-in-bugsigdb\">blog</a> on resolving taxa, search on <a href=\"https://www.ncbi.nlm.nih.gov/datasets/taxonomy/browser/\">NCBI</a>, and google for alternative names.</li>\n</ul>\n\nWhat you should do\n<ul>\n<li>Study a reviewed curation and read the <a href=\"https://bugsigdb.org/Curation_Policy\">curation policy</a>.</li>\n<li>Download, read and highlight the paper.</li>\n<li>Note the statistical methods, figure or table sources, and expected taxa count per signature for each experiment.</li>\n<li>Enter each experiment carefully, rechecking the details.</li>\n<li>Compare your curation against each experiment and its signature count.</li>\n<li>Write down any doubts and ask the community in a concise way.</li>\n<li>Request peer review before submitting your work for mentor feedback.</li>\n</ul>\n\n\nWhat you should avoid\n<ul>\n<li>Don\u2019t rush. The contribution phase is not a test of speed.</li>\n<li>Don\u2019t record to BugSigDB before identifying and checking the relevant details.</li>\n<li>Don\u2019t assume what the authors have not stated.</li>\n<li>Don\u2019t curate multiple papers at once.</li>\n<li>Don\u2019t stay silent when in doubt.</li>\n</ul>\n\n\nWhy it matters\n<p>BugSigDB is only as useful as its data. One incorrectly entered taxon or reversed signature direction can mislead researchers. When your curations are careful, volunteer mentors spend less time on corrections and more time helping you improve.</p>\n\n\n\nCollaboration\n<p>By <a href=\"http://linkedin.com/in/kate-rasheed-87a02b1a3\">Kate Rasheed</a></p>\n<p>Are you familiar with the saying, \u201cTeamwork makes the dream work?\u201d</p>\n<p>This is what BugSigDB represents: a community working together to curate a standardized database of microbiome studies.</p>\n<p>A community is built through togetherness, not in isolation. This is collaboration, an essential value in BugSigDB. No one has perfect knowledge of curating or reviewing articles. When one person brings their knowledge and another brings theirs, together they build a wealth of knowledge.</p>\n<p>Having another pair of eyes review your study can reveal details that might otherwise be missed. When working with one or more contributors on a study, make an effort to communicate, share your findings and discuss uncertainties rather than working in isolation.</p>\n<p>As a past intern, I was privileged to collaborate with Aleru Divine, Mildred Anashie, Tosin Adeshile, among others. These amazing contributors opened my eyes to a deeper understanding of microbiomes.</p>\n<p>For example, I knew p-values were important, but I never understood what they represented until I reviewed a study curated by Aleru Divine. I came across p-values in exponential notation with negative exponents. I told the curator that the p-values were \u201cnegative\u201d, assuming that negative exponents meant negative p-values.</p>\n<p>Divine clarified why this was not the case (see the <a href=\"https://github.com/waldronlab/BugSigDBcuration/issues/476\">GitHub issue</a>). Upon further research, I discovered that a p-value, or probability value, falls between 0 and 1. This was a huge discovery for me as a non-science person. Collaboration made this happen!</p>\n<p>Collaboration does not make you appear unknowledgeable; it shows that you are a team player willing to work with others to achieve the community\u2019s goals.</p>\n<p>When you think of collaboration, think of a football pitch. Every player plays their role excellently while working with others to achieve the common goal of winning.</p>\n<p>Always remember that your goal should not be to outshine others but to shine where you are. Make efforts to contribute, both personally and collaboratively, towards the community\u2019s goals.</p>\n<p>As you collaborate, be ready to learn, communicate and accept corrections.</p>\n\n\nPeer Review: Giving Constructive and Effective Reviews\n<p>By <a href=\"http://linkedin.com/in/tosin-adeshile-b69767179\">Tosin Adeshile</a></p>\n<p>Peer review is an important part of the BugSigDB curation process. It allows contributors to examine one another\u2019s work, identify possible errors or inconsistencies, and improve the quality of curations before they are submitted for final review by mentors.</p>\n<p>Peer review is not about finding fault or proving that someone is wrong. It is an opportunity to learn from one another, share knowledge and develop a better understanding of the curation process. You do not have to be an expert or know everything before you can review another contributor\u2019s work. What matters is your willingness to read critically, pay attention to details and communicate your observations constructively. Your peer review work is recognized as a contribution and is assessed by mentors.</p>\n\nConducting peer reviews\n<ul>\n<li>When a contributor shares their article and BugSigDB curation on Zulip, take the time to examine the work and offer a review where possible.</li>\n<li>Read the article carefully and compare the reported findings with the information entered into BugSigDB. Pay attention to the study design, participant groups, comparisons, reported taxa, directions of change and associated metadata.</li>\n<li>Check that the curation is consistent with the current BugSigDB <a href=\"https://bugsigdb.org/Curation_Policy\">curation policy</a>, keeping in mind that guidelines may be updated over time.</li>\n<li>Be objective. Distinguish between what the article actually reports and what you might expect based on your existing knowledge.</li>\n<li>When pointing out possible errors, explain your reasoning and, where possible, refer to the relevant section of the article or curation policy.</li>\n<li>Be polite, clear and constructive. Ask questions when something is unclear rather than making assumptions about another contributor\u2019s decisions.</li>\n</ul>\n\n\nWhy it matters\n<p>Peer review promotes collaboration, knowledge sharing and accountability among contributors. It helps identify errors that might otherwise go unnoticed, encourages consistency in how studies are curated and provides opportunities to learn from different perspectives. Ultimately, effective peer review contributes to more accurate, reliable and consistent <a href=\"https://bugsigdb.org/\">BugSigDB</a> entries.</p>\n\n\n\nReceiving and Applying Feedback\n<p>By <a href=\"https://www.linkedin.com/in/firdaws-lamidi-840b57200/\">Firdaws Lamidi</a></p>\n<p>Receiving and applying feedback is an essential part of contributing to BugSigDB. Beyond the quality of your curations, how you communicate and respond to feedback matters. Mentors also take note of this.</p>\n\nWhat applicants should understand\n<p>Once the \u2018needs review\u2019 label is added to your GitHub issue, your curation is in the review queue, so be patient and avoid repeatedly requesting reviews or sending reminders.</p>\n\n\nWhat you should do\n<ul>\n<li>Read feedback carefully and cross-check suggested corrections against your curation, the original research paper and the BugSigDB <a href=\"https://bugsigdb.org/Curation_Policy\">curation policy</a>.</li>\n<li>If you are unsure about a correction, ask a peer or bring your questions to office hours.</li>\n<li>Implement confirmed corrections carefully, especially when adding or removing signatures, to avoid undoing previously correct work.</li>\n<li>Before requesting another review, revisit every comment to ensure all corrections have been addressed.</li>\n<li>It is okay to disagree with a mentor. However, explain your reasoning politely and support it with evidence.</li>\n</ul>\n\n\nWhat you should avoid\n<p>Do not argue, become defensive, communicate disrespectfully, ignore feedback or implement corrections blindly. Do not message mentors directly. Keeping all communication open and visible helps everyone learn from it.</p>\n\n\nWhy it matters\n<p>Your ability to accept constructive criticism, communicate respectfully and collaborate with mentors and peers is also assessed during the Outreachy selection process. Interactions on GitHub, Zulip and office hours demonstrate your approach to teamwork.</p>\n<p>Remember, the goal is not just to get your curations approved but to become a better, more independent curator and reliable team player.</p>\n\n\n\nCommunication and Community Participation\n<p>By <a href=\"http://linkedin.com/in/dorcas-omonigbehin-9616a0197\">Dorcas Omonigbehin</a></p>\n<p>The BugSigDB Outreachy contribution phase is not just about completing tasks. It is also an opportunity to learn, build relationships and become part of a community. How you communicate and interact with others is just as important as the contributions you make.</p>\n<p>Make good use of Zulip! Ask questions when you need clarification, but take time to read the documentation and previous discussions before asking. Engage with fellow contributors, share what you have learned and offer help where you can.</p>\n<p>Applicants may also find it useful to document their journey by sharing weekly achievements, challenges and lessons learned on LinkedIn or other social media platforms. This can be an opportunity to practice communicating scientific work to a wider audience. Be short and straight to the point, and when posting imagine that your reader might want to apply for the next Outreachy round.</p>\n<p>Be mindful of how you communicate. Treat fellow contributors and mentors with respect, even when you disagree or receive corrections. Remember that mentors are volunteers who dedicate their time to helping you learn.</p>\n<p>Also, avoid spreading yourself too thin by contributing to several Outreachy projects at once. You may end up being present everywhere but actively involved nowhere.</p>\n<p>Ultimately, meaningful community participation is about being consistent, respectful, willing to learn and genuinely interested in contributing beyond the goal of getting selected.</p>\n\n\nTime Management and Commitment\n<p>By <a href=\"http://linkedin.com/in/anne-mariesharp\">Anne-Marie Sharp</a></p>\n<p>The Outreachy contribution phase requires time, deliberate effort and consistency.</p>\n<p>It\u2019s important to understand that becoming proficient in curation takes practice. You cannot rush the learning process or expect to improve without investing time.</p>\n<p>It\u2019s useful to learn how to navigate the different platforms (Zulip, GitHub, BugSigDB website) across different devices (e.g.\u00a0phone, laptop, tablet) so that not having access to a particular device does not unnecessarily interrupt your participation. If convenient, turn on notifications so you don\u2019t miss important updates. Collaboration depends on contributors being available and dependable.</p>\n<p>Most importantly, remain consistent throughout the contribution phase. Plan your workload realistically and follow through on commitments. Do not start enthusiastically only to become inactive after the first week or two.</p>\n<p>And please be truthful in your interactions, your representations of your work and experience, and the information you provide about yourself. Do not attempt to mislead mentors or other contributors to gain an advantage during the contribution phase.</p>\n<p>The contribution phase is an opportunity to demonstrate your abilities and character, and dishonesty will undermine the trust required to work effectively within an open source community.</p>\n<p>Remember that consistent effort, improvement and a willingness to learn will take you further than occasional bursts of activity. Don\u2019t forget to rest well, too. It keeps your energy and focus steady over time.</p>\n\n\nGet Involved\n<p><strong>Want to learn more about the project, ask questions, or meet the community?</strong><br/>\nJoin the #bugsigdb channel in the Bioconductor Zulip workspace: <a href=\"https://chat.bioconductor.org/\">https://chat.bioconductor.org/</a>.</p>\n<p><strong>Ready to start curating?</strong><br/>\nThe BugSigDB Help pages will walk you through it: <a href=\"https://bugsigdb.org/Help:Contents\">https://bugsigdb.org/Help:Contents</a></p>\n<p>To see what past Outreachy interns accomplished with Bioconductor, visit the <a href=\"https://blog.bioconductor.org/index.html#category=Outreachy\">Bioconductor blog</a>.</p>\n<p>Thinking of applying for the May 2027 Outreachy round? Initial applications usually open in February, with the contribution period starting in March. Keep an eye on the <a href=\"https://www.outreachy.org/apply/\">Outreachy website</a> for confirmed dates. We hope to see you there!</p>\n\n<p>\n\u00a9 2026 Bioconductor. Content is published under <a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons CC-BY-4.0 License</a> for the text and <a href=\"https://opensource.org/licenses/BSD-3-Clause\">BSD 3-Clause License</a> for any code. | <a href=\"https://www.r-bloggers.com/\">R-Bloggers</a>\n</p>\n<div>\n<div>To <strong>leave a comment</strong> for the author, please follow the link and comment on their blog: <strong><a href=\"https://blog.bioconductor.org/posts/2026-12-15-outreachy/\"> Bioconductor community blog</a></strong>.</div>\n\n<a href=\"https://www.r-bloggers.com/\">R-bloggers.com</a> offers <strong><a href=\"https://feedburner.google.com/fb/a/mailverify?uri=RBloggers\">daily e-mail updates</a></strong> about <a href=\"https://www.r-project.org/\">R</a> news and tutorials about <a href=\"https://www.r-bloggers.com/how-to-learn-r-2/\">learning R</a> and many other topics. <a href=\"https://www.r-users.com/\">Click here if you're looking to post or find an R/data-science job</a>.\n\nWant to share your content on R-bloggers?<a href=\"https://www.r-bloggers.com/add-your-blog/\"> click here</a> if you have a blog, or <a href=\"http://r-posts.com/\"> here</a> if you don't.\n</div><strong>Continue reading</strong>: <a href=\"https://www.r-bloggers.com/2026/12/making-the-most-of-your-outreachy-contribution-phase-lessons-from-bugsigdb-interns/\">Making the Most of Your Outreachy Contribution Phase: Lessons from BugSigDB Interns</a>",
+      "link": "https://www.r-bloggers.com/2026/12/making-the-most-of-your-outreachy-contribution-phase-lessons-from-bugsigdb-interns/",
+      "source": "R-bloggers - R news and tutorials contributed by hundreds of R bloggers",
+      "feed_type": "news",
+      "type": "data-science-mlops",
+      "type_label": "Data Science & MLOps",
+      "published": "2026-12-15T00:00:00+00:00",
+      "published_ts": 1797292800,
+      "smart_groups": [],
       "curated": false
     }
   ]
