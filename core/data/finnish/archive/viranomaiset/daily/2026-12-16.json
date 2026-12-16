@@ -1,9 +1,239 @@
 {
-  "generated_at": "2026-12-15T05:34:15.000057+00:00",
+  "generated_at": "2026-12-16T03:59:03.432866+00:00",
   "date": "2026-12-16",
-  "total_items": 11,
+  "total_items": 27,
   "next_chunk": "archive/viranomaiset/daily/2026-12-15.json",
   "items": [
+    {
+      "title": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",
+      "summary": "When Microsoft patched NemesIIS (CVE-2026-142748) on December 8, attackers needed only hours to turn a single unauthenticated HTTP request into code execution on internet-facing IIS servers. Our earlier posts covered the vulnerability and how the Wiz Runtime Sensor blocks it. This post looks at what happened next: what attackers actually ran once they were in, and why for many servers patching is not enough. At thousands of compromised servers, attackers went after the ASP.NET machine keys, the secrets IIS uses to sign and encrypt ViewState. With those keys, an attacker can forge a ViewState payload the server trusts and regain code execution through a path the NemesIIS patch does not close, so a server whose keys were stolen stays exploitable until they are rotated. More broadly, on IIS any vulnerability that exposes web.config, machine.config or the keys in memory can become long-term remote code execution. We saw all of this without installing anything on the affected machines. Runtime agents only see the machines they are installed on, and in a mass-exploitation event the exposed servers are rarely all instrumented. Wiz's agentless scanner reads the disks of every cloud VM in the environment from the cloud side, and NemesIIS turned out to leave a precise, durable trace on disk. That combination let us measure exploitation across thousands of servers and read the attackers' commands, server by server, without deploying anything to them.",
+      "summary_html": "When Microsoft patched NemesIIS (CVE-2026-142748) on December 8, attackers needed only hours to turn a single unauthenticated HTTP request into code execution on internet-facing IIS servers. Our earlier posts covered the vulnerability and how the Wiz Runtime Sensor blocks it. This post looks at what happened next: what attackers actually ran once they were in, and why for many servers patching is not enough. \n\nAt thousands of compromised servers, attackers went after the ASP.NET machine keys, the secrets IIS uses to sign and encrypt ViewState. With those keys, an attacker can forge a ViewState payload the server trusts and regain code execution through a path the NemesIIS patch does not close, so a server whose keys were stolen stays exploitable until they are rotated. More broadly, on IIS any vulnerability that exposes web.config, machine.config or the keys in memory can become long-term remote code execution.\n\nWe saw all of this without installing anything on the affected machines. Runtime agents only see the machines they are installed on, and in a mass-exploitation event the exposed servers are rarely all instrumented. Wiz's agentless scanner reads the disks of every cloud VM in the environment from the cloud side, and NemesIIS turned out to leave a precise, durable trace on disk. That combination let us measure exploitation across thousands of servers and read the attackers' commands, server by server, without deploying anything to them.",
+      "link": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:12+00:00",
+      "published_ts": 1797390012,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw hinges on an attacker having access to the Citrix NetScaler SVM Management interface.",
+      "summary_html": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.\n\nSuccessful exploitation of the flaw hinges on an attacker having access to the Citrix NetScaler SVM Management interface.",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:11+00:00",
+      "published_ts": 1797390011,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking credentials, session cookies and one-time codes from corporate customers of the bank (\"autoatendimento.bb.com[.]br\"). The extensions were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7, 2026.",
+      "summary_html": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking credentials, session cookies and one-time codes from corporate customers of the bank (\"autoatendimento.bb.com[.]br\").\n\nThe extensions were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7, 2026.",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:10+00:00",
+      "published_ts": 1797390010,
+      "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "How AI Complicates Pattern-Based Detection",
+      "summary": "Traditional detections written for conventional hacking tools describe how that tool behaves: which steps it took, the order of operations, and the means by which it did so. Defenders call these tactics, techniques, and procedures (TTPs), and they are the standard way of describing how an attacker or malicious tool operates. While defenders rely on the predictability of traditional attack tools and human behaviors, as attack tools behave the same way every time and human attackers tend to repeat their habits, AI-driven (\"agentic\") attack tools may not be so predictable, even when the techniques themselves are familiar. During the October 2026 attacks on South Korean banks, TAG-217 used ARTEX to explore multiple targets and attack paths. The case also shows that broader capability does not imply careful execution: exposed files in TAG-217\u2019s infrastructure helped Insikt Group reconstruct its preparations. To help close that gap, Insikt Group ran repeated tests in a simulated environment to see whether an agentic offensive framework produces consistent patterns defenders can detect.",
+      "summary_html": "Traditional detections written for conventional hacking tools describe how that tool behaves: which steps it took, the order of operations, and the means by which it did so. Defenders call these tactics, techniques, and procedures (TTPs), and they are the standard way of describing how an attacker or malicious tool operates.\n\nWhile defenders rely on the predictability of traditional attack tools and human behaviors, as attack tools behave the same way every time and human attackers tend to repeat their habits, AI-driven (\"agentic\") attack tools may not be so predictable, even when the techniques themselves are familiar. During the October 2026 attacks on South Korean banks, TAG-217 used ARTEX to explore multiple targets and attack paths. The case also shows that broader capability does not imply careful execution: exposed files in TAG-217\u2019s infrastructure helped Insikt Group reconstruct its preparations.\n\nTo help close that gap, Insikt Group ran repeated tests in a simulated environment to see whether an agentic offensive framework produces consistent patterns defenders can detect.",
+      "link": "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:09+00:00",
+      "published_ts": 1797390009,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": false
+    },
+    {
+      "title": "CISA Releases 19 Industrial Control Systems Advisories",
+      "summary": "Classification: Critical, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 9.8, CVEs: CVE-2026-137897, CVE-2026-81572, CVE-2026-81576, CVE-2026-81573, CVE-2026-81574, CVE-2026-121004, CVE-2026-121005, CVE-2026-136161, CVE-2026-136162, CVE-2026-64978, CVE-2026-64979, CVE-2026-133110, CVE-2026-135681, CVE-2026-136204, CVE-2026-121879, CVE-2026-98432, CVE-2026-101197, CVE-2026-101198, CVE-2026-114938, CVE-2026-33859 (+16 other associated CVEs), Summary: CISA released nine Industrial Control Systems (ICS) Advisories. These advisories provide timely information about current security issues, vulnerabilities, and exploits surrounding ICS. ICSA-26-349-01 CISA Malcolm ICSA-26-349-02 Mitsubishi Electric GX Works3 ICSA-26-349-03 Schneider Electric Google Brotli Decoder ICSA-26-349-04 Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System ICSA-26-349-05 Schneider Electric PowerLogic Engineering Suite ICSA-26-349-06 Siemens Building X Access for Android/iOS ICSA-26-349-07 Siemens COMOS ICSA-26-349-08 Siemens Polarion ICSA-26-349-09 Siemens Private Mendix Platform ICSA-26-349-10 Siemens SCALANCE LPE9403 and LPE9423 ICSA-26-349-11 Siemens SENTRON 7KT PAC1261 Data Manager ICSA-26-349-12 Siemens SICAM FCM Configurator ICSA-26-349-13 Siemens SIMATIC S7 PLCs Web Server ICSA-26-349-14 Siemens SIMATIC S7 PLCs Web Server ICSA-26-349-15 Siemens SIMATIC S7-1500 ICSA-26-349-16 Siemens Tecnomatix Plant Simulation ICSA-26-349-17 Siemens WIBU CodeMeter Runtime ICSA-26-349-18 Siemens debsbom ICSMA-26-349-01 Advance Care IP Nurse Call System",
+      "summary_html": "Classification: Critical, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 9.8, CVEs: CVE-2026-137897, CVE-2026-81572, CVE-2026-81576, CVE-2026-81573, CVE-2026-81574, CVE-2026-121004, CVE-2026-121005, CVE-2026-136161, CVE-2026-136162, CVE-2026-64978, CVE-2026-64979, CVE-2026-133110, CVE-2026-135681, CVE-2026-136204, CVE-2026-121879, CVE-2026-98432, CVE-2026-101197, CVE-2026-101198, CVE-2026-114938, CVE-2026-33859 (+16 other associated CVEs), Summary: CISA released nine Industrial Control Systems (ICS) Advisories. These advisories provide timely information about current security issues, vulnerabilities, and exploits surrounding ICS.\n\n    ICSA-26-349-01 CISA Malcolm\n    ICSA-26-349-02 Mitsubishi Electric GX Works3\n    ICSA-26-349-03 Schneider Electric Google Brotli Decoder\n    ICSA-26-349-04 Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System\n    ICSA-26-349-05 Schneider Electric PowerLogic Engineering Suite\n    ICSA-26-349-06 Siemens Building X Access for Android/iOS\n    ICSA-26-349-07 Siemens COMOS\n    ICSA-26-349-08 Siemens Polarion\n    ICSA-26-349-09 Siemens Private Mendix Platform\n    ICSA-26-349-10 Siemens SCALANCE LPE9403 and LPE9423\n    ICSA-26-349-11 Siemens SENTRON 7KT PAC1261 Data Manager\n    ICSA-26-349-12 Siemens SICAM FCM Configurator\n    ICSA-26-349-13 Siemens SIMATIC S7 PLCs Web Server\n    ICSA-26-349-14 Siemens SIMATIC S7 PLCs Web Server\n    ICSA-26-349-15 Siemens SIMATIC S7-1500\n    ICSA-26-349-16 Siemens Tecnomatix Plant Simulation\n    ICSA-26-349-17 Siemens WIBU CodeMeter Runtime\n    ICSA-26-349-18 Siemens debsbom\n    ICSMA-26-349-01 Advance Care IP Nurse Call System",
+      "link": "https://www.cisa.gov/news-events/ics-advisories#20261215",
+      "source": "P\u00e4ivitt\u00e4inen haavoittuvuuskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:08+00:00",
+      "published_ts": 1797390008,
+      "smart_groups": [],
+      "curated": true,
+      "story_id": "62b9b618e557",
+      "story_size": 3
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should apply the available mitigations to reduce exposure to exploitation without delay and/or take appropriate actions to reduce risk to their deployments,\" Mitel said in an advisory. Mitel said it was aware of the flaws being exploited, but did not reveal any information about the security issues, when it detected the exploitation, or the potential impact. Mitel has provided configuration hardening guidance and scripts for MiCollab v10.3 and R2.1.0.9 to reduce exposure to exploitation. On December 10, 2026, it released an updated version of the MiCollab hardening script with \"additional compatibility.\"",
+      "summary_html": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should apply the available mitigations to reduce exposure to exploitation without delay and/or take appropriate actions to reduce risk to their deployments,\" Mitel said in an advisory.\n\nMitel said it was aware of the flaws being exploited, but did not reveal any information about the security issues, when it detected the exploitation, or the potential impact. Mitel has provided configuration hardening guidance and scripts for MiCollab v10.3 and R2.1.0.9 to reduce exposure to exploitation. On December 10, 2026, it released an updated version of the MiCollab hardening script with \"additional compatibility.\"",
+      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:08+00:00",
+      "published_ts": 1797390008,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
+      "summary": "Classification: Important, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 6.4, CVEs: CVE-2026-79062, Summary: Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre\u2011authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices.",
+      "summary_html": "Classification: Important, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 6.4, CVEs: CVE-2026-79062, Summary: Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre\u2011authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices.",
+      "link": "https://kb.cert.org/vuls/id/171529",
+      "source": "P\u00e4ivitt\u00e4inen haavoittuvuuskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:07+00:00",
+      "published_ts": 1797390007,
+      "smart_groups": [],
+      "curated": true
+    },
+    {
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "summary": "A self-spreading malware is targeting vulnerable Microsoft Internet Information Services (IIS) and ASP.NET servers across more than 100 countries via the NemesIIS flaw, giving attackers an automated malware that could turbocharge existing exploitation of the newly discovered flaw. The worm, discovered by ESET researchers and named \"NemesIIS Autohunt\" by the malware's authors, is scanning Internet-facing Microsoft IIS and ASP.NET servers worldwide, automating the discovery and exploitation of Web servers vulnerable to CVE-2026-142748, according to a series of X posts by ESET. \"It supports both attacker-specified targets and automatic victim selection,\" according to one of the posts. \"For automatic targeting, the worm randomly selects countries, with a ~70% probability of choosing from a preferred list of 34 countries.\" That preferred list includes the United States, China, Russia, the United Kingdom, Germany, France, Japan, South Korea, Singapore, and Australia. The worm also has about a 30% probability of selecting from a broader list of 74 countries across Southeast Asia, Africa, South America, the Middle East, and Eastern Europe. After selecting a country, the worm downloads its corresponding IP address ranges from the legitimate IPdeny service, then randomly selects a /16 network block and scans it across ports 80 and 443 using 512 concurrent threads, according to ESET. While China is among the targeted countries, the research team noted that the worm \"appears to have been written by a Chinese-speaking author.\"",
+      "summary_html": "A self-spreading malware is targeting vulnerable Microsoft Internet Information Services (IIS) and ASP.NET servers across more than 100 countries via the NemesIIS flaw, giving attackers an automated malware that could turbocharge existing exploitation of the newly discovered flaw. The worm, discovered by ESET researchers and named \"NemesIIS Autohunt\" by the malware's authors, is scanning Internet-facing Microsoft IIS and ASP.NET servers worldwide, automating the discovery and exploitation of Web servers vulnerable to CVE-2026-142748, according to a series of X posts by ESET.\n\n\"It supports both attacker-specified targets and automatic victim selection,\" according to one of the posts. \"For automatic targeting, the worm randomly selects countries, with a ~70% probability of choosing from a preferred list of 34 countries.\" That preferred list includes the United States, China, Russia, the United Kingdom, Germany, France, Japan, South Korea, Singapore, and Australia. The worm also has about a 30% probability of selecting from a broader list of 74 countries across Southeast Asia, Africa, South America, the Middle East, and Eastern Europe.\n\nAfter selecting a country, the worm downloads its corresponding IP address ranges from the legitimate IPdeny service, then randomly selects a /16 network block and scans it across ports 80 and 443 using 512 concurrent threads, according to ESET. While China is among the targeted countries, the research team noted that the worm \"appears to have been written by a Chinese-speaking author.\"",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:07+00:00",
+      "published_ts": 1797390007,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers",
+      "summary": "Classification: Severe, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 8.8, CVEs: CVE-2026-132152, CVE-2026-132179, CVE-2026-132183, CVE-2026-132184, CVE-2026-132186, CVE-2026-132187, CVE-2026-132188, CVE-2026-132189, CVE-2026-132190, CVE-2026-132191, Summary: Multiple vulnerabilities have been identified in various versions of SmartOS that impact ADTRAN and SmartRG routers. An attacker with access to the SmartOS management interface can perform malicious activity to compromise the SmartOS based device. Successful exploitation can result in unauthenticated (or in some cases authenticated code) execution, arbitrary file read/write, memory exhaustion or wireless denial of service, hardware/telemetry disclosure, offline cracking of predictable default Wi-Fi Pre-Shared-Keys (PSK), and decryption of firmware images. ADTRAN recommends upgrading supported devices to SmartOS 26.11.4.1. Incompatible end-of-life SmartRG SRG-series devices may not receive this update, see the Vendor Information section for more details.",
+      "summary_html": "Classification: Severe, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 8.8, CVEs: CVE-2026-132152, CVE-2026-132179, CVE-2026-132183, CVE-2026-132184, CVE-2026-132186, CVE-2026-132187, CVE-2026-132188, CVE-2026-132189, CVE-2026-132190, CVE-2026-132191, Summary: Multiple vulnerabilities have been identified in various versions of SmartOS that impact ADTRAN and SmartRG routers. An attacker with access to the SmartOS management interface can perform malicious activity to compromise the SmartOS based device. Successful exploitation can result in unauthenticated (or in some cases authenticated code) execution, arbitrary file read/write, memory exhaustion or wireless denial of service, hardware/telemetry disclosure, offline cracking of predictable default Wi-Fi Pre-Shared-Keys (PSK), and decryption of firmware images. ADTRAN recommends upgrading supported devices to SmartOS 26.11.4.1. Incompatible end-of-life SmartRG SRG-series devices may not receive this update, see the Vendor Information section for more details.",
+      "link": "https://kb.cert.org/vuls/id/690630",
+      "source": "P\u00e4ivitt\u00e4inen haavoittuvuuskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:06+00:00",
+      "published_ts": 1797390006,
+      "smart_groups": [],
+      "curated": true
+    },
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The critical vulnerability, tracked as CVE-2026-142748, has been exploited in widespread attacks since its disclosure on December 8, allowing threat actors to compromise thousands of servers, steal credentials, and deploy ransomware and other malware. In a security notice published Tuesday on its Japanese website, Trend Micro confirmed that it was among the organizations impacted by attacks exploiting the vulnerability. The cybersecurity company says it identified more than 50,000 assets across its corporate group potentially impacted by the vulnerability and implemented defensive measures. While Trend Micro detected and contained attempted attacks early on, threat actors still stole customer information from one of its affected Microsoft IIS servers. In a statement to BleepingComputer, Trend Micro confirmed that the compromised server was a resource server for Japan and that the breach was discovered during efforts to patch and mitigate the NemesIIS vulnerability. \"Through this process, we found that a specific resource server for Japan was impacted. In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties,\" a Trend Micro spokesperson told BleepingComputer.",
+      "summary_html": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The critical vulnerability, tracked as CVE-2026-142748, has been exploited in widespread attacks since its disclosure on December 8, allowing threat actors to compromise thousands of servers, steal credentials, and deploy ransomware and other malware.\n\nIn a security notice published Tuesday on its Japanese website, Trend Micro confirmed that it was among the organizations impacted by attacks exploiting the vulnerability. The cybersecurity company says it identified more than 50,000 assets across its corporate group potentially impacted by the vulnerability and implemented defensive measures.\n\nWhile Trend Micro detected and contained attempted attacks early on, threat actors still stole customer information from one of its affected Microsoft IIS servers. In a statement to BleepingComputer, Trend Micro confirmed that the compromised server was a resource server for Japan and that the breach was discovered during efforts to patch and mitigate the NemesIIS vulnerability.\n\n\"Through this process, we found that a specific resource server for Japan was impacted. In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties,\" a Trend Micro spokesperson told BleepingComputer.",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:06+00:00",
+      "published_ts": 1797390006,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "Multiple versions of SmartOS contain an OS command injection vulnerability",
+      "summary": "Classification: Severe, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 8.8, CVEs: CVE-2026-132192, Summary: A command injection vulnerability exists in the web-based management interface (/juci/diagnostics) of SmartOS (from version 10.8.4.1 to 26.6.10.1). Multiple JSON-RPC methods used by the administrative panel accept user-supplied input that is insufficiently sanitized before being incorporated into operating system command execution. An authenticated attacker can exploit this flaw to execute arbitrary commands with root privileges on the underlying operating system.",
+      "summary_html": "Classification: Severe, Solution: Official Fix, Exploit Maturity: Not Defined, CVSSv3.1: 8.8, CVEs: CVE-2026-132192, Summary: A command injection vulnerability exists in the web-based management interface (/juci/diagnostics) of SmartOS (from version 10.8.4.1 to 26.6.10.1). Multiple JSON-RPC methods used by the administrative panel accept user-supplied input that is insufficiently sanitized before being incorporated into operating system command execution. An authenticated attacker can exploit this flaw to execute arbitrary commands with root privileges on the underlying operating system.",
+      "link": "https://kb.cert.org/vuls/id/368168",
+      "source": "P\u00e4ivitt\u00e4inen haavoittuvuuskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:05+00:00",
+      "published_ts": 1797390005,
+      "smart_groups": [],
+      "curated": true
+    },
+    {
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "summary": "In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group. What stands out is where the victim is located. Earlier Silver Fox campaigns hit several Asian countries and Russia; this time, the victim was in Belarus. The infection starts with a phishing message on Telegram. The message contains a ZIP archive with a malicious shortcut (LNK) file. When opened, the shortcut runs an obfuscated PowerShell command that kicks off the first stage of the infection. The initial payload then gains persistence in the compromised system and starts a multi-stage download process that ends with ValleyRAT being deployed. Interestingly, we found a similar infection chain on victim hosts in China, though we saw no Telegram phishing in those cases. This suggests the same multi-stage loading scheme may be used across regions and with different initial access vectors.",
+      "summary_html": "In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group. What stands out is where the victim is located. Earlier Silver Fox campaigns hit several Asian countries and Russia; this time, the victim was in Belarus.\n\nThe infection starts with a phishing message on Telegram. The message contains a ZIP archive with a malicious shortcut (LNK) file. When opened, the shortcut runs an obfuscated PowerShell command that kicks off the first stage of the infection. The initial payload then gains persistence in the compromised system and starts a multi-stage download process that ends with ValleyRAT being deployed.\n\nInterestingly, we found a similar infection chain on victim hosts in China, though we saw no Telegram phishing in those cases. This suggests the same multi-stage loading scheme may be used across regions and with different initial access vectors.",
+      "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:05+00:00",
+      "published_ts": 1797390005,
+      "smart_groups": [],
+      "curated": true
+    },
+    {
+      "title": "Machine Speed: AI-Assisted Attacks in the Wild",
+      "summary": "Attackers have experimented with AI for several years, but during 2026 the evidence shows that its use quickly moved from the theoretical to the routine. In recent months, Symantec's Threat Hunter Team has encountered an accelerating number of intrusions in which the commands, scripts or tools show signs of AI assistance. The attacks spanned ransomware, payment card theft, espionage and attacks on financial infrastructure, and the perpetrators included state-sponsored groups, ransomware operators and other financially motivated groups. In most cases the techniques were already familiar. Web shells, privilege escalation tools, registry hive dumps and tunneling tools have been in use for years. What changed was how quickly and accurately attackers applied them, because a model can tailor each of those tools to a specific victim in minutes. An AI honeypot that Symantec runs to attract attacks on AI infrastructure recorded more than 127,000 external events from over 32,000 IP addresses in 134 countries between May and September 2026, which shows how many threat actors are looking for AI resources to use or abuse.",
+      "summary_html": "Attackers have experimented with AI for several years, but during 2026 the evidence shows that its use quickly moved from the theoretical to the routine. In recent months, Symantec's Threat Hunter Team has encountered an accelerating number of intrusions in which the commands, scripts or tools show signs of AI assistance. The attacks spanned ransomware, payment card theft, espionage and attacks on financial infrastructure, and the perpetrators included state-sponsored groups, ransomware operators and other financially motivated groups.\n\nIn most cases the techniques were already familiar. Web shells, privilege escalation tools, registry hive dumps and tunneling tools have been in use for years. What changed was how quickly and accurately attackers applied them, because a model can tailor each of those tools to a specific victim in minutes.\n\nAn AI honeypot that Symantec runs to attract attacks on AI infrastructure recorded more than 127,000 external events from over 32,000 IP addresses in 134 countries between May and September 2026, which shows how many threat actors are looking for AI resources to use or abuse.",
+      "link": "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:04+00:00",
+      "published_ts": 1797390004,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "summary": "Unit 42 researchers identified a campaign in which attackers used 16 malicious Open VSX extensions to typosquat popular Solidity extensions. These extensions delivered the payload URL from an unexpected source: Ethereum transactions from an attacker-controlled smart wallet. Solidity is commonly used by Ethereum developers as the primary programming language for writing smart contracts. Developers use static analysis tools called linters to automatically scan Solidity smart contract code for inconsistencies, bugs, inefficiencies and potential security vulnerabilities before deployment. The cross-platform persistence mechanism targeted macOS, Linux and Windows operating systems (OS). Our technical analysis focuses on the Windows variant. In this variant, the malware retrieves its next-stage payload URL from an immutable Ethereum smart contract instead of a hardcoded domain. It then downloads a malicious Trojan that is hidden inside a JPEG file and loads it into memory without touching the disk. This persistence method could allow attackers to maintain access to compromised developer machines, potentially exposing sensitive credentials, source code and other organizational assets. By the time we initiated our investigation in April 2026, the 16 extensions had already been removed from the Open VSX marketplace.",
+      "summary_html": "Unit 42 researchers identified a campaign in which attackers used 16 malicious Open VSX extensions to typosquat popular Solidity extensions. These extensions delivered the payload URL from an unexpected source: Ethereum transactions from an attacker-controlled smart wallet. Solidity is commonly used by Ethereum developers as the primary programming language for writing smart contracts. Developers use static analysis tools called linters to automatically scan Solidity smart contract code for inconsistencies, bugs, inefficiencies and potential security vulnerabilities before deployment.\n\nThe cross-platform persistence mechanism targeted macOS, Linux and Windows operating systems (OS). Our technical analysis focuses on the Windows variant. In this variant, the malware retrieves its next-stage payload URL from an immutable Ethereum smart contract instead of a hardcoded domain. It then downloads a malicious Trojan that is hidden inside a JPEG file and loads it into memory without touching the disk. This persistence method could allow attackers to maintain access to compromised developer machines, potentially exposing sensitive credentials, source code and other organizational assets.\n\nBy the time we initiated our investigation in April 2026, the 16 extensions had already been removed from the Open VSX marketplace.",
+      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "source": "P\u00e4ivitt\u00e4inen uutiskooste",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T03:00:03+00:00",
+      "published_ts": 1797390003,
+      "smart_groups": [
+        "Teknologia & Tiede"
+      ],
+      "curated": true
+    },
+    {
+      "title": "Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement",
+      "summary": "The Council reaches a political agreement on the fishing opportunities for 2027 in the Atlantic and the North Sea, and in the Mediterranean and the Black Seas.",
+      "summary_html": "The Council reaches a political agreement on the fishing opportunities for 2027 in the Atlantic and the North Sea, and in the Mediterranean and the Black Seas.",
+      "link": "https://www.consilium.europa.eu/fi/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/",
+      "source": "Lehdist\u00f6tiedotteet",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T02:07:00+00:00",
+      "published_ts": 1797386820,
+      "smart_groups": [
+        "EU & Ulkomaat"
+      ],
+      "curated": false
+    },
     {
       "title": "Coreper 1 - Permanent Representatives Committee",
       "summary": "",
@@ -18,7 +248,7 @@
       "smart_groups": [],
       "curated": false,
       "story_id": "a1e7f849f9e9",
-      "story_size": 2,
+      "story_size": 3,
       "story_primary": true,
       "story_others": [
         {
@@ -26,6 +256,12 @@
           "title": "Coreper 2 - Permanent Representatives Committee",
           "link": "https://www.consilium.europa.eu//fi/meetings/mpo/2026/12/coreper-2-permanent-representatives-committee-(372108)/",
           "published_ts": 1797379200
+        },
+        {
+          "source": "Coreperin kokoukset",
+          "title": "Coreper 1 - Permanent Representatives Committee",
+          "link": "https://www.consilium.europa.eu//fi/meetings/mpo/2026/12/coreper-1-permanent-representatives-committee-(374299)/",
+          "published_ts": 1797465600
         }
       ]
     },
@@ -43,7 +279,7 @@
       "smart_groups": [],
       "curated": false,
       "story_id": "a1e7f849f9e9",
-      "story_size": 2
+      "story_size": 3
     },
     {
       "title": "Political And Security Committee (Psc)",
@@ -160,8 +396,8 @@
       "published_ts": 1797379200,
       "smart_groups": [],
       "curated": false,
-      "story_id": "b482f0d644cd",
-      "story_size": 2
+      "story_id": "d3f14c85da6b",
+      "story_size": 3
     },
     {
       "title": "Tbc. Informal Vtc Of The Members Of The Wp On Animals And Veterinary Questions (Potsdam Group)",
@@ -175,7 +411,34 @@
       "published": "2026-12-16T00:00:00+00:00",
       "published_ts": 1797379200,
       "smart_groups": [],
-      "curated": false
+      "curated": false,
+      "story_id": "1f277c571219",
+      "story_size": 2,
+      "story_primary": true,
+      "story_others": [
+        {
+          "source": "Ty\u00f6ryhm\u00e4t: Maatalous ja kalastus",
+          "title": "Informal Vtc Of The Members Of The Wp On Animals And Veterinary Questions (Potsdam Group)",
+          "link": "https://www.consilium.europa.eu//fi/meetings/mpo/2026/12/informal-vtc-of-the-members-of-the-wp-on-animals-and-veterinary-questions-potsdam-group-(372122)/",
+          "published_ts": 1797379200
+        }
+      ]
+    },
+    {
+      "title": "Informal Vtc Of The Members Of The Wp On Animals And Veterinary Questions (Potsdam Group)",
+      "summary": "",
+      "summary_html": "",
+      "link": "https://www.consilium.europa.eu//fi/meetings/mpo/2026/12/informal-vtc-of-the-members-of-the-wp-on-animals-and-veterinary-questions-potsdam-group-(372122)/",
+      "source": "Ty\u00f6ryhm\u00e4t: Maatalous ja kalastus",
+      "feed_type": "viranomaiset",
+      "type": "officials-authorities",
+      "type_label": "Officials & Authorities",
+      "published": "2026-12-16T00:00:00+00:00",
+      "published_ts": 1797379200,
+      "smart_groups": [],
+      "curated": false,
+      "story_id": "1f277c571219",
+      "story_size": 2
     }
   ]
 }
