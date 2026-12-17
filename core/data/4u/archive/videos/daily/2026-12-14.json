@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T06:22:23.676810+00:00",
+  "generated_at": "2026-12-17T15:24:26.633614+00:00",
   "date": "2026-12-14",
-  "total_items": 31,
+  "total_items": 32,
   "next_chunk": "archive/videos/daily/2026-12-13.json",
   "items": [
     {
@@ -147,6 +147,23 @@
       "smart_groups": [
         "Agents & automation",
         "Coding & dev tools"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Running Millions of AI Agents on One Kubernetes Cluster",
+      "summary": "Every AI agent needs keys to do anything useful, and sooner or later every agent leaks them. Christian Posta, VP and Global Field CTO at Solo.io, joins us fresh from his lightning talk on credential shielding to argue for a simple rule: never give an agent a real credential in the first place. Christian explains credential brokering, the pattern described in the IETF's CB4A draft. The agent gets a dummy key and an identity. A gateway like Agent Gateway checks whether each call is allowed, then swaps in the real token on the way out. We cover how one OAuth flow and a stored refresh token mean the agent doesn't log in again on every call, and why central control over accounts and scopes matters so much to enterprises. There's also a catch nobody can skip: the vault holding all those tokens becomes the keys to the castle. Then we get into Agent Substrate, the sandbox runtime Solo.io has spent five months building with Google. Christian explains why sitting idle is the most common agent pattern, roughly 80 percent by his count. Substrate snapshots an idle agent's entire memory to disk and frees the pod for agents that are actually working. Every agent gets its own microVM and Linux kernel, and the project is aiming for tens or even hundreds of millions of agents on a single Kubernetes cluster. Demetrios Brinkmann: https://www.linkedin.com/in/dpbrinkm Christian Posta: https://www.linkedin.com/in/ceposta Timestamps: [0:00] Intro [1:55] What is credential brokering [3:00] Dummy keys and the CB4A paper [3:28] The gateway injects the real credential [4:50] Trade offs and central governance [5:46] No re-login on every call [6:40] The vault becomes the target [9:05] Agent Substrate and idle agents [10:29] Snapshotting idle agents out of pods [11:11] MicroVMs and scaling to millions",
+      "summary_html": "Every AI agent needs keys to do anything useful, and sooner or later every agent leaks them. Christian Posta, VP and Global Field CTO at Solo.io, joins us fresh from his lightning talk on credential shielding to argue for a simple rule: never give an agent a real credential in the first place.\n\nChristian explains credential brokering, the pattern described in the IETF's CB4A draft. The agent gets a dummy key and an identity. A gateway like Agent Gateway checks whether each call is allowed, then swaps in the real token on the way out. We cover how one OAuth flow and a stored refresh token mean the agent doesn't log in again on every call, and why central control over accounts and scopes matters so much to enterprises. There's also a catch nobody can skip: the vault holding all those tokens becomes the keys to the castle.\n\nThen we get into Agent Substrate, the sandbox runtime Solo.io has spent five months building with Google. Christian explains why sitting idle is the most common agent pattern, roughly 80 percent by his count. Substrate snapshots an idle agent's entire memory to disk and frees the pod for agents that are actually working. Every agent gets its own microVM and Linux kernel, and the project is aiming for tens or even hundreds of millions of agents on a single Kubernetes cluster.\n\nDemetrios Brinkmann: https://www.linkedin.com/in/dpbrinkm\nChristian Posta: https://www.linkedin.com/in/ceposta\n\nTimestamps:\n[0:00] Intro\n[1:55] What is credential brokering\n[3:00] Dummy keys and the CB4A paper\n[3:28] The gateway injects the real credential\n[4:50] Trade offs and central governance\n[5:46] No re-login on every call\n[6:40] The vault becomes the target\n[9:05] Agent Substrate and idle agents\n[10:29] Snapshotting idle agents out of pods\n[11:11] MicroVMs and scaling to millions",
+      "link": "https://www.youtube.com/watch?v=BOCNe_04smg",
+      "source": "MLOps.community",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-14T16:22:08+00:00",
+      "published_ts": 1797265328,
+      "smart_groups": [
+        "Agents & automation",
+        "Infra & model ops"
       ],
       "curated": false
     },
