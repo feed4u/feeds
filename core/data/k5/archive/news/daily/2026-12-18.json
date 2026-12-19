@@ -1,9 +1,195 @@
 {
-  "generated_at": "2026-12-18T20:44:45.610006+00:00",
+  "generated_at": "2026-12-19T05:36:13.630754+00:00",
   "date": "2026-12-18",
-  "total_items": 119,
+  "total_items": 130,
   "next_chunk": "archive/news/daily/2026-12-17.json",
   "items": [
+    {
+      "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
+      "summary": "The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right. Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance. If exploited, it could allow a remote, unauthenticated attacker to execute commands on the appliance and gain root access, install persistent malicious files, and delete log entries. Barracuda says the vulnerability has been actively exploited in command injection attacks on a \u201climited number\u201d of ESG appliances. Barracuda has released security patches, and advises customers to confirm that their appliances are running the latest firmware version, and that the patch has been applied. ESG customers should apply patch, upgrade old firmware Barracuda ESG filters inbound and outbound email to protect against spam, viruses, worms, phishing, denial-of-service attacks, and other threats. In the case of this vulnerability, tracked as CVE-2026-151754 , and rated 9.2 in severity, a component of the ESG web interface does not enforce authentication, and does not apply proper safeguards when handling data from the appliance\u2019s own log files. \u201cAn attacker could place content into those logs and execute arbitrary commands,\u201d Barracuda explained. The company said it immediately initiated a comprehensive remediation process and released security patch BNSF-40690. ESG versions 9.4.x, 9.3.x, and 9.2.x are impacted and require a patch. ESG versions 9.1.x and earlier are also impacted, but no patch will be released; customers should upgrade to firmware version 9.4.0.033. The company noted that, if firmware on an appliance is multiple versions out of date, customers may need to perform more than one update to get to a fixed version. Barracuda\u2019s patch has been automatically deployed to appliances that have automatic patching enabled. Customers not using automatic patching should manually apply the fix as soon as possible, and Barracuda also advised enabling the function so they can receive future fixes in a timely fashion. The company noted that exploitation requires network access to the ESG web interface, so enterprises whose interfaces are not internet-accessible are less exposed. It recommended restricting interface access to trusted networks and using \u201cappropriate network access controls\u201d to limit exposure. Barracuda emphasized that this flaw is separate from CVE-2026-116606 and CVE-2026-111560 , which were addressed in a November 2 advisory . CVE-2026-116606 is a pre-authentication authorization bypass flaw in the Barracuda ESG, while CVE-2026-111560 is an OS command injection flaw affecting six Barracuda Networks products. The patches for those vulnerabilities do not remediate this issue, Barracuda said. Gateways are exposed by design Frank Dickson , chief analyst at Dickson Research, pointed out that Barracuda\u2019s email gateway has now patched flaws that lead to root exploit twice in about six weeks. \u201cThat is not a coincidence,\u201d he said. \u201cAttackers have picked their target.\u201d Email gateways are juicy targets because every message a company receives passes through them first, Dickson noted. \u201cThe gateway opens, reads, and sorts all of it. Whoever owns the gateway reads along.\u201d They are also exposed by design, as their job is to accept mail from anyone on the internet, so they cannot hide behind the firewall. Cisco\u2019s anti-spam flaw , disclosed December 9, illustrates the risk: A crafted email header was enough to start a chain that ends in root. But Barracuda\u2019s flaw is different, and that difference is relevant, Dickson noted. The attacker needs to reach the appliance\u2019s web management interface to take advantage of it, and while the mail port has to face the internet, the management console does not. \u201cBarracuda\u2019s flaw is pretty nasty as it allows the attacker to take full control of the gateway and then erase the evidence,\u201d he observed. A component of the web interface that never requires a login reads the appliance\u2019s own log files and acts on what it finds; during an attack, the threat actor plants commands in those logs, and the gateway executes them. \u201cEssentially, the gateway takes orders from its own diary,\u201d Dickson said. Patching email gateways isn\u2019t enough \u201cIt\u2019s clearly a feeding frenzy now on e-mail security gateway vendors,\u201d noted David Shipley , CEO of Beauceron Security. \u201cAnd we\u2019ve seen this before: Once attackers realized firewalls were fertile ground to attack, they dug in. With AI, the speed and viciousness of these hacks will be worse than a group of half-starved sharks.\u201d Organizations need to \u201cwatch the watchers,\u201d he advised. Email gateways, firewalls, and similar tools need monitoring, and \u201cas much isolation as practical,\u201d and enterprises must be able to rapidly respond when anything seems off. Dickson also emphasized that patched does not mean clean. If enterprises skip the patch, attackers own the device that reads all their mail; patch late, and they may still have an unwanted guest. Barracuda clearly says that the patch does not remove an existing compromise. Simply put, enterprises should assume the security appliance itself can be the breach. \u201cAn email gateway is a black box,\u201d Dickson noted, and security teams generally cannot run their own endpoint detection on it. \u201cIts own logs are the main witness, and this attacker deletes them.\u201d He advised sending the gateway\u2019s logs to a security information and event management (SIEM) or log server off the box as they are written, because an attacker with root can edit the local copy, but not the exported copy. Beyond Barracuda\u2019s patching advice, enterprises should hunt for unexpected files or scheduled tasks, as well as gaps in logs, he said. Compare off-box logs with local ones, and recognize that \u201ca gap is a finding.\u201d Rotate any credentials the gateway holds. If compromise is suspected, Barracuda tells customers to contact support immediately. Importantly, Dickson emphasized, \u201cdo not let one box be the only filter. A second layer of protection at the mailbox catches what a compromised gateway waves through.\u201d Rival products are also under attack Dickson pointed out that this is an uncomfortable pattern for Barracuda; most alarmingly, in 2023, the company told customers to replace impacted ESG appliances outright. Still, switching vendors is not the answer, as other security platform providers are also regularly under attack; take Cisco\u2019s anti-spam flaw this month, for example, and Fortinet\u2019s continued firewall and gateway woes . \u201cSwapping one vendor for another swaps one Achilles\u2019 heel for another,\u201d Dickson said. \u201cThe remedy is shrinking what faces the internet and keeping a close eye on the box that does.\u201d",
+      "summary_html": "<div>\n<div>\n<div>\n<div>\n<div></div>\n<p>The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right.</p>\n<p>Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance.</p>\n<p>If exploited, it could allow a remote, unauthenticated attacker to execute commands on the appliance and gain root access, install persistent malicious files, and delete log entries. <a href=\"https://trust.barracuda.com/security/cve-2026-151754\">Barracuda says</a> the vulnerability has been actively exploited in command injection attacks on a \u201climited number\u201d of ESG appliances.</p>\n<p>Barracuda has released security patches, and advises customers to confirm that their appliances are running the latest firmware version, and that the patch has been applied.</p>\nESG customers should apply patch, upgrade old firmware\n<p>Barracuda ESG filters inbound and outbound email to protect against spam, viruses, worms, phishing, denial-of-service attacks, and other threats. In the case of this vulnerability, tracked as <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-151754\">CVE-2026-151754</a>, and rated 9.2 in severity, a component of the ESG web interface does not enforce authentication, and does not apply proper safeguards when handling data from the appliance\u2019s own log files.</p>\n<p>\u201cAn attacker could place content into those logs and execute arbitrary commands,\u201d Barracuda explained.</p>\n<p>The company said it immediately initiated a comprehensive remediation process and released security patch BNSF-40690. ESG versions 9.4.x, 9.3.x, and 9.2.x are impacted and require a patch.</p>\n<p>ESG versions 9.1.x and earlier are also impacted, but no patch will be released; customers should upgrade to firmware version 9.4.0.033. The company noted that, if firmware on an appliance is multiple versions out of date, customers may need to perform more than one update to get to a fixed version.</p>\n<p>Barracuda\u2019s patch has been automatically deployed to appliances that have automatic patching enabled. Customers not using automatic patching should manually apply the fix as soon as possible, and Barracuda also advised enabling the function so they can receive future fixes in a timely fashion.</p>\n<p>The company noted that exploitation requires network access to the ESG web interface, so enterprises whose interfaces are not internet-accessible are less exposed. It recommended restricting interface access to trusted networks and using \u201cappropriate network access controls\u201d to limit exposure.</p>\n<p>Barracuda emphasized that this flaw is separate from <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116606\">CVE-2026-116606</a> and <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-111560\">CVE-2026-111560</a>, which were addressed in a <a href=\"https://www.csoonline.com/article/4244334/barracudas-security-appliances-have-a-security-problem-of-their-own.html\">November 2 advisory</a>. CVE-2026-116606 is a pre-authentication authorization bypass flaw in the Barracuda ESG, while CVE-2026-111560 is an OS command injection flaw affecting six Barracuda Networks products. The patches for those vulnerabilities do not remediate this issue, Barracuda said.</p>\nGateways are exposed by design\n<p><a href=\"https://www.linkedin.com/in/frankdickson\">Frank Dickson</a>, chief analyst at Dickson Research, pointed out that Barracuda\u2019s email gateway has now patched flaws that lead to root exploit twice in about six weeks. \u201cThat is not a coincidence,\u201d he said. \u201cAttackers have picked their target.\u201d</p>\n<p>Email gateways are juicy targets because every message a company receives passes through them first, Dickson noted. \u201cThe gateway opens, reads, and sorts all of it. Whoever owns the gateway reads along.\u201d</p>\n<p>They are also exposed by design, as their job is to accept mail from anyone on the internet, so they cannot hide behind the firewall. Cisco\u2019s <a href=\"https://www.csoonline.com/article/4259511/ciscos-medium-severity-email-gateway-flaws-combine-into-a-critical-root-access-threat.html\">anti-spam flaw</a>, disclosed December 9, illustrates the risk: A crafted email header was enough to start a chain that ends in root.</p>\n<p>But Barracuda\u2019s flaw is different, and that difference is relevant, Dickson noted. The attacker needs to reach the appliance\u2019s web management interface to take advantage of it, and while the mail port has to face the internet, the management console does not.</p>\n<p>\u201cBarracuda\u2019s flaw is pretty nasty as it allows the attacker to take full control of the gateway and then erase the evidence,\u201d he observed. A component of the web interface that never requires a login reads the appliance\u2019s own log files and acts on what it finds; during an attack, the threat actor plants commands in those logs, and the gateway executes them.</p>\n<p>\u201cEssentially, the gateway takes orders from its own diary,\u201d Dickson said.</p>\nPatching email gateways isn\u2019t enough\n<p>\u201cIt\u2019s clearly a feeding frenzy now on e-mail security gateway vendors,\u201d noted <a href=\"https://ca.linkedin.com/in/dbshipley\">David Shipley</a>, CEO of Beauceron Security. \u201cAnd we\u2019ve seen this before: Once attackers realized firewalls were fertile ground to attack, they dug in. With AI, the speed and viciousness of these hacks will be worse than a group of half-starved sharks.\u201d</p>\n<p>Organizations need to \u201cwatch the watchers,\u201d he advised. Email gateways, firewalls, and similar tools need monitoring, and \u201cas much isolation as practical,\u201d and enterprises must be able to rapidly respond when anything seems off.</p>\n<p>Dickson also emphasized that patched does not mean clean. If enterprises skip the patch, attackers own the device that reads all their mail; patch late, and they may still have an unwanted guest. Barracuda clearly says that the patch does not remove an existing compromise.</p>\n<p>Simply put, enterprises should assume the security appliance itself can be the breach. \u201cAn email gateway is a black box,\u201d Dickson noted, and security teams generally cannot run their own endpoint detection on it. \u201cIts own logs are the main witness, and this attacker deletes them.\u201d</p>\n<p>He advised sending the gateway\u2019s logs to a security information and event management (SIEM) or log server off the box as they are written, because an attacker with root can edit the local copy, but not the exported copy.</p>\n<p>Beyond Barracuda\u2019s patching advice, enterprises should hunt for unexpected files or scheduled tasks, as well as gaps in logs, he said. Compare off-box logs with local ones, and recognize that \u201ca gap is a finding.\u201d Rotate any credentials the gateway holds. </p>\n<p>If compromise is suspected, Barracuda tells customers to <a href=\"https://www.barracuda.com/support/contact\">contact support</a> immediately.</p>\n<p>Importantly, Dickson emphasized, \u201cdo not let one box be the only filter. A second layer of protection at the mailbox catches what a compromised gateway waves through.\u201d</p>\nRival products are also under attack\n<p>Dickson pointed out that this is an uncomfortable pattern for Barracuda; most alarmingly, in 2023, the company told customers to replace impacted ESG appliances outright.</p>\n<p>Still, switching vendors is not the answer, as other security platform providers are also regularly under attack; take Cisco\u2019s anti-spam flaw this month, for example, and Fortinet\u2019s <a href=\"https://www.csoonline.com/article/4248693/the-firewall-becomes-the-foothold-attackers-turn-check-point-gateways-against-customers.html\">continued firewall and gateway woes</a>.</p>\n<p>\u201cSwapping one vendor for another swaps one Achilles\u2019 heel for another,\u201d Dickson said. \u201cThe remedy is shrinking what faces the internet and keeping a close eye on the box that does.\u201d</p>\n</div></div></div></div>",
+      "link": "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html",
+      "source": "CSO Online",
+      "feed_type": "news",
+      "type": "security-news-media",
+      "type_label": "Security News & Media",
+      "published": "2026-12-18T23:49:24+00:00",
+      "published_ts": 1797637764,
+      "smart_groups": [
+        "Vulnerabilities / CVEs",
+        "Exploit / PoC",
+        "Phishing / Social Engineering"
+      ],
+      "curated": true
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.",
+      "summary_html": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer \u2013 Cybercrime",
+      "feed_type": "news",
+      "type": "cybercrime-underground",
+      "type_label": "Cybercrime & Underground",
+      "published": "2026-12-18T22:41:27+00:00",
+      "published_ts": 1797633687,
+      "smart_groups": [
+        "Data Breaches / Leaks"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+      "summary_html": "<p></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph.com News",
+      "feed_type": "news",
+      "type": "crypto-blockchain-security",
+      "type_label": "Crypto & Blockchain Security",
+      "published": "2026-12-18T22:05:48+00:00",
+      "published_ts": 1797631548,
+      "smart_groups": [
+        "Crypto / Web3"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "summary_html": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph.com News",
+      "feed_type": "news",
+      "type": "crypto-blockchain-security",
+      "type_label": "Crypto & Blockchain Security",
+      "published": "2026-12-18T21:58:56+00:00",
+      "published_ts": 1797631136,
+      "smart_groups": [
+        "Crypto / Web3"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "summary_html": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "source": "Dark Reading",
+      "feed_type": "news",
+      "type": "security-news-media",
+      "type_label": "Security News & Media",
+      "published": "2026-12-18T21:36:22+00:00",
+      "published_ts": 1797629782,
+      "smart_groups": [
+        "Network / OT / ICS"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+      "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+      "summary_html": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "source": "Decrypt",
+      "feed_type": "news",
+      "type": "crypto-blockchain-security",
+      "type_label": "Crypto & Blockchain Security",
+      "published": "2026-12-18T21:36:02+00:00",
+      "published_ts": 1797629762,
+      "smart_groups": [],
+      "curated": false,
+      "story_id": "8f64ba1416ff",
+      "story_size": 2
+    },
+    {
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+      "summary_html": "<p></p><p>The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.</p>",
+      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph.com News",
+      "feed_type": "news",
+      "type": "crypto-blockchain-security",
+      "type_label": "Crypto & Blockchain Security",
+      "published": "2026-12-18T21:31:21+00:00",
+      "published_ts": 1797629481,
+      "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
+      "summary": "Govee fixes a flaw that could let hackers control Christmas lights, smart home devices and access users\u2019 home addresses. Christmas is the time when many people decorate their homes with colorful lights, including smart lights from Govee. But a security flaw in the company\u2019s app could have put millions of connected devices at risk. A security researcher may have prevented a major attack affecting 37 million Govee devices and 14.7 million customers. Sammy Azdoufal ( xn0tsa ), who previously took control of 7,000 DJI robot vacuums, found a serious flaw in the Govee Home app. It could have allowed hackers to control any device connected to the app. Govee sells smart lights and other connected home devices through major retailers. Azdoufal described his findings in a GitHub report in October and made them public this week together with Govee. The Verge calls him \u201cthe accidental hacker\u201d because he has uncovered security problems in connected devices before. The Verge watched the flaw at work. With express permission, Azdoufal controlled devices at the homes of its colleague Jen Tuohy and senior editor Sean Hollister, from his home in Barcelona, halfway across the globe. \u201cIn October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world.\u201d reported The Verge. \u201cHow do I know? He wrote \u201cI See You\u201d in creepy letters using the Govee smart home lights in my colleague Jen Tuohy\u2019 s backyard. He turned off her outdoor lights, stranding her out in the dark. He turned on the Govee electric kettle in her kitchen, even with no water inside, though thankfully he wasn\u2019t able to start a fire after multiple tries.\u201d Nobody wants that message glowing across the garden on Christmas Eve. He also turned on the electric kettle in her kitchen with no water inside, and he failed to start a fire after multiple tries. At Hollister\u2019s house he turned on the backyard hose through a Govee Smart Water Timer, which could have flooded the yard, killed the plants and run up a huge water bill. The hack exposed more than appliances. Azdoufal found exactly where Tuohy lives, down to the meter, by looking up her latitude and longitude through Govee\u2019s cloud, since Govee collects your location to work out sunrise and sunset. The Verge says all he needed was a symmetric \u201csecret\u201d key so easy to guess that \u201cit should be criminal.\u201d Let\u2019s take a closer look at the technical details of the hack. The researcher Mei Danowski ( Natto Thoughts ) first alerted Azdoufal to suspicious activity in Govee\u2019s system. After investigating, he found that a single access token in the company\u2019s Android app could open every Govee Home account. This could have allowed hackers to control 629 types of Govee products, including smart lights, ice makers, air purifiers, kettles, smart plugs and heaters. \u201cStatic analysis of the Govee Home Android app, version 7.6.21 (51,611 classes after unpacking a protected multi-dex). API testing against the production backend and the device messaging layer. Device-side verification on real hardware, by reading each device\u2019s own state back.\u201d Azdoufal wrote. \u201cRemote control of a Govee Smart Water Timer owned by a second consenting journalist (Sean Hollister). Kettle safety testing (October 12, 2026): 18 remote dry-boil cycles against a collaborating journalist\u2019s own Smart Kettle Pro (H717A) \u2014 outdoors, camera-supervised, automatic 90-second kill-switch, full per-cycle telemetry delivered to the vendor.\u201d The list of devices includes much more than Christmas lights. It covers ice makers, heaters and kettles, almost everything you might find in a holiday kitchen. The risks also go beyond lights flashing unexpectedly. Azdoufal says Govee\u2019s fixes appear to have closed the security flaw. However, they cannot undo any changes an attacker may have made before the fix. He recommends spending ten minutes checking your devices before connecting your Christmas decorations. After updating the app, users should review the sharing settings for each device and remove any accounts they don\u2019t recognize. They should also delete automations or scenes they didn\u2019t create and disconnect voice assistants they no longer use. Azdoufal is particularly concerned about kettles and water timers. He warns users not to leave an empty GoveeLife kettle plugged in and connected when nobody is around. \u201cA kettle gains nothing by being reachable,\u201d he wrote. The same could be said of many smart home devices that don\u2019t need to be accessible over the internet. Govee told The Verge that it had no evidence of hackers exploiting the flaw before it was fixed. The company addressed the most urgent issues from the start. \u201cThe token forgery was fixed on November 5 and independently verified on November 15, which closes the forging chain at the root, and the password-reset lockout was verified the same way on December 1. Govee lists every other finding here as resolved.\u201d the researcher reported. Follow me on Twitter: @securityaffairs and Facebook and Mastodon Pierluigi Paganini ( SecurityAffairs \u2013 hacking, Christmas Smart Lights)",
+      "summary_html": "<div></div>\nGovee fixes a flaw that could let hackers control Christmas lights, smart home devices and access users\u2019 home addresses.\n<p>Christmas is the time when many people decorate their homes with colorful lights, including smart lights from Govee. But a security flaw in the company\u2019s app could have put millions of connected devices at risk.</p>\n<p>A security researcher may have prevented a major attack affecting 37 million Govee devices and 14.7 million customers. Sammy Azdoufal (<a href=\"https://github.com/xn0tsa\">xn0tsa</a>), who previously took control of 7,000 DJI robot vacuums, found a serious flaw in the Govee Home app. It could have allowed hackers to control any device connected to the app.</p>\n<p>Govee sells smart lights and other connected home devices through major retailers. Azdoufal described his findings in a GitHub report in October and made them public this week together with Govee. The Verge calls him \u201cthe accidental hacker\u201d because he has uncovered security problems in connected devices before.</p>\n<p>The Verge watched the flaw at work. With express permission, Azdoufal controlled devices at the homes of its colleague Jen Tuohy and senior editor Sean Hollister, from his home in Barcelona, halfway across the globe. </p>\n<p><em>\u201cIn October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world.\u201d <a href=\"https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks\">reported</a> The Verge. \u201cHow do I know? He wrote \u201cI See You\u201d in creepy letters using the Govee smart home lights in my colleague <a href=\"https://www.theverge.com/authors/jennifer-tuohy\">Jen Tuohy\u2019</a>s backyard. He turned off her outdoor lights, stranding her out in the dark. He turned on the Govee electric kettle in her kitchen, even with no water inside, though thankfully he wasn\u2019t able to start a fire after multiple tries.\u201d</em></p>\n<p>Nobody wants that message glowing across the garden on Christmas Eve. He also turned on the electric kettle in her kitchen with no water inside, and he failed to start a fire after multiple tries. At Hollister\u2019s house he turned on the backyard hose through a Govee Smart Water Timer, which could have flooded the yard, killed the plants and run up a huge water bill.</p>\n<p>The hack exposed more than appliances. Azdoufal found exactly where Tuohy lives, down to the meter, by looking up her latitude and longitude through Govee\u2019s cloud, since Govee collects your location to work out sunrise and sunset. The Verge says all he needed was a symmetric \u201csecret\u201d key so easy to guess that \u201cit should be criminal.\u201d</p>\n<p>Let\u2019s take a closer look at the technical details of the hack. The researcher Mei Danowski (<a href=\"https://nattothoughts.com/\">Natto Thoughts</a>) first alerted Azdoufal to suspicious activity in Govee\u2019s system. After investigating, he found that a single access token in the company\u2019s Android app could open every Govee Home account. This could have allowed hackers to control 629 types of Govee products, including smart lights, ice makers, air purifiers, kettles, smart plugs and heaters.</p>\n<p><em>\u201cStatic analysis of the Govee Home Android app, version 7.6.21 (51,611 classes after unpacking a protected multi-dex). API testing against the production backend and the device messaging layer. Device-side verification on real hardware, by reading each device\u2019s own state back.\u201d <a href=\"https://github.com/xn0tsa/make-yourself-at-home\">Azdoufal wrote.</a> \u201cRemote control of a Govee Smart Water Timer owned by a second consenting journalist (Sean Hollister). Kettle safety testing (October 12, 2026): 18 remote dry-boil cycles against a collaborating journalist\u2019s own Smart Kettle Pro (H717A) \u2014 outdoors, camera-supervised, automatic 90-second kill-switch, full per-cycle telemetry delivered to the vendor.\u201d</em></p>\n<p>The list of devices includes much more than Christmas lights. It covers ice makers, heaters and kettles, almost everything you might find in a holiday kitchen. The risks also go beyond lights flashing unexpectedly. </p>\n<p>Azdoufal says Govee\u2019s fixes appear to have closed the security flaw. However, they cannot undo any changes an attacker may have made before the fix. He recommends spending ten minutes checking your devices before connecting your Christmas decorations. After updating the app, users should review the sharing settings for each device and remove any accounts they don\u2019t recognize. They should also delete automations or scenes they didn\u2019t create and disconnect voice assistants they no longer use.</p>\n<p>Azdoufal is particularly concerned about kettles and water timers. He warns users not to leave an empty GoveeLife kettle plugged in and connected when nobody is around. \u201cA kettle gains nothing by being reachable,\u201d he wrote. The same could be said of many smart home devices that don\u2019t need to be accessible over the internet.</p>\n<p>Govee told The Verge that it had no evidence of hackers exploiting the flaw before it was fixed. The company addressed the most urgent issues from the start.</p>\n<p><em>\u201cThe token forgery was fixed on November 5 and independently verified on November 15, which closes the forging chain at the root, and the password-reset lockout was verified the same way on December 1. Govee lists every other finding here as resolved.\u201d the researcher reported.</em></p>\n<p><strong>Follow me on Twitter:</strong> <a href=\"https://twitter.com/securityaffairs\"><strong>@securityaffairs</strong></a> <strong>and</strong> <a href=\"https://www.facebook.com/sec.affairs\"><strong>Facebook</strong></a> <strong>and</strong> <a href=\"https://infosec.exchange/@securityaffairs\"><strong>Mastodon</strong></a></p>\n<p><a href=\"http://www.linkedin.com/pub/pierluigi-paganini/b/742/559\"><strong>Pierluigi\u00a0Paganini</strong></a><strong></strong></p>\n<p><strong>(</strong><a href=\"http://securityaffairs.co/wordpress/\"><strong>SecurityAffairs</strong></a> <strong>\u2013\u00a0hacking,\u00a0Christmas Smart Lights)</strong></p>\n<p></p>",
+      "link": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
+      "source": "Security Affairs",
+      "feed_type": "news",
+      "type": "security-news-media",
+      "type_label": "Security News & Media",
+      "published": "2026-12-18T21:17:31+00:00",
+      "published_ts": 1797628651,
+      "smart_groups": [
+        "Crypto / Web3",
+        "IoT & Embedded Security",
+        "DevSecOps"
+      ],
+      "curated": true
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+      "summary_html": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer \u2013 Cybercrime",
+      "feed_type": "news",
+      "type": "cybercrime-underground",
+      "type_label": "Cybercrime & Underground",
+      "published": "2026-12-18T21:11:31+00:00",
+      "published_ts": 1797628291,
+      "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "summary": "mining and AI data centers",
+      "summary_html": "mining and AI data centers",
+      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph.com News",
+      "feed_type": "news",
+      "type": "crypto-blockchain-security",
+      "type_label": "Crypto & Blockchain Security",
+      "published": "2026-12-18T21:09:22+00:00",
+      "published_ts": 1797628162,
+      "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+      "summary_html": "<p></p><p>A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.</p>",
+      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph.com News",
+      "feed_type": "news",
+      "type": "crypto-blockchain-security",
+      "type_label": "Crypto & Blockchain Security",
+      "published": "2026-12-18T20:49:01+00:00",
+      "published_ts": 1797626941,
+      "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+      "summary_html": "<p></p><p>The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.</p>",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph.com News",
+      "feed_type": "news",
+      "type": "crypto-blockchain-security",
+      "type_label": "Crypto & Blockchain Security",
+      "published": "2026-12-18T20:42:03+00:00",
+      "published_ts": 1797626523,
+      "smart_groups": [],
+      "curated": false
+    },
     {
       "title": "Critical VMware vulnerabilities allow code execution on the host",
       "summary": "Broadcom on Thursday published advisories about four critical vulnerabilities in VMware, but the good news is that there are no reports, yet, of active exploitation, and Broadcom has issued patches for three of the four. The first advisory featured 13 fixes, including those for three critical issues: CVE-2026-149556 , severity 9.3: VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with local administrative privileges on a virtual machine with 3D graphics acceleration enabled may exploit this issue to execute code on the host. CVE-2026-149557 , severity 9.3: VMware Workstation and Fusion contain a heap-overflow vulnerability in the shared folders feature supporting 9PFS. \u201cA malicious actor with local administrative privileges on a virtual machine that has shared folders enabled may exploit this issue to execute code on the host. The 9PFS feature is disabled by default.\u201d CVE-2026-149558 , severity 9.3: Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter that could allow a malicious actor with administrative privileges to execute code on the host. Of the remaining flaws, eight were rated Important in severity, and the remainder were considered Moderate. There are no workarounds for any of the issues; patching must be performed. The second advisory issued Thursday focused on CVE-2026-126533 , with a CVSS score of 9.9. It describes a server side request forgery (SSRF) vulnerability in Kubernetes\u2019s kube-controller-manager and k8s.io/client-go. Broadcom said it has workarounds for the bug, but no patch yet. In the advisory, Broadcom said, \u201cKubernetes\u2019 kube-controller-manager and k8s.io/client-go expose the garbage collector\u2019s privileged service account, granting cluster-wide access across every namespace of the affected cluster and of any Kubernetes clusters it manages. A malicious actor with the ability to create/modify objects on an affected Kubernetes cluster in the impacted Broadcom products may exploit this issue to gain cluster-wide access.\u201d These advisories follow two sets of critical fixes in November, each of which featured an authentication bypass in vCenter . One arrived just before US Thanksgiving . Concerns differ Krishnavamsi Gujju , a software development engineer at Amazon, said he was not especially concerned about the first three bugs (CVE-2026-149556, CVE-2026-149557 and CVE-2026-149558) because \u201can attacker would need administrative access inside a virtual machine to exploit them. Only one affects ESX, and it requires 3D acceleration to be enabled. The other two affect VMware Workstation and Fusion.\u201d But the fourth vulnerability involving Kubernetes is more problematic, he said. That one \u201cis particularly concerning, because someone with permission to create or modify objects in an affected cluster could potentially gain access across the cluster through a privileged service account,\u201d he noted. \u201cThe bigger takeaway is that virtualization infrastructure needs the same level of security attention as the applications running on it. A vulnerability at the hypervisor or cluster level can potentially put multiple workloads at risk.\u201d Frank Dickson , principal analyst at Dickson Research, on the other hand, pointed out that the escape flaws are very problematic because an attacker who controls one virtual machine can break out and run code on the host that runs all the others. \u201cThe three escape bugs sit in the virtual hardware VMware hands each machine: the 3D graphics device, the shared-folder feature, and the network adapter,\u201d he said. \u201cAn administrator inside a guest feeds that virtual device bad data and ends up running code on the host underneath.\u201d He noted, \u201cthe exposure is sharpest where outsiders already have administrator rights inside a virtual machine: hosting providers, virtual desktop farms, and training labs. For them, the attacker does not need to break in first. The customer already holds the access the attack requires.\u201d",
@@ -498,22 +684,6 @@
       "curated": false
     },
     {
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "summary_html": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph.com News",
-      "feed_type": "news",
-      "type": "crypto-blockchain-security",
-      "type_label": "Crypto & Blockchain Security",
-      "published": "2026-12-18T14:43:56+00:00",
-      "published_ts": 1797605036,
-      "smart_groups": [
-        "Crypto / Web3"
-      ],
-      "curated": false
-    },
-    {
       "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
       "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw.",
       "summary_html": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &amp; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/\">In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
@@ -744,7 +914,18 @@
       "smart_groups": [
         "Cloud / SaaS"
       ],
-      "curated": false
+      "curated": false,
+      "story_id": "f05550628616",
+      "story_size": 2,
+      "story_primary": true,
+      "story_others": [
+        {
+          "source": "Cyber Security News (FeedBurner)",
+          "title": "Microsoft\u2019s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+          "link": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
+          "published_ts": 1797648543
+        }
+      ]
     },
     {
       "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
@@ -1318,7 +1499,18 @@
       "smart_groups": [
         "Crypto / Web3"
       ],
-      "curated": false
+      "curated": false,
+      "story_id": "8f64ba1416ff",
+      "story_size": 2,
+      "story_primary": true,
+      "story_others": [
+        {
+          "source": "Decrypt",
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+          "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "published_ts": 1797629762
+        }
+      ]
     },
     {
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
