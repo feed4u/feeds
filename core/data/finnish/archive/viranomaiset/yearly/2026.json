@@ -42,6 +42,173 @@
     "curated": false
   },
   {
+    "title": "Microsoft: Accelerating the transition to stronger cryptography",
+    "summary": "Adopting post-quantum and hybrid cryptography at scale is a significant effort, one we have been working on for years through the Microsoft Quantum Safe Program (QSP). Until now, our goal was to transition critical products and services to hybrid cryptography (existing and PQC algorithms, used together) by 2029. Given recent advances in AI, we are accelerating our target to the end of 2027. No single company can do this alone. We are committed to working with partners across the industry, and have joined the Post-Quantum Cryptography Alliance (PQCA), a Linux Foundation project established in 2024 to advance the development and adoption of cryptography designed to withstand attacks from quantum computers. And lastly, we’re developing new solutions to help you mitigate your cryptographic risk. To help we are building an integrated approach to cryptographic security that brings together the full Microsoft cyber stack to enable organizations to discover cryptographic assets – certificates, algorithms, libraries, and dependencies – across applications, infrastructure, and source code, then assess, prioritize, and remediate the risks they carry.",
+    "summary_html": "Adopting post-quantum and hybrid cryptography at scale is a significant effort, one we have been working on for years through the Microsoft Quantum Safe Program (QSP).\n\nUntil now, our goal was to transition critical products and services to hybrid cryptography (existing and PQC algorithms, used together)  by 2029. Given recent advances in AI, we are accelerating our target to the end of 2027.\n\nNo single company can do this alone. We are committed to working with partners across the industry, and have joined the Post-Quantum Cryptography Alliance (PQCA), a Linux Foundation project established in 2024 to advance the development and adoption of cryptography designed to withstand attacks from quantum computers.\n\nAnd lastly, we’re developing new solutions to help you mitigate your cryptographic risk. To help we are building an integrated approach to cryptographic security that brings together the full Microsoft cyber stack to enable organizations to discover cryptographic assets – certificates, algorithms, libraries, and dependencies – across applications, infrastructure, and source code, then assess, prioritize, and remediate the risks they carry.",
+    "link": "https://www.microsoft.com/en-us/trust-center/security/ai-accelerated-cryptographic-risk",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:16+00:00",
+    "published_ts": 1797735616,
+    "smart_groups": [
+      "Teknologia & Tiede"
+    ],
+    "curated": true
+  },
+  {
+    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+    "summary": "1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production. While 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails. 1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure. The company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts. Recovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters. Until its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources. Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials. The use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion. The password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing.",
+    "summary_html": "1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code.\n\nThe Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment.\n\nThe trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer.\n\n\nThe company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools.\n\nHaving pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production.\n\nWhile 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches.\n\nThe malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails.\n\n1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure.\n\nThe company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts.\n\nRecovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters.\n\nUntil its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources.\n\nInbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials.\n\nThe use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion.\n\nThe password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing.",
+    "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:15+00:00",
+    "published_ts": 1797735615,
+    "smart_groups": [
+      "Teknologia & Tiede"
+    ],
+    "curated": true
+  },
+  {
+    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+    "summary": "His Majesty’s Revenue and Customs (HMRC) — the British tax agency — knew about a nearly six-year-old flaw in one of its servers and decided not to fix it. Five months later, hackers exploited the flaw to steal the names and addresses of 8.5 million people who still have not been informed about the breach. The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017. According to the reprimand, HMRC only learned of the vulnerability in its systems in March 2023. At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat. However, the imminent migration deadline slipped and later that year hackers used the vulnerability to break into HMRC’s servers, without the agency detecting the intrusion. In January 2024, three months after the attackers’ last recorded activity in HMRC’s systems, Britain’s National Cyber Security Centre alerted HMRC to the breach. As of publication, HMRC has still not told the 8.5 million people affected that their data was compromised.",
+    "summary_html": "His Majesty’s Revenue and Customs (HMRC) — the British tax agency — knew about a nearly six-year-old flaw in one of its servers and decided not to fix it. Five months later, hackers exploited the flaw to steal the names and addresses of 8.5 million people who still have not been informed about the breach.\n\nThe Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.\n\nAccording to the reprimand, HMRC only learned of the vulnerability in its systems in March 2023. At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat.\n\nHowever, the imminent migration deadline slipped and later that year hackers used the vulnerability to break into HMRC’s servers, without the agency detecting the intrusion.\n\nIn January 2024, three months after the attackers’ last recorded activity in HMRC’s systems, Britain’s National Cyber Security Centre alerted HMRC to the breach.\n\nAs of publication, HMRC has still not told the 8.5 million people affected that their data was compromised.",
+    "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:14+00:00",
+    "published_ts": 1797735614,
+    "smart_groups": [
+      "Teknologia & Tiede"
+    ],
+    "curated": true
+  },
+  {
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks.",
+    "summary_html": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks.",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:13+00:00",
+    "published_ts": 1797735613,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
+    "summary_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:12+00:00",
+    "published_ts": 1797735612,
+    "smart_groups": [],
+    "curated": true
+  },
+  {
+    "title": "Poland Raises Cyber Alert After Energy Sector Attacks",
+    "summary": "Poland has heightened cybersecurity measures across state institutions following cyberattacks at two state-controlled energy companies. Orlen had to shut down some IT systems following a \"serious cyberattack\" on Thursday morning and warned of disruptions to card payments at fuel stations. Tauron underwent a data breach Thursday likely concerning \"personal data of a significant customer base\" stored in the IT systems of two electricity and gas sales units. \"In response to the intensification of cyberattacks, state institutions are operating at an elevated state of readiness,\" Deputy Prime Minister and Minister of Digital Affairs Krzysztof Gawkowski wrote on X Friday. \"Poland's cyberspace is being monitored 24/7.\" Gawkowski pointed to autonomous artificial intelligence agents for an intensified threat landscape and urged the public sector to follow an advisory on cyber resilience and ransomware attack response published by CERT Polska a day before the incidents. The attack on Orlen affected operations at 30 gas stations in Lithuania, around 100 stations in Slovakia, subsidiary Orlen Unipetrol in Czech Republic and at the Warsaw Chopin Airport where aircraft refueling was delayed, said the Slovak Critical Infrastructure Association.",
+    "summary_html": "Poland has heightened cybersecurity measures across state institutions following cyberattacks at two state-controlled energy companies.\n\nOrlen had to shut down some IT systems following a \"serious cyberattack\" on Thursday morning and warned of disruptions to card payments at fuel stations.\n\nTauron underwent a data breach Thursday likely concerning \"personal data of a significant customer base\" stored in the IT systems of two electricity and gas sales units.\n\n\"In response to the intensification of cyberattacks, state institutions are operating at an elevated state of readiness,\" Deputy Prime Minister and Minister of Digital Affairs Krzysztof Gawkowski wrote on X Friday. \"Poland's cyberspace is being monitored 24/7.\"\n\nGawkowski pointed to autonomous artificial intelligence agents for an intensified threat landscape and urged the public sector to follow an advisory on cyber resilience and ransomware attack response published by CERT Polska a day before the incidents.\n\nThe attack on Orlen affected operations at 30 gas stations in Lithuania, around 100 stations in Slovakia, subsidiary Orlen Unipetrol in Czech Republic and at the Warsaw Chopin Airport where aircraft refueling was delayed, said the Slovak Critical Infrastructure Association.",
+    "link": "https://www.databreachtoday.com/poland-raises-cyber-alert-after-energy-sector-attacks-a-33756",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:11+00:00",
+    "published_ts": 1797735611,
+    "smart_groups": [
+      "Teknologia & Tiede"
+    ],
+    "curated": true
+  },
+  {
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. The company says that the incident impacts up to 2.24 million customer registration records and up to 6 million shipping transaction records. The hacker may have also obtained already sold digital game codes used for some Konami games and downloadable content.",
+    "summary_html": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.\n\nThe company says that the incident impacts up to 2.24 million customer registration records and up to 6 million shipping transaction records.\n\nThe hacker may have also obtained already sold digital game codes used for some Konami games and downloadable content.",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:10+00:00",
+    "published_ts": 1797735610,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. FreshBooks provides accounting, invoicing, payment processing, expense management, and payroll services to businesses and accounting professionals. BleepingComputer has received numerous tips from FreshBooks customers since Thursday, reporting that they couldn't access their client information, invoices, accounting records, and other business-critical services. The company initially said the outage was due to emergency maintenance on its status page, posted at 9:21 AM ET on December 17. After issuing multiple updates throughout Thursday without providing a recovery timeline, FreshBooks said that services would remain unavailable through Friday, with a potential weekend restoration.",
+    "summary_html": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.\n\nFreshBooks provides accounting, invoicing, payment processing, expense management, and payroll services to businesses and accounting professionals.\n\nBleepingComputer has received numerous tips from FreshBooks customers since Thursday, reporting that they couldn't access their client information, invoices, accounting records, and other business-critical services.\n\nThe company initially said the outage was due to emergency maintenance on its status page, posted at 9:21 AM ET on December 17.\n\nAfter issuing multiple updates throughout Thursday without providing a recovery timeline, FreshBooks said that services would remain unavailable through Friday, with a potential weekend restoration.",
+    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:09+00:00",
+    "published_ts": 1797735609,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Saitko viestin Ikealta? Liittyy tietoturvamurtoon",
+    "summary": "Ikea tiedottaa tietoturvaloukkauksesta. Huonekalujätti Ikea tiedottaa hiljattain tapahtuneesta tietoturvaloukkauksesta, joka koskee Ikean asiakkaiden tuotearvioita ja -arvosteluja hallinnoivaa ulkopuolista palveluntarjoajaa. Ikea on lähettänyt asiasta myös viestejä asiakkailleen. – Palveluntarjoaja on vahvistanut, että sen järjestelmissä oleviin tiettyjen IKEA-asiakkaiden henkilötietoihin on päästy käsiksi luvattomasti ja tietoja on kopioitu, Ikea tiedottaa. Ikean mukaan palveluntarjoaja on kertonut, että tietoturvaloukkaus on saatu hallintaan.",
+    "summary_html": "Ikea tiedottaa tietoturvaloukkauksesta.\n\nHuonekalujätti Ikea tiedottaa hiljattain tapahtuneesta tietoturvaloukkauksesta, joka koskee Ikean asiakkaiden tuotearvioita ja -arvosteluja hallinnoivaa ulkopuolista palveluntarjoajaa.\n\nIkea on lähettänyt asiasta myös viestejä asiakkailleen.\n\n– Palveluntarjoaja on vahvistanut, että sen järjestelmissä oleviin tiettyjen IKEA-asiakkaiden henkilötietoihin on päästy käsiksi luvattomasti ja tietoja on kopioitu, Ikea tiedottaa.\n\nIkean mukaan palveluntarjoaja on kertonut, että tietoturvaloukkaus on saatu hallintaan.",
+    "link": "https://www.mtvuutiset.fi/artikkeli/saitko-viestin-ikealta-liittyy-tietoturvamurtoon/9437570",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:08+00:00",
+    "published_ts": 1797735608,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Vuosien laiminlyönti uhkaa nyt suomalaisyrityksiä – ”Tiirikan tekemistä”",
+    "summary": "Tekoälyn kehitys tekee vanhoista tietoturvaongelmista entistä ajankohtaisempia. Aihe nousi tällä viikolla laajaan keskusteluun, kun monen suomalaisyrityksen asiakastiedot joutuivat tietomurron kohteeksi Yotpo-asiakastietojärjestelmän kautta. F-Securen tietoturvatutkija Laura Kankaalan mukaan internetissä on teknisiä haavoittuvuuksia, jotka ovat olleet olemassa pitkään, mutta niiden hyödyntäminen on aiemmin vaatinut erityistä osaamista. Tekoäly helpottaa haavoittuvuuksien löytämistä ja hyökkäyskeinojen kehittämistä. ”Tekoäly helpottaa nimenomaan sivureitin löytämistä, sitä tiirikan tekemistä, hyökkäyskeinon kehittämistä, mikä aikaisemmin oli itse asiassa vähän isompi pullonkaula, koska se saattoi vaatia tiettyä tietoturvaosaamista tai hakkerointiosaamista”, Kankaala sanoi Kauppalehden Talousaamussa perjantaina. Kankaala arvioi, että uhkien muuttuessa puolustuksen perusperiaatteet pysyvät samoina. Organisaatioiden on estettävä haavoittuvuuksien hyväksikäyttöä, havaittava poikkeava toiminta ja varauduttava palautumaan mahdollisesta hyökkäyksestä. Hän painottaa, että valmistautumisen pitää kattaa koko organisaatio. ”Tässä on lähtökohtaisesti ongelmana myös se, että tietoturva on historiallisesti ollut hyvin pitkälti aliresurssoitua.” Pitkään jatkunut vähäinen panostus näkyy Kankaalan mukaan korjaustarpeena. Tietoturvan taso vaihtelee organisaatioittain, eikä tilannetta voi ratkaista yhdellä hankinnalla. ”Meillä on ihan valtava tietoturvavelka, mitä me joudutaan tällä hetkellä myös korjaamaan.” Kankaalan mukaan yritysten tulisi investoida tietoturvaan ja viedä se laaja-alaisesti osaksi organisaation toimintaa. Työ ei pääty siihen, että käyttöön otetaan uusi järjestelmä tai palvelu. ”Tietoturvassa ei ole vain yhtä asiaa, minkä voi ostaa, vaan se on polku, mitä pitää jatkuvasti kulkea koko organisaation elinkaaren aikana.”",
+    "summary_html": "Tekoälyn kehitys tekee vanhoista tietoturvaongelmista entistä ajankohtaisempia. Aihe nousi tällä viikolla laajaan keskusteluun, kun monen suomalaisyrityksen asiakastiedot joutuivat tietomurron kohteeksi Yotpo-asiakastietojärjestelmän kautta.\n\nF-Securen tietoturvatutkija Laura Kankaalan mukaan internetissä on teknisiä haavoittuvuuksia, jotka ovat olleet olemassa pitkään, mutta niiden hyödyntäminen on aiemmin vaatinut erityistä osaamista. Tekoäly helpottaa haavoittuvuuksien löytämistä ja hyökkäyskeinojen kehittämistä.\n\n”Tekoäly helpottaa nimenomaan sivureitin löytämistä, sitä tiirikan tekemistä, hyökkäyskeinon kehittämistä, mikä aikaisemmin oli itse asiassa vähän isompi pullonkaula, koska se saattoi vaatia tiettyä tietoturvaosaamista tai hakkerointiosaamista”, Kankaala sanoi Kauppalehden Talousaamussa perjantaina.\n\nKankaala arvioi, että uhkien muuttuessa puolustuksen perusperiaatteet pysyvät samoina. Organisaatioiden on estettävä haavoittuvuuksien hyväksikäyttöä, havaittava poikkeava toiminta ja varauduttava palautumaan mahdollisesta hyökkäyksestä. Hän painottaa, että valmistautumisen pitää kattaa koko organisaatio.\n\n”Tässä on lähtökohtaisesti ongelmana myös se, että tietoturva on historiallisesti ollut hyvin pitkälti aliresurssoitua.”\n\nPitkään jatkunut vähäinen panostus näkyy Kankaalan mukaan korjaustarpeena. Tietoturvan taso vaihtelee organisaatioittain, eikä tilannetta voi ratkaista yhdellä hankinnalla.\n\n”Meillä on ihan valtava tietoturvavelka, mitä me joudutaan tällä hetkellä myös korjaamaan.”\n\nKankaalan mukaan yritysten tulisi investoida tietoturvaan ja viedä se laaja-alaisesti osaksi organisaation toimintaa. Työ ei pääty siihen, että käyttöön otetaan uusi järjestelmä tai palvelu.\n\n”Tietoturvassa ei ole vain yhtä asiaa, minkä voi ostaa, vaan se on polku, mitä pitää jatkuvasti kulkea koko organisaation elinkaaren aikana.”",
+    "link": "https://www.kauppalehti.fi/uutiset/a/c14e6892-958b-4337-b46f-af7431cd4bc2?utm_source=rss",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:07+00:00",
+    "published_ts": 1797735607,
+    "smart_groups": [
+      "Teknologia & Tiede"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Analyysi: Suomessa saa tunnustamalla anteeksi jopa järjestäy­tyneeseen rikollisryhmään kuulumisen",
+    "summary": "Ruotsalainen nainen ja mies saivat yli kahden vuoden tuomiot törkeästä rahanpesusta ja törkeästä petoksesta. Tuomitut ovat päätekijöitä laajassa talousrikosten kokonaisuudessa, jonka poliisi on nimennyt Case Crookiksi. Kokonaisuudessa on ollut satoja epäiltyjä ja ainakin 220 suomalaista uhria, joilta vietiin noin 2,8 miljoonaa euroa. Suurin osa rikollisten huijaamista ihmisistä on eläkeläisiä, jotka menettivät elinikäiset säästönsä. Kahden päätekijän hankkimille tileille oli siirretty rahaa yli miljoona euroa. Osa on menettänyt yli 100 000 euroa. Haastehakemuksissa aluesyyttäjät Antti Kolehmainen ja Antonia Istomin-Salmelainen hakivat vastaajille tuomioita, jotka oli kuorrutettu koventamisperusteella. Syytetyt olivat toimineet osana järjestäytynyttä rikollisryhmää ja rikokset olivat olleet suunnitelmallisia. Koventamisperusteet putosivat pois vaateista ennen kuin oikeuskäsittely alkoi. Perusteena oli se, että syytetyt olivat tunnustaneet rikoksensa. Jos unohdetaan ankaroittaminen ja lievennys, jo lähtökohta oli rangaistusasteikon alapäästä. Törkeästä rahanpesusta voi saada enimmillään kuusi vuotta ehdotonta vankeutta ja törkeästä petoksesta neljä. Jos Case Crookin kohdalla törkeistä petoksista ei saa lähellekään maksimirangaistuksia, mistä saa?",
+    "summary_html": "Ruotsalainen nainen ja mies saivat yli kahden vuoden tuomiot törkeästä rahanpesusta ja törkeästä petoksesta. Tuomitut ovat päätekijöitä laajassa talousrikosten kokonaisuudessa, jonka poliisi on nimennyt Case Crookiksi.\n\nKokonaisuudessa on ollut satoja epäiltyjä ja ainakin 220 suomalaista uhria, joilta vietiin noin 2,8 miljoonaa euroa. Suurin osa rikollisten huijaamista ihmisistä on eläkeläisiä, jotka menettivät elinikäiset säästönsä.\n\nKahden päätekijän hankkimille tileille oli siirretty rahaa yli miljoona euroa. Osa on menettänyt yli 100 000 euroa.\n\nHaastehakemuksissa aluesyyttäjät Antti Kolehmainen ja Antonia Istomin-Salmelainen hakivat vastaajille tuomioita, jotka oli kuorrutettu koventamisperusteella. Syytetyt olivat toimineet osana järjestäytynyttä rikollisryhmää ja rikokset olivat olleet suunnitelmallisia.\n\nKoventamisperusteet putosivat pois vaateista ennen kuin oikeuskäsittely alkoi. Perusteena oli se, että syytetyt olivat tunnustaneet rikoksensa.\n\nJos unohdetaan ankaroittaminen ja lievennys, jo lähtökohta oli rangaistusasteikon alapäästä. Törkeästä rahanpesusta voi saada enimmillään kuusi vuotta ehdotonta vankeutta ja törkeästä petoksesta neljä.\n\nJos Case Crookin kohdalla törkeistä petoksista ei saa lähellekään maksimirangaistuksia, mistä saa?",
+    "link": "https://yle.fi/a/74-20214730?origin=rss",
+    "source": "Päivittäinen uutiskooste",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-20T03:00:06+00:00",
+    "published_ts": 1797735606,
+    "smart_groups": [
+      "Teknologia & Tiede",
+      "Rikokset & Oikeus"
+    ],
+    "curated": false
+  },
+  {
     "title": "Kuolonkolari Seinäjoella Kyrönmaantiellä",
     "summary": "",
     "summary_html": "Kuolonkolari Seinäjoella Kyrönmaantiellä",
@@ -53,7 +220,18 @@
     "published": "2026-12-19T17:35:00+00:00",
     "published_ts": 1797701700,
     "smart_groups": [],
-    "curated": false
+    "curated": false,
+    "story_id": "da0027baecd6",
+    "story_size": 2,
+    "story_primary": true,
+    "story_others": [
+      {
+        "source": "Autotoday",
+        "title": "Kuolonkolari Seinäjoella Kyrönmaantiellä",
+        "link": "https://autotoday.fi/kuolonkolari-seinajoella-kyronmaantiella/",
+        "published_ts": 1797712281
+      }
+    ]
   },
   {
     "title": "Poliisi varoittaa Huittisten ja Alastaron rajalla olevasta villisikalaumasta",
@@ -91,6 +269,33 @@
         "title": "Poliisi varoittaa villisikalaumasta Huittisten ja Alastaron rajalla",
         "link": "https://www.maaseuduntulevaisuus.fi/metsa/bafe7d25-17ae-4ece-8246-0b267dc7c29b",
         "published_ts": 1797682601
+      }
+    ]
+  },
+  {
+    "title": "Sisä-Suomen poliisi pyytää havaintoja ryöstöstä Tampereella",
+    "summary": "",
+    "summary_html": "Sisä-Suomen poliisi pyytää havaintoja ryöstöstä Tampereella",
+    "link": "https://poliisi.fi/-/sisa-suomen-poliisi-pyytaa-havaintoja-ryostosta-tampereella",
+    "source": "Sisä-Suomen poliisilaitos",
+    "feed_type": "viranomaiset",
+    "type": "officials-authorities",
+    "type_label": "Officials & Authorities",
+    "published": "2026-12-19T08:29:00+00:00",
+    "published_ts": 1797668940,
+    "smart_groups": [
+      "Rikokset & Oikeus"
+    ],
+    "curated": false,
+    "story_id": "b72232cdc0b1",
+    "story_size": 2,
+    "story_primary": true,
+    "story_others": [
+      {
+        "source": "Tamperelainen",
+        "title": "Näitkö jotain? Poliisi pyytää havaintoja ryöstöstä Kyttälässä Tampereella",
+        "link": "https://www.tamperelainen.fi/paikalliset/10058075",
+        "published_ts": 1797670055
       }
     ]
   },

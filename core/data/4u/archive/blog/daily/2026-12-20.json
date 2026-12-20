@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-12-20T05:29:24.559077+00:00",
+  "date": "2026-12-20",
+  "total_items": 17,
+  "next_chunk": "archive/blog/daily/2026-12-19.json",
+  "items": [
+    {
+      "title": "Nora AI chatbot refuses to say who won 2020 and 2024 elections",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22\">https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973457\">https://news.ycombinator.com/item?id=50973457</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T04:29:19+00:00",
+      "published_ts": 1797740959,
+      "smart_groups": [
+        "Policy & government",
+        "Consumer AI"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Show HN: CapyRun \u2013 Turn plain-language tasks into local, sandboxed AI apps",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://capy.run/\">https://capy.run/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973385\">https://news.ycombinator.com/item?id=50973385</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://capy.run/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T04:15:15+00:00",
+      "published_ts": 1797740115,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "A new way to learn with AI",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://learn.pollium.io/\">https://learn.pollium.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973314\">https://news.ycombinator.com/item?id=50973314</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://learn.pollium.io/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T04:04:14+00:00",
+      "published_ts": 1797739454,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Show HN: AI Singularity Dashboard \u2013 A two-track CES bottleneck index",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://dyz.io/en/singularity/\">https://dyz.io/en/singularity/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973128\">https://news.ycombinator.com/item?id=50973128</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://dyz.io/en/singularity/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T03:28:44+00:00",
+      "published_ts": 1797737324,
+      "smart_groups": [
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://tokenppr.com/\">https://tokenppr.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972917\">https://news.ycombinator.com/item?id=50972917</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://tokenppr.com/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T02:50:49+00:00",
+      "published_ts": 1797735049,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Preview seed fixture (rolling)",
+      "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@f201c81cf572 (migration head: 20261219100000_user_signup_reported). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database \u2014 it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.",
+      "summary_html": "<p>Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@f201c81cf572 (migration head: 20261219100000_user_signup_reported). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d  --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database \u2014 it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.</p>",
+      "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
+      "source": "AutoGPT Releases - GitHub releases for AutoGPT",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T02:19:30+00:00",
+      "published_ts": 1797733170,
+      "smart_groups": [
+        "Agents & automation",
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Models' stances on AI debates depend on who's asking",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://sophronresearch.org/singularity-sycophancy/\">https://sophronresearch.org/singularity-sycophancy/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972684\">https://news.ycombinator.com/item?id=50972684</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://sophronresearch.org/singularity-sycophancy/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T02:15:09+00:00",
+      "published_ts": 1797732909,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Alibaba's HappyWan model drives AI revenue past growth target",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target\">https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972396\">https://news.ycombinator.com/item?id=50972396</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T01:28:24+00:00",
+      "published_ts": 1797730104,
+      "smart_groups": [
+        "Business & funding"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI observability vs. evals: Why you need both (with real examples)",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://posthog.com/blog/ai-observability-vs-ai-evals\">https://posthog.com/blog/ai-observability-vs-ai-evals</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972380\">https://news.ycombinator.com/item?id=50972380</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+      "link": "https://posthog.com/blog/ai-observability-vs-ai-evals",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T01:26:10+00:00",
+      "published_ts": 1797729970,
+      "smart_groups": [
+        "Infra & model ops"
+      ],
+      "curated": false
+    },
+    {
+      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.bbc.co.uk/news/articles/cwgklldrp8lko\">https://www.bbc.co.uk/news/articles/cwgklldrp8lko</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972253\">https://news.ycombinator.com/item?id=50972253</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T01:07:34+00:00",
+      "published_ts": 1797728854,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community\">https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972232\">https://news.ycombinator.com/item?id=50972232</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T01:03:22+00:00",
+      "published_ts": 1797728602,
+      "smart_groups": [
+        "Energy & data centers"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/\">https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971964\">https://news.ycombinator.com/item?id=50971964</a></p>\n<p>Points: 5</p>\n<p># Comments: 12</p>",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T00:25:05+00:00",
+      "published_ts": 1797726305,
+      "smart_groups": [
+        "Security & misuse",
+        "Energy & data centers"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Meta bringing in AI token budgets for employees as it tries to rein in costs",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs\">https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971948\">https://news.ycombinator.com/item?id=50971948</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+      "link": "https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T00:22:49+00:00",
+      "published_ts": 1797726169,
+      "smart_groups": [
+        "Work & society"
+      ],
+      "curated": false
+    },
+    {
+      "title": "China leaps ahead with AI-powered sewage treatment",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471\">https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971932\">https://news.ycombinator.com/item?id=50971932</a></p>\n<p>Points: 3</p>\n<p># Comments: 2</p>",
+      "link": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T00:20:09+00:00",
+      "published_ts": 1797726009,
+      "smart_groups": [
+        "Policy & government"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk\">https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971844\">https://news.ycombinator.com/item?id=50971844</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T00:08:53+00:00",
+      "published_ts": 1797725333,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false,
+      "story_id": "98ec4e6678a0",
+      "story_size": 2
+    },
+    {
+      "title": "A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities\">https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971775\">https://news.ycombinator.com/item?id=50971775</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T00:01:31+00:00",
+      "published_ts": 1797724891,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
+      "summary": "I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it. I've been thinking that we've been thinking of misalignment as an emergent phenomenon, when the easier explanation might be that it'll be the humans in control that will induce such behavior (most likely directly). As long as humans are in the loop, how would a perfectly aligned model be ever safe from tampering? Or am I missing something here? I'd love to learn from other folks. (Sorry for the stifled title, had to edit it to fit the given character length)",
+      "summary_html": "<p>I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it.<p>I've been thinking that we've been thinking of misalignment as an emergent phenomenon, when the easier explanation might be that it'll be the humans in control that will induce such behavior (most likely directly). As long as humans are in the loop, how would a perfectly aligned model be ever safe from tampering?<p>Or am I missing something here? I'd love to learn from other folks.<p>(Sorry for the stifled title, had to edit it to fit the given character length)</p>\n\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971763\">https://news.ycombinator.com/item?id=50971763</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p></p></p></p>",
+      "link": "https://news.ycombinator.com/item?id=50971763",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-20T00:00:38+00:00",
+      "published_ts": 1797724838,
+      "smart_groups": [
+        "Safety & alignment"
+      ],
+      "curated": false
+    }
+  ]
+}
