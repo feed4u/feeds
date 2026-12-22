@@ -1,9 +1,186 @@
 {
-  "generated_at": "2026-12-22T16:09:13.174448+00:00",
+  "generated_at": "2026-12-22T21:45:18.177458+00:00",
   "date": "2026-12-22",
-  "total_items": 24,
+  "total_items": 35,
   "next_chunk": "archive/videos/daily/2026-12-21.json",
   "items": [
+    {
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "summary": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points (74.10\u219280.24) and 4.40 HELMET points (42.97\u219247.37). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling. Authors: Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang Links: Homepage: https://ykilcher.com Merch: https://ykilcher.com/merch YouTube: https://www.youtube.com/c/yannickilcher Twitter: https://twitter.com/ykilcher Discord: https://ykilcher.com/discord LinkedIn: https://www.linkedin.com/in/ykilcher If you want to support me, the best thing to do is to share out the content :) If you want to support me financially (completely optional and voluntary, but a lot of people have asked for this): SubscribeStar: https://www.subscribestar.com/yannickilcher Patreon: https://www.patreon.com/yannickilcher Bitcoin (BTC): bc1q49lsw3q325tr58ygf8sudx2dqfguclvngvy2cq Ethereum (ETH): 0x7ad3513E3B8f66799f507Aa7874b1B0eBC7F85e2 Litecoin (LTC): LQW2TRyKYetVC8WjFkhpPhtpbDM4Vw7r9m Monero (XMR): 4ACL8AGrEo5hAir8A9CeVrW8pEauWvnp1WnSDZxW7tziCDLhZAGsgzhRQABDnFy8yuM9fWJDviJPHKRjV4FWt19CJZN9D4n",
+      "summary_html": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points (74.10\u219280.24) and 4.40 HELMET points (42.97\u219247.37). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.\n\nAuthors: Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang\n\nLinks:\nHomepage: https://ykilcher.com\nMerch: https://ykilcher.com/merch\nYouTube: https://www.youtube.com/c/yannickilcher\nTwitter: https://twitter.com/ykilcher\nDiscord: https://ykilcher.com/discord\nLinkedIn: https://www.linkedin.com/in/ykilcher\n\nIf you want to support me, the best thing to do is to share out the content :)\n\nIf you want to support me financially (completely optional and voluntary, but a lot of people have asked for this):\nSubscribeStar: https://www.subscribestar.com/yannickilcher\nPatreon: https://www.patreon.com/yannickilcher\nBitcoin (BTC): bc1q49lsw3q325tr58ygf8sudx2dqfguclvngvy2cq\nEthereum (ETH): 0x7ad3513E3B8f66799f507Aa7874b1B0eBC7F85e2\nLitecoin (LTC): LQW2TRyKYetVC8WjFkhpPhtpbDM4Vw7r9m\nMonero (XMR): 4ACL8AGrEo5hAir8A9CeVrW8pEauWvnp1WnSDZxW7tziCDLhZAGsgzhRQABDnFy8yuM9fWJDviJPHKRjV4FWt19CJZN9D4n",
+      "link": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "source": "Yannic Kilcher",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T20:26:15+00:00",
+      "published_ts": 1797971175,
+      "smart_groups": [
+        "Research & papers"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Serve Open Models with Serverless Inference in CoreWeave Forge",
+      "summary": "Serverless Inference in CoreWeave Forge runs open models and your fine-tuned LoRA weights behind an OpenAI-compatible API, with no infrastructure to manage and pricing based on the tokens you use. In this demo, we browse and compare models in the catalog, test prompts in the playground, and run a content review agent while CoreWeave Agent Lens traces every turn and tool call. We also show how CoreWeave ARIA analyzes those traces to recommend a model, how evaluations in CoreWeave Forge confirm the choice, and where Dedicated Inference and Inference on CKS fit when you need more control. \u23f3Timestamps: 0:00 Introducing Serverless Inference in CoreWeave Forge 1:02 Challenges of serving open models yourself 1:28 How Serverless Inference addresses these challenges 1:50 Serving LoRA weights and tracing requests in CoreWeave Forge 2:46 Browsing and comparing models in the catalog 3:19 Testing prompts in the playground 3:46 A content review agent example 4:48 Exploring agent activity with CoreWeave Agent Lens 5:47 Analyzing model performance with CoreWeave ARIA 6:43 Running and comparing model evaluations 7:56 Choosing a model and planning the next iteration 8:53 Dedicated Inference and Inference on CKS 9:24 Conclusion and invitation to try Serverless Inference",
+      "summary_html": "Serverless Inference in CoreWeave Forge runs open models and your fine-tuned LoRA weights behind an OpenAI-compatible API, with no infrastructure to manage and pricing based on the tokens you use. In this demo, we browse and compare models in the catalog, test prompts in the playground, and run a content review agent while CoreWeave Agent Lens traces every turn and tool call. We also show how CoreWeave ARIA analyzes those traces to recommend a model, how evaluations in CoreWeave Forge confirm the choice, and where Dedicated Inference and Inference on CKS fit when you need more control.\n\n\u23f3Timestamps:\n0:00 Introducing Serverless Inference in CoreWeave Forge\n1:02 Challenges of serving open models yourself\n1:28 How Serverless Inference addresses these challenges\n1:50 Serving LoRA weights and tracing requests in CoreWeave Forge\n2:46 Browsing and comparing models in the catalog\n3:19 Testing prompts in the playground\n3:46 A content review agent example\n4:48 Exploring agent activity with CoreWeave Agent Lens\n5:47 Analyzing model performance with CoreWeave ARIA\n6:43 Running and comparing model evaluations\n7:56 Choosing a model and planning the next iteration\n8:53 Dedicated Inference and Inference on CKS\n9:24 Conclusion and invitation to try Serverless Inference",
+      "link": "https://www.youtube.com/watch?v=uz2WtnrDw6o",
+      "source": "Weights & Biases",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T20:20:14+00:00",
+      "published_ts": 1797970814,
+      "smart_groups": [
+        "Infra & model ops"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI and the Human Driver in Formula 1",
+      "summary": "Jenson Button and CoreWeave CMO Jean English on the partnership between AI and humans in Formula 1, from simulation to the AI research tunnel CoreWeave sponsors with Aston Martin. From the Day 2 keynote at Fully Connected 2026. Catch all of Fully Connected on-demand: https://crwv.co/uuLZF",
+      "summary_html": "Jenson Button and CoreWeave CMO Jean English on the partnership between AI and humans in Formula 1, from simulation to the AI research tunnel CoreWeave sponsors with Aston Martin. From the Day 2 keynote at Fully Connected 2026.\n\nCatch all of Fully Connected on-demand: https://crwv.co/uuLZF",
+      "link": "https://www.youtube.com/shorts/45DF44dC5ew",
+      "source": "Weights & Biases",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T20:00:37+00:00",
+      "published_ts": 1797969637,
+      "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "Mistral 5 Nano vs Flash: Document Extraction Speed Test",
+      "summary": "I test the new Mistral 5 Nano and Mistral 5 Flash models for document extraction with Sparrow, and compare inference time with Mistral Small 4 and Mistral Large 4. All four models gave good accuracy in my tests. Flash is very fast, on par with Mistral Small 4, and Nano is faster than Mistral Large 4. The models run through the Mistral API, using the Sparrow Parse backend. Sparrow is open source. Besides the Mistral API, you can also run it with open models on infrastructure you control. Try it online: https://sparrow.katanaml.io Sparrow on GitHub: https://github.com/katanaml/sparrow Want this on your own documents? We set it up on your infrastructure and run a pilot: https://katanaml.io/consulting.html More industry videos: https://www.youtube.com/playlist?list=PLMhQwmybML_A 0:00 The models 2:15 Mistral Small 4 and Large 4 5:07 Mistral 5 Nano and Flash #Sparrow #Mistral #DocumentAI",
+      "summary_html": "I test the new Mistral 5 Nano and Mistral 5 Flash models for document extraction with Sparrow, and compare inference time with Mistral Small 4 and Mistral Large 4.\n\nAll four models gave good accuracy in my tests. Flash is very fast, on par with Mistral Small 4, and Nano is faster than Mistral Large 4. The models run through the Mistral API, using the Sparrow Parse backend.\n\nSparrow is open source. Besides the Mistral API, you can also run it with open models on infrastructure you control.\n\nTry it online:\nhttps://sparrow.katanaml.io\n\nSparrow on GitHub:\nhttps://github.com/katanaml/sparrow\n\nWant this on your own documents? We set it up on your infrastructure and run a pilot:\nhttps://katanaml.io/consulting.html\n\nMore industry videos:\nhttps://www.youtube.com/playlist?list=PLMhQwmybML_A\n\n0:00 The models\n2:15 Mistral Small 4 and Large 4\n5:07 Mistral 5 Nano and Flash\n\n#Sparrow #Mistral #DocumentAI",
+      "link": "https://www.youtube.com/watch?v=QN-EVcOjus8",
+      "source": "Andrej Baranovskij",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T19:54:09+00:00",
+      "published_ts": 1797969249,
+      "smart_groups": [
+        "Infra & model ops"
+      ],
+      "curated": false
+    },
+    {
+      "title": "This 3D-Printed \u201cArm\u201d Is Freakishly Strong",
+      "summary": "Sharing the latest news and advancements in AI Discover More: \ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/ \ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter Socials: \u274c Twiter/X: https://x.com/mreflow \ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow \ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow \ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ \ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe Let\u2019s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence",
+      "summary_html": "Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools &amp; News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet\u2019s work together!\n- Brand, sponsorship &amp; business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "link": "https://www.youtube.com/shorts/SIB2b2K161o",
+      "source": "Matt Wolfe",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T19:35:10+00:00",
+      "published_ts": 1797968110,
+      "smart_groups": [
+        "Consumer AI"
+      ],
+      "curated": false
+    },
+    {
+      "title": "What Is a Software Factory? AI Coding Agents in Action",
+      "summary": "Sponsored by Google Antigravity (terms and rate limits apply) \u2192 https://antigravity.google/ Try ToneBench, my writing benchmark \u2192 https://benchmark.towardsai.com/ My upcoming book, AI Engineering for Production \u2192 https://www.louisbouchard.ai/book/?utm_source=yt-lf&utm_medium=video&utm_campaign=book I asked my coding agent to make a smaller change. It made the test smaller too, and I missed it. What is a software factory, and how much of one can you build on your own? I walk through a bug on ToneBench, the question I asked a second agent, and why the exact same command failed when I tried to automate it. 00:00 If your skill is writing code 00:50 Why I\u2019m using Google Antigravity 01:53 What is a software factory? 03:27 Where the name came from 04:57 Who checks the work? 06:18 Four steps to try on your own repo 06:39 The same ToneBench bug twice 07:07 Turn a correction into a test 08:33 Ask a second agent to challenge the test 10:36 What happens the third time? 11:28 What to save with /learn 12:29 Check the page on desktop and mobile 13:15 Why the supervised run failed 15:47 What\u2019s worth learning as an engineer? 16:49 Try this on your own repo How I set up scheduled tasks \u2192 https://youtu.be/FYnFQJ0LgPQ How I built ToneBench \u2192 https://youtu.be/ODYNKSlK30Y What\u2019s one bug you\u2019ve had to explain to your agent twice?",
+      "summary_html": "Sponsored by Google Antigravity (terms and rate limits apply) \u2192 https://antigravity.google/\nTry ToneBench, my writing benchmark \u2192 https://benchmark.towardsai.com/\nMy upcoming book, AI Engineering for Production \u2192 https://www.louisbouchard.ai/book/?utm_source=yt-lf&amp;utm_medium=video&amp;utm_campaign=book\n\nI asked my coding agent to make a smaller change. It made the test smaller too, and I missed it.\n\nWhat is a software factory, and how much of one can you build on your own? I walk through a bug on ToneBench, the question I asked a second agent, and why the exact same command failed when I tried to automate it.\n\n00:00 If your skill is writing code\n00:50 Why I\u2019m using Google Antigravity\n01:53 What is a software factory?\n03:27 Where the name came from\n04:57 Who checks the work?\n06:18 Four steps to try on your own repo\n06:39 The same ToneBench bug twice\n07:07 Turn a correction into a test\n08:33 Ask a second agent to challenge the test\n10:36 What happens the third time?\n11:28 What to save with /learn\n12:29 Check the page on desktop and mobile\n13:15 Why the supervised run failed\n15:47 What\u2019s worth learning as an engineer?\n16:49 Try this on your own repo\n\nHow I set up scheduled tasks \u2192 https://youtu.be/FYnFQJ0LgPQ\nHow I built ToneBench \u2192 https://youtu.be/ODYNKSlK30Y\n\nWhat\u2019s one bug you\u2019ve had to explain to your agent twice?",
+      "link": "https://www.youtube.com/watch?v=hCqvXM2IBGg",
+      "source": "What's AI by Louis Bouchard",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T18:05:33+00:00",
+      "published_ts": 1797962733,
+      "smart_groups": [
+        "Agents & automation",
+        "Coding & dev tools"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Build your own tool for each project",
+      "summary": "Build your own tool for each project. #GooglePartner Google Antigravity with Gemini built me a small page to review a sample 8-slide deck: keep, revise or remove on each slide, plus a comment box. The step I would copy is commenting on the plan before any code is written, which is where I asked for an ID per slide so my notes still point at the right slide after I remove one. The page that saves the comments runs on a small local server and opens in a regular browser. Try building a tool for your next project at antigravity.google Terms and rate limits apply. #short",
+      "summary_html": "Build your own tool for each project. #GooglePartner\nGoogle Antigravity with Gemini built me a small page to review a sample 8-slide deck: keep, revise or remove on each slide, plus a comment box. The step I would copy is commenting on the plan before any code is written, which is where I asked for an ID per slide so my notes still point at the right slide after I remove one. The page that saves the comments runs on a small local server and opens in a regular browser.\n\nTry building a tool for your next project at antigravity.google\nTerms and rate limits apply. #short",
+      "link": "https://www.youtube.com/shorts/R7v0fSgAJNc",
+      "source": "What's AI by Louis Bouchard",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T18:04:54+00:00",
+      "published_ts": 1797962694,
+      "smart_groups": [
+        "Infra & model ops"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI Agents Are Moving Into Our Homes",
+      "summary": "Live from AGNTCon + MCPCon North America 2026 in San Jose \ud83c\udf99\ufe0f What's the wildest thing you'd let an AI agent run? Demetrios Brinkmann sat down with Sam from the RL team at Nous Research, who has seen people point Hermes Agent at launch videos, utility bills, even a dog door. Your job? \"You're the last step in the approval workflow.\"",
+      "summary_html": "Live from AGNTCon + MCPCon North America 2026 in San Jose \ud83c\udf99\ufe0f What's the wildest thing you'd let an AI agent run? Demetrios Brinkmann sat down with Sam from the RL team at Nous Research, who has seen people point Hermes Agent at launch videos, utility bills, even a dog door. Your job? \"You're the last step in the approval workflow.\"",
+      "link": "https://www.youtube.com/shorts/LoRMl-wEWUk",
+      "source": "MLOps.community",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T17:46:28+00:00",
+      "published_ts": 1797961588,
+      "smart_groups": [
+        "Agents & automation"
+      ],
+      "curated": false
+    },
+    {
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers \ud83d\udcdd The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \ud83d\ude4f We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "summary_html": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n\ud83d\udcdd The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n\ud83d\ude4f We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "link": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "source": "Two Minute Papers",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T17:09:08+00:00",
+      "published_ts": 1797959348,
+      "smart_groups": [
+        "Research & papers",
+        "Chips & hardware"
+      ],
+      "curated": false
+    },
+    {
+      "title": "\ud83d\udea8 Claude just got a MASSIVE upgrade!",
+      "summary": "Anthropic has announced Claude Opus 5.6 & Sonnet 5.6, and things are getting seriously interesting. \ud83d\udc40 \ud83d\udcca Impressive benchmark performance \ud83d\udcbb Smarter coding and reasoning \ud83c\udfa8 Incredible 3D simulations and visualizations \u26a0\ufe0f But there\u2019s a catch \u2014 stricter AI safeguards. Are we getting more powerful AI with less freedom to use it? Would you switch to Claude Opus 5.6? Let me know in the comments! \ud83d\udc47 Follow for more AI updates, tools and tutorials. Happy prompting! \ud83d\ude80 #ClaudeAI #Anthropic #ArtificialIntelligence #AITools #AIUpdates #GenerativeAI #TechNews #AICoding #ClaudeOpus #TechReels",
+      "summary_html": "Anthropic has announced Claude Opus 5.6 &amp; Sonnet 5.6, and things are getting seriously interesting. \ud83d\udc40\n\n\ud83d\udcca Impressive benchmark performance\n\ud83d\udcbb Smarter coding and reasoning\n\ud83c\udfa8 Incredible 3D simulations and visualizations\n\u26a0\ufe0f But there\u2019s a catch \u2014 stricter AI safeguards.\n\nAre we getting more powerful AI with less freedom to use it?\n\nWould you switch to Claude Opus 5.6? Let me know in the comments! \ud83d\udc47\n\nFollow for more AI updates, tools and tutorials. Happy prompting! \ud83d\ude80\n\n#ClaudeAI #Anthropic #ArtificialIntelligence #AITools #AIUpdates #GenerativeAI #TechNews #AICoding #ClaudeOpus #TechReels",
+      "link": "https://www.youtube.com/shorts/BbKQhCT911c",
+      "source": "1littlecoder",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T16:24:48+00:00",
+      "published_ts": 1797956688,
+      "smart_groups": [
+        "Model releases"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Fully Symbolic Reasoning with LLMs (OpenAristotle)",
+      "summary": "A search rule keeps the model from smuggling in answers it already knows. By Sergiu Nistor Project page: https://towardsdatascience.com/how-prolog-makes-llm-answers-checkable-openaristotle/ ShipAI is a Towards Data Science project. Watch all the videos here: https://towardsdatascience.com/videos/ Key takeaways. 1. The model only writes one logic query; Prolog runs it over stored facts and proves the answers. 2. The model can't search for ACE inhibitors when the question doesn't mention them, so a remembered answer can't slip in. 3. Of 14 ways to write facts, plain triples scored 0.62 F1 with Claude Opus, against 0.55 for the weakest. Chapters: 0:00 Why model answers can't be checked 0:32 Asking a live question 0:55 What the model can't search 1:19 Prolog proves the answers 2:02 Comparing 14 fact formats 2:41 Letting the model learn one 3:02 Chaining facts across articles 3:38 Scaling with other people's agents",
+      "summary_html": "A search rule keeps the model from smuggling in answers it already knows.\n\nBy Sergiu Nistor\n\nProject page: https://towardsdatascience.com/how-prolog-makes-llm-answers-checkable-openaristotle/\n\nShipAI is a Towards Data Science project. Watch all the videos here: https://towardsdatascience.com/videos/\n\nKey takeaways.\n\n1. The model only writes one logic query; Prolog runs it over stored facts and proves the answers.\n\n2. The model can't search for ACE inhibitors when the question doesn't mention them, so a remembered answer can't slip in.\n\n3. Of 14 ways to write facts, plain triples scored 0.62 F1 with Claude Opus, against 0.55 for the weakest.\n\n\nChapters:\n0:00 Why model answers can't be checked\n0:32 Asking a live question\n0:55 What the model can't search\n1:19 Prolog proves the answers\n2:02 Comparing 14 fact formats\n2:41 Letting the model learn one\n3:02 Chaining facts across articles\n3:38 Scaling with other people's agents",
+      "link": "https://www.youtube.com/watch?v=_VsQRJU_Gf8",
+      "source": "Towards Data Science",
+      "feed_type": "videos",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T16:14:18+00:00",
+      "published_ts": 1797956058,
+      "smart_groups": [
+        "Agents & automation",
+        "Data & analytics"
+      ],
+      "curated": false
+    },
     {
       "title": "Rattle - Anthropic's NEW Language for Verification",
       "summary": "In this video I look at Rattle the new language created by Anthropic for verification of code outputs. It's along the lines of LEAN and even though most people will never use it, Rattle has some strong lessons for building agent loops going forward. Checkout CodeRabbit https://coderabbit.link/samwitteveenai-001 and thanks to CodeRabbit for Sponsoring. \ud83d\udc68\u200d\ud83d\udcbbGithub:: https://github.com/anthropics/rattle 2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw Twitter: https://x.com/Sam_Witteveen \u23f1\ufe0fTime Stamps: 00:00 Anthropic Drops Rattle 00:44 Why Code Review Breaks 02:03 CodeRabbit 03:20 Rattle Contracts Explained 03:52 Lean Proofs Detour 06:03 ANTT And Compile Time Safety 06:59 Agents Need Verifiers 08:20 Proving The Compiler Too 09:28 Wild Demos And Riemann Proof 10:02 Bigger Trend At Anthropic 11:30 Why Open Source It 12:10 What It Means For You 13:18 Wrap Up And Outro",
