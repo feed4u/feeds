@@ -1,9 +1,383 @@
 {
-  "generated_at": "2026-12-22T07:03:19.480625+00:00",
+  "generated_at": "2026-12-22T16:09:13.161091+00:00",
   "date": "2026-12-22",
-  "total_items": 20,
+  "total_items": 43,
   "next_chunk": "archive/blog/daily/2026-12-21.json",
   "items": [
+    {
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "summary": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A custom event that exceeds its property limit is discarded rather than truncated. Each event's data is capped at 4,096 bytes (4 KB). Reporting custom events requires a Pro or Enterprise plan with Web Analytics enabled on the project. Learn more in the Web Analytics limits and pricing documentation.",
+      "summary_html": "<p><a href=\"https://vercel.com/docs/analytics/custom-events\">Custom events</a> in Vercel <a href=\"https://vercel.com/docs/analytics\">Web Analytics</a> now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). </p><p>Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out.</p><p>A custom event that exceeds its property limit is discarded rather than truncated. Each event's data is capped at 4,096 bytes (4 KB). </p><p>Reporting custom events requires a Pro or Enterprise plan with Web Analytics enabled on the project. </p><p>Learn more in the <a href=\"https://vercel.com/docs/analytics/limits-and-pricing\">Web Analytics limits and pricing</a> documentation.</p>\n<p>\n<a href=\"https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties\">Read more</a>\n</p>",
+      "link": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+      "feed_type": "blog",
+      "type": "company-engineering",
+      "type_label": "Company Engineering",
+      "published": "2026-12-22T16:26:00+00:00",
+      "published_ts": 1797956760,
+      "smart_groups": [
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Preview seed fixture (rolling)",
+      "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@9b96b3218e6a (migration head: 20261219140200_membership_tenancy_locks). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database \u2014 it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.",
+      "summary_html": "<p>Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@9b96b3218e6a (migration head: 20261219140200_membership_tenancy_locks). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d  --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database \u2014 it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.</p>",
+      "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
+      "source": "AutoGPT Releases - GitHub releases for AutoGPT",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T16:07:44+00:00",
+      "published_ts": 1797955664,
+      "smart_groups": [
+        "Agents & automation",
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "The ongoing pirating of Marvel movies' VFX via new AI research",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.unite.ai/the-ongoing-pirating-of-marvel-movies-vfx-via-new-ai-research/\">https://www.unite.ai/the-ongoing-pirating-of-marvel-movies-vfx-via-new-ai-research/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008721\">https://news.ycombinator.com/item?id=51008721</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://www.unite.ai/the-ongoing-pirating-of-marvel-movies-vfx-via-new-ai-research/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T16:07:18+00:00",
+      "published_ts": 1797955638,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "PromptLayer is shutting down after attackers stole customer AI API keys",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://docs.google.com/document/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs/edit\">https://docs.google.com/document/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs/edit</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008665\">https://news.ycombinator.com/item?id=51008665</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://docs.google.com/document/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs/edit",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T16:04:35+00:00",
+      "published_ts": 1797955475,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "summary": "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights. A curated context layer helped the agent, which we call Qubot, answer questions about GitHub\u2019s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot . But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot\u2019s own session logs, where the same errors and retries kept showing up. Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests. This is our first step toward a self-improving agent. Here\u2019s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions. Why we built two learning loops These automations run separately from Qubot's user-driven tasks, allowing them to search through more history than Qubot could while responding to a user request. Both learning loops produce context artifacts, but every artifact must follow three core principles: Actionable: It should meaningfully improve Qubot's future behavior or capabilities. Generalizable: It should capture reusable knowledge that applies to a class of future tasks, rather than just one example. Non-obvious: It should add genuinely new information beyond what Qubot already knows. If an artifact doesn\u2019t follow these principles, it\u2019s most likely noise and should be left out because it wastes tokens, competes with more useful knowledge, and can even misdirect the agent. The goal here is to identify lessons that make Qubot better at solving future tasks rather than accumulate as much context as possible. For Qubot, we put this into practice with two different schedules and outputs. A nightly automation builds a searchable library from queries that Hubbers already write. A weekly automation reviews Qubot's session logs and proposes focused fixes through pull requests. Each learning loop runs as frequently as possible, but only when enough evidence has accumulated to make its output meaningful. Learning from query history with a nightly automation Our query logs are full of dashboard refreshes, health checks, and queries that run again and again with a different date. To build a library Qubot can learn from, we need to find the queries that capture a reusable way to answer a real question. Our nightly job does that in four stages. Observe a broad set of work: Pull raw query history from both query engines over a rolling lookback window. Curate the queries: Raw query logs can be noisy. Turning that noise into a query library worth learning from requires three filtering stages. Shape filtering . We select successful, human-initiated ad hoc queries with a meaningful analytical structure, such as joins, grouping, CTEs, or window functions, and filter out queries generated by orchestration tools like Airflow. Fingerprinting . We normalize each query text so the same query with different dates, limits, literals, comments, or formatting collapses into one fingerprint, then keep one representative for each fingerprint. This prevents a repeated pattern from flooding the query library. Quality scoring . We rank candidates by multi-user and multi-day adoption, recency decay, analytical richness, and cost penalties. Then we apply diversity caps per user and schema, so no single power user or domain dominates. The key assumption is that a query that several people ran on several days probably encodes an important query pattern. An agent views each query and generates a description of what business problem it answers or what insights the query provides. This makes each query searchable by intent rather than SQL or KQL query text. We store descriptions by engine, fingerprint, prompt version, and model, so we don't spend tokens redescribing the same query every night. Each enriched query is then written to a daily partitioned table that is searchable by Qubot at request time. Does it work? We evaluated the query-history automation with our offline evaluation framework, which we use for every Qubot change. We ran a test suite of easy, medium, and hard questions against a baseline with the feature disabled. With the library enabled, accuracy on hard questions rose by about 20 percentage points, with no meaningful increase in response time. When Qubot finds a past query that answers a similar question, the example shows it which tables to use, how to join them, and how to aggregate the results. In some cases, Qubot can adapt the query with only minor changes. Learning from recurring failures with a weekly automation The second automation analyzes Qubot's past session logs to find ways to improve. Recall how Qubot works: when someone posts a question via the Qubot chat interface, a Copilot Cloud Agent session gets triggered in the Qubot GitHub repository. Each of those conversations leaves behind a complete session log containing Qubot's reasoning, tool calls, failed queries, retries, and user corrections. We never used those logs, despite suspecting they were our richest signal about Qubot's weaknesses because we didn\u2019t have an easy way to act on them. Reading a week of session logs by hand is a full-time job, and the payoff from any single log is close to zero. The value appears only in aggregate, making this work especially well-suited for automation. For this learning loop, we scheduled repository-specific Copilot automation that analyzes Qubot's past agent sessions and identifies improvements to its skills, agent instructions, and data catalog. It looks for recurring failure patterns like the same error, user correction, missing instruction, or catalog gap. When it finds one, it checks the pattern against the current state of the repository and opens a single pull request. It runs weekly and we\u2019ve been merging a steady stream of improvements since launch. Here are two examples: A catalog fix: In one of the weekly automations, Qubot repeatedly tried and failed to use a table path mentioned by our data catalog. Each session eventually succeeded, so the issue was never detected by the user. The agent was able to attribute the issue to stale documentation that went unnoticed, and it opened a pull request to correct the catalog entry. A skill fix: Another week, the automation found that Qubot\u2019s KQL guidance assumed column types were consistent across databases. When the types differed, Qubot\u2019s first query failed and it had to retry. The automation opened a pull request to update the guidance so Qubot could account for those differences on the first try. Qubot recovered in both cases, so the underlying problems were easy to miss by busy teams. Reviewing sessions together lets the automation spot recurring failures and propose fixes before Qubot has to work around them again. What comes next Qubot now has two ways to learn between requests. Every night, it gains new examples from queries real Hubbers have run. Every week, a review of its session logs looks for recurring problems and proposes fixes through pull requests. Our mission remains making access to data and insights at GitHub truly self-serve. Giving Qubot a way to learn between runs brings us closer to that goal and marks a meaningful step toward agents that can improve themselves over time.",
+      "summary_html": "<p>Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.</p>\n<p>A curated context layer helped the agent, which we call Qubot, answer questions about GitHub\u2019s data warehouse more accurately and three times faster in our experiments. We cover this in depth in <a href=\"https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/\">our first post about Qubot</a>.</p>\n<p>But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot\u2019s own session logs, where the same errors and retries kept showing up.</p>\n<p>Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.</p>\n<p>This is our first step toward a self-improving agent. Here\u2019s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions.</p>\n<span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#why-we-built-two-learning-loops\">Why we built two learning loops<span></span></a>\n<p>These automations run separately from Qubot's user-driven tasks, allowing them to search through more history than Qubot could while responding to a user request.</p>\n<p>Both learning loops produce context artifacts, but every artifact must follow three core principles:</p>\n<ul>\n<li>Actionable: It should meaningfully improve Qubot's future behavior or capabilities.</li>\n<li>Generalizable: It should capture reusable knowledge that applies to a class of future tasks, rather than just one example.</li>\n<li>Non-obvious: It should add genuinely new information beyond what Qubot already knows.</li>\n</ul>\n<p>If an artifact doesn\u2019t follow these principles, it\u2019s most likely noise and should be left out because it wastes tokens, competes with more useful knowledge, and can even misdirect the agent. The goal here is to identify lessons that make Qubot better at solving future tasks rather than accumulate as much context as possible.</p>\n<p>For Qubot, we put this into practice with two different schedules and outputs. A nightly automation builds a searchable library from queries that Hubbers already write. A weekly automation reviews Qubot's session logs and proposes focused fixes through pull requests. Each learning loop runs as frequently as possible, but only when enough evidence has accumulated to make its output meaningful.</p>\n<span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#learning-from-query-history-with-a-nightly-automation\">Learning from query history with a nightly automation<span></span></a>\n<p>Our query logs are full of dashboard refreshes, health checks, and queries that run again and again with a different date. To build a library Qubot can learn from, we need to find the queries that capture a reusable way to answer a real question. Our nightly job does that in four stages.</p>\n<p></p>\n<p><strong>Observe a broad set of work:</strong> Pull raw query history from both query engines over a rolling lookback window.</p>\n<p><strong>Curate the queries:</strong> Raw query logs can be noisy. Turning that noise into a query library worth learning from requires three filtering stages.</p>\n<ul>\n<li><strong>Shape filtering</strong>. We select successful, human-initiated ad hoc queries with a meaningful analytical structure, such as joins, grouping, CTEs, or window functions, and filter out queries generated by orchestration tools like Airflow.</li>\n<li><strong>Fingerprinting</strong>. We normalize each query text so the same query with different dates, limits, literals, comments, or formatting collapses into one fingerprint, then keep one representative for each fingerprint. This prevents a repeated pattern from flooding the query library.</li>\n<li><strong>Quality scoring</strong>. We rank candidates by multi-user and multi-day adoption, recency decay, analytical richness, and cost penalties. Then we apply diversity caps per user and schema, so no single power user or domain dominates. The key assumption is that a query that several people ran on several days probably encodes an important query pattern.</li>\n</ul>\n<p>An agent views each query and generates a description of what business problem it answers or what insights the query provides. This makes each query searchable by intent rather than SQL or KQL query text. We store descriptions by engine, fingerprint, prompt version, and model, so we don't spend tokens redescribing the same query every night.</p>\n<p>Each enriched query is then written to a daily partitioned table that is searchable by Qubot at request time.</p>\n<span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#does-it-work\">Does it work?<span></span></a>\n<p>We evaluated the query-history automation with our offline evaluation framework, which we use for every Qubot change. We ran a test suite of easy, medium, and hard questions against a baseline with the feature disabled.</p>\n<p>With the library enabled, accuracy on hard questions rose by about 20 percentage points, with no meaningful increase in response time.</p>\n<p>When Qubot finds a past query that answers a similar question, the example shows it which tables to use, how to join them, and how to aggregate the results. In some cases, Qubot can adapt the query with only minor changes.</p>\n<span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#learning-from-recurring-failures-with-a-weekly-automation\">Learning from recurring failures with a weekly automation<span></span></a>\n<p>The second automation analyzes Qubot's past session logs to find ways to improve.</p>\n<p>Recall how Qubot works: when someone posts a question via the Qubot chat interface, a Copilot Cloud Agent session gets triggered in the Qubot GitHub repository. Each of those conversations leaves behind a complete session log containing Qubot's reasoning, tool calls, failed queries, retries, and user corrections.</p>\n<p>We never used those logs, despite suspecting they were our richest signal about Qubot's weaknesses because we didn\u2019t have an easy way to act on them. Reading a week of session logs by hand is a full-time job, and the payoff from any single log is close to zero. The value appears only in aggregate, making this work especially well-suited for automation.</p>\n<p>For this learning loop, we scheduled repository-specific Copilot automation that analyzes Qubot's past agent sessions and identifies improvements to its skills, agent instructions, and data catalog. It looks for recurring failure patterns like the same error, user correction, missing instruction, or catalog gap. When it finds one, it checks the pattern against the current state of the repository and opens a single pull request.  It runs weekly and we\u2019ve been merging a steady stream of improvements since launch.</p>\n<p>Here are two examples:</p>\n<ul>\n<li>\n<p><strong>A catalog fix:</strong> In one of the weekly automations, Qubot repeatedly tried and failed to use a table path mentioned by our data catalog. Each session eventually succeeded, so the issue was never detected by the user. The agent was able to attribute the issue to stale documentation that went unnoticed, and it opened a pull request to correct the catalog entry.</p>\n</li>\n<li>\n<p><strong>A skill fix:</strong> Another week, the automation found that Qubot\u2019s KQL guidance assumed column types were consistent across databases. When the types differed, Qubot\u2019s first query failed and it had to retry. The automation opened a pull request to update the guidance so Qubot could account for those differences on the first try.</p>\n</li>\n</ul>\n<p>Qubot recovered in both cases, so the underlying problems were easy to miss by busy teams. Reviewing sessions together lets the automation spot recurring failures and propose fixes before Qubot has to work around them again.</p>\n<span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#what-comes-next\">What comes next<span></span></a>\n<p>Qubot now has two ways to learn between requests. Every night, it gains new examples from queries real Hubbers have run. Every week, a review of its session logs looks for recurring problems and proposes fixes through pull requests.</p>\n<p>Our mission remains making access to data and insights at GitHub truly self-serve. Giving Qubot a way to learn between runs brings us closer to that goal and marks a meaningful step toward agents that can improve themselves over time.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/\">What if your data analytics agent can learn in between requests?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub AI & Copilot Blog - Official GitHub AI/Copilot news",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T16:00:00+00:00",
+      "published_ts": 1797955200,
+      "smart_groups": [
+        "Data & analytics"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI is altering human-made designs \u2013 and it's making people mad",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.cnn.com/2026/12/22/tech/holiday-cards-ai-canva-vistaprint-cec\">https://www.cnn.com/2026/12/22/tech/holiday-cards-ai-canva-vistaprint-cec</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008589\">https://news.ycombinator.com/item?id=51008589</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+      "link": "https://www.cnn.com/2026/12/22/tech/holiday-cards-ai-canva-vistaprint-cec",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:58:17+00:00",
+      "published_ts": 1797955097,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "HN home page with all AI stories removed",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://hnwoai.runvnc.workers.dev/\">https://hnwoai.runvnc.workers.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008587\">https://news.ycombinator.com/item?id=51008587</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://hnwoai.runvnc.workers.dev/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:58:11+00:00",
+      "published_ts": 1797955091,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-discovery/\">https://mistral.ai/news/mistral-discovery/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008586\">https://news.ycombinator.com/item?id=51008586</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:58:09+00:00",
+      "published_ts": 1797955089,
+      "smart_groups": [
+        "Health & science"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Fal.ai acquires Stencil Labs, the creators behind omp coding agent",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://fal.ai/blog/omp-and-the-age-of-creative-coding\">https://fal.ai/blog/omp-and-the-age-of-creative-coding</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008444\">https://news.ycombinator.com/item?id=51008444</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://fal.ai/blog/omp-and-the-age-of-creative-coding",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:47:36+00:00",
+      "published_ts": 1797954456,
+      "smart_groups": [
+        "Agents & automation",
+        "Coding & dev tools",
+        "Business & funding"
+      ],
+      "curated": false
+    },
+    {
+      "title": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://davidgu.dev/prodbench/\">https://davidgu.dev/prodbench/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008314\">https://news.ycombinator.com/item?id=51008314</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://davidgu.dev/prodbench/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:40:17+00:00",
+      "published_ts": 1797954017,
+      "smart_groups": [
+        "Coding & dev tools"
+      ],
+      "curated": false
+    },
+    {
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns\">https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008187\">https://news.ycombinator.com/item?id=51008187</a></p>\n<p>Points: 43</p>\n<p># Comments: 24</p>",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:33:22+00:00",
+      "published_ts": 1797953602,
+      "smart_groups": [
+        "Health & science"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Agent Horde \u2013 Run a swarm of AI agents from your terminal",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://agent-horde.dev/\">https://agent-horde.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008170\">https://news.ycombinator.com/item?id=51008170</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://agent-horde.dev/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:32:11+00:00",
+      "published_ts": 1797953531,
+      "smart_groups": [
+        "Agents & automation",
+        "Coding & dev tools"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Show HN: Inferazo \u2013 Open-source AI bots for your office, on your own models",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://github.com/inferazo/inferazo\">https://github.com/inferazo/inferazo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008150\">https://news.ycombinator.com/item?id=51008150</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://github.com/inferazo/inferazo",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:31:19+00:00",
+      "published_ts": 1797953479,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Easy Siri AI Adoption for your apps",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://github.com/airowe/syrup-ai-kit\">https://github.com/airowe/syrup-ai-kit</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008121\">https://news.ycombinator.com/item?id=51008121</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://github.com/airowe/syrup-ai-kit",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:29:34+00:00",
+      "published_ts": 1797953374,
+      "smart_groups": [
+        "Consumer AI"
+      ],
+      "curated": false
+    },
+    {
+      "title": "A new US bill aims to limit chip access for China's AI giants",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/\">https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008099\">https://news.ycombinator.com/item?id=51008099</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:28:23+00:00",
+      "published_ts": 1797953303,
+      "smart_groups": [
+        "Chips & hardware",
+        "Policy & government"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/\">https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008060\">https://news.ycombinator.com/item?id=51008060</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:26:40+00:00",
+      "published_ts": 1797953200,
+      "smart_groups": [
+        "Policy & government"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Ahead of AI",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://magazine.sebastianraschka.com/\">https://magazine.sebastianraschka.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008034\">https://news.ycombinator.com/item?id=51008034</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://magazine.sebastianraschka.com/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:25:32+00:00",
+      "published_ts": 1797953132,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "An AI Agent Is Not Your Next Customer",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://pawelbrodzinski.substack.com/p/an-ai-agent-is-not-your-next-customer\">https://pawelbrodzinski.substack.com/p/an-ai-agent-is-not-your-next-customer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008020\">https://news.ycombinator.com/item?id=51008020</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://pawelbrodzinski.substack.com/p/an-ai-agent-is-not-your-next-customer",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:24:48+00:00",
+      "published_ts": 1797953088,
+      "smart_groups": [
+        "Agents & automation"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Show HN: TUI-Test \u2013 E2E Testing for CLIs,TUIs,AI Harnesses",
+      "summary": "Built this project a few years ago for microsoft/inshellisense, but reposting as we\u2019ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline & github copilot. It give you or your agent an easy to control live pty for recording, debugging, tracing, or writing tests with",
+      "summary_html": "<p>Built this project a few years ago for microsoft/inshellisense, but reposting as we\u2019ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline &amp; github copilot.<p>It give you or your agent an easy to control live pty for recording, debugging, tracing, or writing tests with</p>\n\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51007829\">https://news.ycombinator.com/item?id=51007829</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p></p>",
+      "link": "https://github.com/microsoft/tui-test",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:12:38+00:00",
+      "published_ts": 1797952358,
+      "smart_groups": [
+        "Coding & dev tools"
+      ],
+      "curated": false
+    },
+    {
+      "title": "The AI Takeover Has Begun (6 More Months Till ASI?)",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=61VuWX28FGc\">https://www.youtube.com/watch?v=61VuWX28FGc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51007747\">https://news.ycombinator.com/item?id=51007747</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://www.youtube.com/watch?v=61VuWX28FGc",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:06:14+00:00",
+      "published_ts": 1797951974,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Google admits AI search is making 'far fewer people' visit websites",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites\">https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51007698\">https://news.ycombinator.com/item?id=51007698</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T15:02:41+00:00",
+      "published_ts": 1797951761,
+      "smart_groups": [
+        "Security & misuse"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Show HN: Bezier, AI agent for hardware engineering and CAD",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://bezier.build/\">https://bezier.build/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51007643\">https://news.ycombinator.com/item?id=51007643</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+      "link": "https://bezier.build/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T14:59:35+00:00",
+      "published_ts": 1797951575,
+      "smart_groups": [
+        "Agents & automation"
+      ],
+      "curated": false
+    },
+    {
+      "title": "AI-GPL v1.0: Copyleft with a 16GB consumer-GPU open-weight reciprocity clause",
+      "summary": "",
+      "summary_html": "<p>Article URL: <a href=\"https://ai-gpl.org/\">https://ai-gpl.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51007615\">https://news.ycombinator.com/item?id=51007615</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+      "link": "https://ai-gpl.org/",
+      "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+      "feed_type": "blog",
+      "type": "media-tech-analysis",
+      "type_label": "Media & Tech Analysis",
+      "published": "2026-12-22T14:58:06+00:00",
+      "published_ts": 1797951486,
+      "smart_groups": [
+        "Chips & hardware",
+        "Consumer AI"
+      ],
+      "curated": false
+    },
     {
       "title": "I left 100-plus AI agents alone for 323 days. What they did, and what broke",
       "summary": "",
