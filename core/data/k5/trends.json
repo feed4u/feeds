@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T15:58:37.857654+00:00",
+  "generated_at": "2026-12-23T21:31:51.336594+00:00",
   "version": "2.1",
   "summary": {
-    "total_articles": 2153,
+    "total_articles": 2137,
     "time_range_days": 30,
     "critical_alerts": 4,
     "trending_threats": 10,
     "risk_score": 9.2,
     "risk_level": "critical",
-    "total_cves": 646,
-    "exploited_cves": 563
+    "total_cves": 657,
+    "exploited_cves": 575
   },
   "threat_intelligence": {
     "attack_patterns": [
@@ -17,9 +17,9 @@
         "name": "Ransomware",
         "key": "ransomware",
         "severity": "critical",
-        "count": 118,
+        "count": 116,
         "velocity": "surging",
-        "change_percent": 174.4,
+        "change_percent": 163.6,
         "risk_score": 10.0,
         "mitre_techniques": [
           "T1486"
@@ -30,9 +30,9 @@
         "name": "Zero-Day Exploits",
         "key": "zero_day",
         "severity": "critical",
-        "count": 79,
+        "count": 77,
         "velocity": "surging",
-        "change_percent": 107.9,
+        "change_percent": 102.6,
         "risk_score": 10.0,
         "mitre_techniques": [
           "T1190"
@@ -45,7 +45,7 @@
         "severity": "critical",
         "count": 79,
         "velocity": "surging",
-        "change_percent": 154.8,
+        "change_percent": 192.6,
         "risk_score": 10.0,
         "mitre_techniques": [
           "T1195"
@@ -56,9 +56,9 @@
         "name": "Remote Code Execution",
         "key": "remote_code_execution",
         "severity": "critical",
-        "count": 679,
+        "count": 673,
         "velocity": "surging",
-        "change_percent": 546.7,
+        "change_percent": 529.0,
         "risk_score": 10.0,
         "mitre_techniques": [
           "T1190"
@@ -71,7 +71,7 @@
         "severity": "high",
         "count": 208,
         "velocity": "surging",
-        "change_percent": 110.1,
+        "change_percent": 114.4,
         "risk_score": 8.5,
         "mitre_techniques": [
           "T1567"
@@ -82,9 +82,9 @@
         "name": "Credential Theft",
         "key": "credential_theft",
         "severity": "high",
-        "count": 362,
+        "count": 366,
         "velocity": "surging",
-        "change_percent": 185.0,
+        "change_percent": 183.7,
         "risk_score": 8.5,
         "mitre_techniques": [
           "T1110",
@@ -98,7 +98,7 @@
         "severity": "high",
         "count": 491,
         "velocity": "surging",
-        "change_percent": 381.4,
+        "change_percent": 386.1,
         "risk_score": 8.5,
         "mitre_techniques": [
           "T1566"
@@ -109,9 +109,9 @@
         "name": "Malware Campaigns",
         "key": "malware",
         "severity": "high",
-        "count": 1045,
+        "count": 1039,
         "velocity": "surging",
-        "change_percent": 545.1,
+        "change_percent": 545.3,
         "risk_score": 8.5,
         "mitre_techniques": [
           "T1204"
@@ -122,10 +122,10 @@
         "name": "Privilege Escalation",
         "key": "privilege_escalation",
         "severity": "high",
-        "count": 39,
+        "count": 38,
         "velocity": "surging",
-        "change_percent": 1850.0,
-        "risk_score": 8.45,
+        "change_percent": 1800.0,
+        "risk_score": 8.4,
         "mitre_techniques": [
           "T1068"
         ],
@@ -135,9 +135,9 @@
         "name": "DDoS Attacks",
         "key": "ddos",
         "severity": "medium",
-        "count": 48,
+        "count": 47,
         "velocity": "surging",
-        "change_percent": 4700.0,
+        "change_percent": 4600.0,
         "risk_score": 6.5,
         "mitre_techniques": [
           "T1498"
@@ -149,18 +149,48 @@
   "cve_analysis": {
     "top_cves": [
       {
-        "cve_id": "CVE-2026-143945",
-        "mentions": 45,
+        "cve_id": "CVE-2026-13403",
+        "mentions": 1,
         "severity": "critical",
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Google",
-          "Microsoft",
-          "Oracle",
+          "Amazon"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-107105",
+        "mentions": 1,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": [
+          "Amazon"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-107101",
+        "mentions": 1,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": [
+          "Amazon"
+        ]
+      },
+      {
+        "cve_id": "CVE-2026-143945",
+        "mentions": 46,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": [
           "Cisco",
+          "VMware",
           "Fortinet",
-          "VMware"
+          "Oracle",
+          "Google",
+          "Microsoft"
         ]
       },
       {
@@ -170,8 +200,8 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Apple",
-          "Amazon"
+          "Amazon",
+          "Apple"
         ]
       },
       {
@@ -181,12 +211,12 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Microsoft",
           "Citrix",
-          "Ivanti",
           "Cisco",
+          "Amazon",
           "Apple",
-          "Amazon"
+          "Microsoft",
+          "Ivanti"
         ]
       },
       {
@@ -196,10 +226,42 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Microsoft",
           "Amazon",
-          "Google"
+          "Google",
+          "Microsoft"
         ]
+      },
+      {
+        "cve_id": "CVE-2026-125615",
+        "mentions": 1,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": []
+      },
+      {
+        "cve_id": "CVE-2026-144980",
+        "mentions": 1,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": []
+      },
+      {
+        "cve_id": "CVE-2026-156441",
+        "mentions": 1,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": []
+      },
+      {
+        "cve_id": "CVE-2026-156442",
+        "mentions": 1,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": []
       },
       {
         "cve_id": "CVE-2026-138442",
@@ -208,9 +270,9 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Apple",
           "Amazon",
-          "Google"
+          "Google",
+          "Apple"
         ]
       },
       {
@@ -220,8 +282,8 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Amazon",
-          "Google"
+          "Google",
+          "Amazon"
         ]
       },
       {
@@ -231,8 +293,8 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Amazon",
-          "Google"
+          "Google",
+          "Amazon"
         ]
       },
       {
@@ -242,11 +304,11 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Microsoft",
+          "Atlassian",
+          "Amazon",
           "Oracle",
           "Apple",
-          "Atlassian",
-          "Amazon"
+          "Microsoft"
         ]
       },
       {
@@ -256,11 +318,11 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Microsoft",
+          "Atlassian",
+          "Amazon",
           "Oracle",
           "Apple",
-          "Atlassian",
-          "Amazon"
+          "Microsoft"
         ]
       },
       {
@@ -270,10 +332,10 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Palo Alto",
           "Cisco",
           "Amazon",
-          "Google"
+          "Google",
+          "Palo Alto"
         ]
       },
       {
@@ -283,10 +345,10 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Palo Alto",
           "Cisco",
           "Amazon",
-          "Google"
+          "Google",
+          "Palo Alto"
         ]
       },
       {
@@ -296,10 +358,10 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Palo Alto",
           "Cisco",
           "Amazon",
-          "Google"
+          "Google",
+          "Palo Alto"
         ]
       },
       {
@@ -309,157 +371,49 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Palo Alto",
           "Google",
-          "Cisco"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-59822",
-        "mentions": 2,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Palo Alto",
           "Cisco",
-          "Amazon",
-          "Google"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-132473",
-        "mentions": 3,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Microsoft",
-          "Adobe",
-          "Oracle",
-          "Apple",
-          "Amazon"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-142748",
-        "mentions": 110,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Palo Alto",
-          "Progress",
-          "Apple",
-          "Google",
-          "Citrix",
-          "Ivanti",
-          "Cisco",
-          "Oracle",
-          "VMware",
-          "Microsoft",
-          "Fortinet",
-          "Amazon"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-145705",
-        "mentions": 17,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Palo Alto",
-          "Adobe",
-          "Apple",
-          "Google",
-          "Microsoft",
-          "Citrix",
-          "Ivanti",
-          "Cisco",
-          "Oracle",
-          "Fortinet",
-          "VMware",
-          "Amazon"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-105519",
-        "mentions": 98,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Palo Alto",
-          "Progress",
-          "Google",
-          "Microsoft",
-          "Cisco",
-          "Oracle",
-          "Fortinet",
-          "VMware",
-          "Amazon"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-6875",
-        "mentions": 1,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Amazon"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-150543",
-        "mentions": 1,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Amazon",
-          "Cisco"
+          "Palo Alto"
         ]
       }
     ],
     "by_severity": {
       "critical": {
-        "count": 232,
-        "exploited": 200
+        "count": 237,
+        "exploited": 205
       },
       "high": {
-        "count": 414,
-        "exploited": 363
+        "count": 420,
+        "exploited": 370
       }
     },
-    "total_unique": 646,
-    "total_exploited": 563
+    "total_unique": 657,
+    "total_exploited": 575
   },
   "threat_actors": {
     "most_active": [
       {
         "name": "Play",
-        "mentions": 180,
+        "mentions": 177,
         "risk_level": "high"
       },
       {
         "name": "RTM",
-        "mentions": 77,
+        "mentions": 76,
         "risk_level": "high"
       },
       {
         "name": "Akira",
-        "mentions": 18,
+        "mentions": 19,
         "risk_level": "high"
       },
       {
-        "name": "Silence",
-        "mentions": 8,
+        "name": "Equation",
+        "mentions": 9,
         "risk_level": "medium"
       },
       {
-        "name": "Equation",
+        "name": "Silence",
         "mentions": 8,
         "risk_level": "medium"
       },
@@ -469,12 +423,12 @@
         "risk_level": "medium"
       },
       {
-        "name": "Patchwork",
-        "mentions": 5,
-        "risk_level": "low"
+        "name": "Inception",
+        "mentions": 6,
+        "risk_level": "medium"
       },
       {
-        "name": "Inception",
+        "name": "Patchwork",
         "mentions": 5,
         "risk_level": "low"
       },
@@ -518,15 +472,15 @@
     "timeline": [
       {
         "date": "2026-12-10",
-        "count": 19,
+        "count": 13,
         "top_actors": [
           [
             "Play",
-            12
+            7
           ],
           [
             "RTM",
-            4
+            3
           ],
           [
             "Equation",
@@ -824,26 +778,26 @@
       },
       {
         "date": "2026-12-23",
-        "count": 19,
+        "count": 24,
         "top_actors": [
           [
             "Play",
-            12
+            14
           ],
           [
             "RTM",
             4
           ],
           [
+            "Inception",
+            1
+          ],
+          [
             "Silence",
             1
           ],
           [
-            "Rocke",
-            1
-          ],
-          [
-            "Storm-0940",
+            "Akira",
             1
           ]
         ]
@@ -855,8 +809,8 @@
       "label": "Identity & Access",
       "incidents": 485,
       "severity_distribution": {
-        "high": 276,
-        "low": 203,
+        "high": 274,
+        "low": 205,
         "medium": 6
       },
       "risk_multiplier": 1.4,
@@ -864,55 +818,55 @@
     },
     "cloud": {
       "label": "Cloud Infrastructure",
-      "incidents": 476,
+      "incidents": 474,
       "severity_distribution": {
-        "low": 209,
-        "high": 260,
-        "medium": 7
+        "high": 259,
+        "low": 207,
+        "medium": 8
       },
       "risk_multiplier": 1.2,
-      "risk_score": 57.12
+      "risk_score": 56.88
     },
     "network": {
       "label": "Network Infrastructure",
-      "incidents": 256,
+      "incidents": 252,
       "severity_distribution": {
-        "high": 158,
-        "low": 94,
+        "high": 155,
+        "low": 93,
         "medium": 4
       },
       "risk_multiplier": 1.3,
-      "risk_score": 33.28
+      "risk_score": 32.76
     },
     "application": {
       "label": "Application Layer",
-      "incidents": 316,
+      "incidents": 313,
       "severity_distribution": {
-        "high": 196,
+        "high": 193,
         "low": 115,
         "medium": 5
       },
       "risk_multiplier": 1.0,
-      "risk_score": 31.6
+      "risk_score": 31.3
     },
     "endpoint": {
       "label": "Endpoints & Devices",
-      "incidents": 206,
+      "incidents": 200,
       "severity_distribution": {
-        "high": 133,
+        "high": 132,
         "medium": 4,
-        "low": 69
+        "low": 64
       },
       "risk_multiplier": 1.1,
-      "risk_score": 22.66
+      "risk_score": 22.0
     }
   },
   "comparisons": {
     "week_over_week": {
       "total_volume": {
-        "current": 1158,
-        "previous": 995,
-        "change_percent": 16.4,
+        "current": 1136,
+        "previous": 1001,
+        "change_percent": 13.5,
         "change_label": "increase"
       },
       "critical_threats": {
@@ -923,19 +877,19 @@
   },
   "insights": {
     "critical_actions": [
-      "🚨 High exploitation rate: 87% of CVEs actively exploited",
+      "🚨 High exploitation rate: 88% of CVEs actively exploited",
       "⚠️ Elevated threat environment - risk score 9.2/10",
-      "Patch CVE-2026-143945 immediately - actively exploited (risk: 10.0/10) [Google, Microsoft]",
-      "Patch CVE-2026-145459 immediately - actively exploited (risk: 10.0/10) [Apple, Amazon]",
-      "Patch CVE-2026-98432 immediately - actively exploited (risk: 10.0/10) [Microsoft, Citrix]"
+      "Patch CVE-2026-13403 immediately - actively exploited (risk: 10.0/10) [Amazon]",
+      "Patch CVE-2026-107105 immediately - actively exploited (risk: 10.0/10) [Amazon]",
+      "Patch CVE-2026-107101 immediately - actively exploited (risk: 10.0/10) [Amazon]"
     ],
     "watch_list": [
-      "⬆️ Monitor Ransomware - surging +174% (risk: 10.0/10)",
-      "⬆️ Monitor Zero-Day Exploits - surging +108% (risk: 10.0/10)",
-      "⬆️ Monitor Supply Chain Attacks - surging +155% (risk: 10.0/10)",
-      "⬆️ Monitor Remote Code Execution - surging +547% (risk: 10.0/10)",
-      "⬆️ Monitor Data Breaches - surging +110% (risk: 8.5/10)",
-      "⬆️ Monitor Credential Theft - surging +185% (risk: 8.5/10)"
+      "⬆️ Monitor Ransomware - surging +164% (risk: 10.0/10)",
+      "⬆️ Monitor Zero-Day Exploits - surging +103% (risk: 10.0/10)",
+      "⬆️ Monitor Supply Chain Attacks - surging +193% (risk: 10.0/10)",
+      "⬆️ Monitor Remote Code Execution - surging +529% (risk: 10.0/10)",
+      "⬆️ Monitor Data Breaches - surging +114% (risk: 8.5/10)",
+      "⬆️ Monitor Credential Theft - surging +184% (risk: 8.5/10)"
     ],
     "trending_up": [
       "Ransomware",
