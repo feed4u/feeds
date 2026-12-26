@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T21:32:05.665385+00:00",
+  "generated_at": "2026-12-26T06:26:58.653563+00:00",
   "version": "2.1",
   "summary": {
-    "total_articles": 2084,
+    "total_articles": 2088,
     "time_range_days": 30,
     "critical_alerts": 4,
     "trending_threats": 10,
@@ -19,7 +19,7 @@
         "severity": "critical",
         "count": 114,
         "velocity": "surging",
-        "change_percent": 147.8,
+        "change_percent": 153.3,
         "risk_score": 10.0,
         "mitre_techniques": [
           "T1486"
@@ -30,9 +30,9 @@
         "name": "Zero-Day Exploits",
         "key": "zero_day",
         "severity": "critical",
-        "count": 70,
+        "count": 71,
         "velocity": "surging",
-        "change_percent": 112.1,
+        "change_percent": 108.8,
         "risk_score": 10.0,
         "mitre_techniques": [
           "T1190"
@@ -56,9 +56,9 @@
         "name": "Remote Code Execution",
         "key": "remote_code_execution",
         "severity": "critical",
-        "count": 644,
+        "count": 647,
         "velocity": "surging",
-        "change_percent": 544.0,
+        "change_percent": 547.0,
         "risk_score": 10.0,
         "mitre_techniques": [
           "T1190"
@@ -96,9 +96,9 @@
         "name": "Phishing Campaigns",
         "key": "phishing",
         "severity": "high",
-        "count": 486,
+        "count": 490,
         "velocity": "surging",
-        "change_percent": 354.2,
+        "change_percent": 345.5,
         "risk_score": 8.5,
         "mitre_techniques": [
           "T1566"
@@ -109,9 +109,9 @@
         "name": "Malware Campaigns",
         "key": "malware",
         "severity": "high",
-        "count": 1017,
+        "count": 1020,
         "velocity": "surging",
-        "change_percent": 535.6,
+        "change_percent": 537.5,
         "risk_score": 8.5,
         "mitre_techniques": [
           "T1204"
@@ -148,6 +148,18 @@
   },
   "cve_analysis": {
     "top_cves": [
+      {
+        "cve_id": "CVE-2026-145459",
+        "mentions": 9,
+        "severity": "critical",
+        "exploited": true,
+        "risk_score": 10.0,
+        "affected_vendors": [
+          "Amazon",
+          "Apple",
+          "Google"
+        ]
+      },
       {
         "cve_id": "CVE-2026-155101",
         "mentions": 3,
@@ -195,10 +207,10 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Cloudflare",
+          "Google",
           "Microsoft",
           "Oracle",
-          "Google"
+          "Cloudflare"
         ]
       },
       {
@@ -208,9 +220,9 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Cloudflare",
+          "Google",
           "Microsoft",
-          "Google"
+          "Cloudflare"
         ]
       },
       {
@@ -270,19 +282,19 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "VMware",
           "Palo Alto",
-          "Google",
-          "Progress",
-          "Oracle",
-          "Ivanti",
-          "Cloudflare",
-          "Apple",
+          "VMware",
           "Amazon",
+          "Ivanti",
+          "Apple",
           "Cisco",
-          "Citrix",
+          "Google",
+          "Microsoft",
           "Fortinet",
-          "Microsoft"
+          "Oracle",
+          "Citrix",
+          "Progress",
+          "Cloudflare"
         ]
       },
       {
@@ -312,23 +324,12 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "VMware",
-          "Cisco",
+          "Oracle",
+          "Microsoft",
           "Google",
           "Fortinet",
-          "Microsoft",
-          "Oracle"
-        ]
-      },
-      {
-        "cve_id": "CVE-2026-145459",
-        "mentions": 8,
-        "severity": "critical",
-        "exploited": true,
-        "risk_score": 10.0,
-        "affected_vendors": [
-          "Apple",
-          "Amazon"
+          "VMware",
+          "Cisco"
         ]
       },
       {
@@ -338,12 +339,12 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
+          "Citrix",
+          "Amazon",
+          "Ivanti",
           "Apple",
           "Microsoft",
-          "Cisco",
-          "Amazon",
-          "Citrix",
-          "Ivanti"
+          "Cisco"
         ]
       },
       {
@@ -353,9 +354,9 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Microsoft",
           "Amazon",
-          "Google"
+          "Google",
+          "Microsoft"
         ]
       },
       {
@@ -365,8 +366,8 @@
         "exploited": true,
         "risk_score": 10.0,
         "affected_vendors": [
-          "Apple",
           "Amazon",
+          "Apple",
           "Google"
         ]
       },
@@ -854,22 +855,22 @@
     },
     "endpoint": {
       "label": "Endpoints & Devices",
-      "incidents": 200,
+      "incidents": 201,
       "severity_distribution": {
+        "high": 124,
         "low": 73,
-        "high": 123,
         "medium": 4
       },
       "risk_multiplier": 1.1,
-      "risk_score": 22.0
+      "risk_score": 22.11
     }
   },
   "comparisons": {
     "week_over_week": {
       "total_volume": {
-        "current": 802,
-        "previous": 1233,
-        "change_percent": -35.0,
+        "current": 791,
+        "previous": 1234,
+        "change_percent": -35.9,
         "change_label": "decrease"
       },
       "critical_threats": {
@@ -882,15 +883,15 @@
     "critical_actions": [
       "🚨 High exploitation rate: 87% of CVEs actively exploited",
       "⚠️ Elevated threat environment - risk score 9.2/10",
+      "Patch CVE-2026-145459 immediately - actively exploited (risk: 10.0/10) [Amazon, Apple]",
       "Patch CVE-2026-155101 immediately - actively exploited (risk: 10.0/10) [Amazon]",
-      "Patch CVE-2026-159120 immediately - actively exploited (risk: 10.0/10) [Amazon]",
-      "Patch CVE-2026-159031 immediately - actively exploited (risk: 10.0/10) [Amazon]"
+      "Patch CVE-2026-159120 immediately - actively exploited (risk: 10.0/10) [Amazon]"
     ],
     "watch_list": [
-      "⬆️ Monitor Ransomware - surging +148% (risk: 10.0/10)",
-      "⬆️ Monitor Zero-Day Exploits - surging +112% (risk: 10.0/10)",
+      "⬆️ Monitor Ransomware - surging +153% (risk: 10.0/10)",
+      "⬆️ Monitor Zero-Day Exploits - surging +109% (risk: 10.0/10)",
       "⬆️ Monitor Supply Chain Attacks - surging +257% (risk: 10.0/10)",
-      "⬆️ Monitor Remote Code Execution - surging +544% (risk: 10.0/10)",
+      "⬆️ Monitor Remote Code Execution - surging +547% (risk: 10.0/10)",
       "⬆️ Monitor Data Breaches - surging +111% (risk: 8.5/10)",
       "⬆️ Monitor Credential Theft - surging +186% (risk: 8.5/10)"
     ],
