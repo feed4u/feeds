@@ -1,0 +1,785 @@
+{
+  "schema_version": 1,
+  "vertical": "k5",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-27T01:30:31.582489+00:00",
+  "mode": "llm",
+  "model": "qwen38-27b-mtp2:latest",
+  "llm_endpoint": "127.0.0.1:11434",
+  "input_fingerprint": "28b07f3976038069",
+  "stats": {
+    "items": 25,
+    "topics": 23,
+    "multi_story_topics": 2,
+    "singletons": 21,
+    "largest_topic": 2,
+    "llm_named_topics": 2,
+    "rule_candidates": 25,
+    "rule_multi_story_candidates": 0,
+    "topics_merging_candidates": 2,
+    "candidates_split": 0,
+    "llm_merges_across_batches": 0,
+    "stories_sent_to_llm": 25,
+    "batches": 1,
+    "batches_failed": 0,
+    "llm_calls": 1,
+    "prompt_tokens": 1576,
+    "completion_tokens": 183,
+    "duration_seconds": 4.2
+  },
+  "topics": [
+    {
+      "id": "0b193ce05ed9",
+      "rank": 1,
+      "title": "Nexi confirms breach of 42,000 card transactions",
+      "summary": "Italian payments group Nexi disclosed that hackers stole payment card data and CVV codes linked to approximately 42,000 transactions.",
+      "origin": "llm",
+      "size": 2,
+      "source_count": 2,
+      "sources": [
+        "Cyber Security News (FeedBurner)",
+        "The Hacker News"
+      ],
+      "first_ts": 1798274864,
+      "latest_ts": 1798291343,
+      "score": 6,
+      "stories": [
+        {
+          "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+          "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+          "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+          "source": "The Hacker News",
+          "feed_type": "news",
+          "type": "security-news-media",
+          "type_label": "Security News & Media",
+          "published": "2026-12-26T08:47:44+00:00",
+          "published_ts": 1798274864,
+          "smart_groups": [],
+          "curated": false
+        },
+        {
+          "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+          "summary": "Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card security codes, known as CVVs, in a limited number of cases. Contact details were taken in fewer cases…",
+          "link": "https://cybersecuritynews.com/nexi-data-breach/",
+          "source": "Cyber Security News (FeedBurner)",
+          "feed_type": "blog",
+          "type": "security-researcher-blogs",
+          "type_label": "Security Researcher Blogs",
+          "published": "2026-12-26T13:22:23+00:00",
+          "published_ts": 1798291343,
+          "smart_groups": [
+            "Data Breaches / Leaks",
+            "Phishing / Social Engineering",
+            "Privacy & Compliance"
+          ],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "a7aa0c221c34",
+      "rank": 2,
+      "title": "Supré and Electrolux Australia report payment breaches",
+      "summary": "Australian fashion retailer Supré disclosed a WebRTC skimmer affecting over 32,000 customers, while Electrolux Australia suspended online payments after detecting a potential breach on five websites.",
+      "origin": "llm",
+      "size": 2,
+      "source_count": 2,
+      "sources": [
+        "The Guardian Cybercrime",
+        "The Hacker News"
+      ],
+      "first_ts": 1798260738,
+      "latest_ts": 1798267571,
+      "score": 6,
+      "stories": [
+        {
+          "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
+          "summary": "The investigation follows a separate breach at fashion retailer Supré, which apologised to 32,000 online shoppers after hackers stole credit card details over six weeks Get our breaking news email , free app or daily news podcast Appliance giant Electrolux has become the latest retailer caught up i…",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks",
+          "source": "The Guardian Cybercrime",
+          "feed_type": "news",
+          "type": "cybercrime-underground",
+          "type_label": "Cybercrime & Underground",
+          "published": "2026-12-26T04:52:18+00:00",
+          "published_ts": 1798260738,
+          "smart_groups": [],
+          "curated": true
+        },
+        {
+          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+          "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 1…",
+          "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+          "source": "The Hacker News",
+          "feed_type": "news",
+          "type": "security-news-media",
+          "type_label": "Security News & Media",
+          "published": "2026-12-26T06:46:11+00:00",
+          "published_ts": 1798267571,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "e14bc026d060",
+      "rank": 3,
+      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+      "summary": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Security Affairs"
+      ],
+      "first_ts": 1798308132,
+      "latest_ts": 1798308132,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+          "summary": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no auth…",
+          "link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+          "source": "Security Affairs",
+          "feed_type": "news",
+          "type": "security-news-media",
+          "type_label": "Security News & Media",
+          "published": "2026-12-26T18:02:12+00:00",
+          "published_ts": 1798308132,
+          "smart_groups": [
+            "Linux / Unix",
+            "Vulnerabilities / CVEs",
+            "Exploit / PoC"
+          ],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "fac48696a8aa",
+      "rank": 4,
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Cointelegraph.com News"
+      ],
+      "first_ts": 1798308000,
+      "latest_ts": 1798308000,
+      "score": 3,
+      "stories": [
+        {
+          "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+          "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+          "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph.com News",
+          "feed_type": "news",
+          "type": "crypto-blockchain-security",
+          "type_label": "Crypto & Blockchain Security",
+          "published": "2026-12-26T18:00:00+00:00",
+          "published_ts": 1798308000,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "f33862726c58",
+      "rank": 5,
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Decrypt"
+      ],
+      "first_ts": 1798304463,
+      "latest_ts": 1798304463,
+      "score": 3,
+      "stories": [
+        {
+          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+          "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+          "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "source": "Decrypt",
+          "feed_type": "news",
+          "type": "crypto-blockchain-security",
+          "type_label": "Crypto & Blockchain Security",
+          "published": "2026-12-26T17:01:03+00:00",
+          "published_ts": 1798304463,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "ada30f1d438a",
+      "rank": 6,
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "BleepingComputer"
+      ],
+      "first_ts": 1798303778,
+      "latest_ts": 1798303778,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+          "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+          "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "source": "BleepingComputer – Cybercrime",
+          "feed_type": "news",
+          "type": "cybercrime-underground",
+          "type_label": "Cybercrime & Underground",
+          "published": "2026-12-26T16:49:38+00:00",
+          "published_ts": 1798303778,
+          "smart_groups": [],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "17a9de14ad22",
+      "rank": 7,
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "BleepingComputer"
+      ],
+      "first_ts": 1798299154,
+      "latest_ts": 1798299154,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+          "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+          "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+          "source": "BleepingComputer – Cybercrime",
+          "feed_type": "news",
+          "type": "cybercrime-underground",
+          "type_label": "Cybercrime & Underground",
+          "published": "2026-12-26T15:32:34+00:00",
+          "published_ts": 1798299154,
+          "smart_groups": [
+            "Vulnerabilities / CVEs",
+            "Crypto / Web3"
+          ],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "0bca2d5df23a",
+      "rank": 8,
+      "title": "Every AI Tool You Need in 2027",
+      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Decrypt"
+      ],
+      "first_ts": 1798297263,
+      "latest_ts": 1798297263,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Every AI Tool You Need in 2027",
+          "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+          "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+          "source": "Decrypt",
+          "feed_type": "news",
+          "type": "crypto-blockchain-security",
+          "type_label": "Crypto & Blockchain Security",
+          "published": "2026-12-26T15:01:03+00:00",
+          "published_ts": 1798297263,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "29e0c53a4234",
+      "rank": 9,
+      "title": "Why WhatsApp Is Logging Out iPhone Users | Threat Wire",
+      "summary": "Why is WhatsApp logging out iPhone users, and what could this mean for the security of your other apps and personal data? In this episode of ThreatWire, Ali Diamond explores iPhone security, the risks of outdated iOS software, and the latest cybersecurity news affecting your digital privacy, online…",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Threat Wire (YouTube)"
+      ],
+      "first_ts": 1798297207,
+      "latest_ts": 1798297207,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Why WhatsApp Is Logging Out iPhone Users | Threat Wire",
+          "summary": "Why is WhatsApp logging out iPhone users, and what could this mean for the security of your other apps and personal data? In this episode of ThreatWire, Ali Diamond explores iPhone security, the risks of outdated iOS software, and the latest cybersecurity news affecting your digital privacy, online…",
+          "link": "https://www.youtube.com/watch?v=uddnyfqc1RM",
+          "source": "Threat Wire (YouTube)",
+          "feed_type": "podcasts",
+          "type": "podcasts-youtube",
+          "type_label": "Podcasts & YouTube",
+          "published": "2026-12-26T15:00:07+00:00",
+          "published_ts": 1798297207,
+          "smart_groups": [
+            "Ransomware",
+            "Vulnerabilities / CVEs",
+            "Red Team / Offensive"
+          ],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "a4d4eb392296",
+      "rank": 10,
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "BleepingComputer"
+      ],
+      "first_ts": 1798295500,
+      "latest_ts": 1798295500,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+          "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+          "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+          "source": "BleepingComputer – Cybercrime",
+          "feed_type": "news",
+          "type": "cybercrime-underground",
+          "type_label": "Cybercrime & Underground",
+          "published": "2026-12-26T14:31:40+00:00",
+          "published_ts": 1798295500,
+          "smart_groups": [
+            "Linux / Unix"
+          ],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "e6d373c958a6",
+      "rank": 11,
+      "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+      "summary": "Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Security Affairs"
+      ],
+      "first_ts": 1798295053,
+      "latest_ts": 1798295053,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+          "summary": "Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. In Nove…",
+          "link": "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+          "source": "Security Affairs",
+          "feed_type": "news",
+          "type": "security-news-media",
+          "type_label": "Security News & Media",
+          "published": "2026-12-26T14:24:13+00:00",
+          "published_ts": 1798295053,
+          "smart_groups": [
+            "Ransomware",
+            "Threat Actors / APT",
+            "Malware / Payloads"
+          ],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "42498261f41c",
+      "rank": 12,
+      "title": "Digital Forensic Support for Anton Piller Orders",
+      "summary": "Sometimes the evidence that would prove your case is on someone else’s laptop, and they would delete it if they knew you were coming. An Anton Piller order is meant for that situation.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Davinci Forensics"
+      ],
+      "first_ts": 1798292430,
+      "latest_ts": 1798292430,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Digital Forensic Support for Anton Piller Orders",
+          "summary": "Sometimes the evidence that would prove your case is on someone else’s laptop, and they would delete it if they knew you were coming. An Anton Piller order is meant for that situation. The court hears the application without notice to the other side, so the evidence can be secured before it disappe…",
+          "link": "https://davinciforensics.co.za/cybersecurity/anton-piller-orders/",
+          "source": "Davinci Forensics – Cybersecurity",
+          "feed_type": "blog",
+          "type": "dfir-forensics",
+          "type_label": "DFIR & Forensics",
+          "published": "2026-12-26T13:40:30+00:00",
+          "published_ts": 1798292430,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "2ed2de17b39b",
+      "rank": 13,
+      "title": "Эффективная организация последней мили в доставке: технологии и экономика",
+      "summary": "Для любого бизнеса, который доставляет товары конечному потребителю, этап ‘последней мили’ — финальная дистанция от распределительного центра или пункта выдачи до двери клиента — остаётся ключевым вызовом. На его долю приходится до 50% общих затрат на логистику.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "observationsinsecurity.com"
+      ],
+      "first_ts": 1798288804,
+      "latest_ts": 1798288804,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Эффективная организация последней мили в доставке: технологии и экономика",
+          "summary": "Для любого бизнеса, который доставляет товары конечному потребителю, этап ‘последней мили’ — финальная дистанция от распределительного центра или пункта выдачи до двери клиента — остаётся ключевым вызовом. На его долю приходится до 50% общих затрат на логистику. Сложность заключается в высокой плот…",
+          "link": "https://observationsinsecurity.com/resheniya-dlya-posledney-mili-kak-sdelat-dostavku-bystroy/",
+          "source": "https://observationsinsecurity.com/feed/",
+          "feed_type": "blog",
+          "type": "security-researcher-blogs",
+          "type_label": "Security Researcher Blogs",
+          "published": "2026-12-26T12:40:04+00:00",
+          "published_ts": 1798288804,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "999df0e6b57f",
+      "rank": 14,
+      "title": "Rheem Data Breach Claim: Nearly 8 Million Homeowner Registrations Listed",
+      "summary": "An extortion group says it holds 7,965,139 homeowner registrations from Rheem, the US maker of water heaters and air conditioners. Rheem hasn’t confirmed it.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Privacy Affairs"
+      ],
+      "first_ts": 1798286786,
+      "latest_ts": 1798286786,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Rheem Data Breach Claim: Nearly 8 Million Homeowner Registrations Listed",
+          "summary": "An extortion group says it holds 7,965,139 homeowner registrations from Rheem, the US maker of water heaters and air conditioners. Rheem hasn’t confirmed it. The group calls itself Takahashi. Its post went up on 26 December, and the tracker Ransomware.live logged it at 11:11 UTC. It also claims 81,…",
+          "link": "https://www.privacyaffairs.com/rheem-data-breach-claim/",
+          "source": "Privacy Affairs – Dark Web",
+          "feed_type": "news",
+          "type": "leaks-breaches",
+          "type_label": "Leaks & Breaches",
+          "published": "2026-12-26T12:06:26+00:00",
+          "published_ts": 1798286786,
+          "smart_groups": [
+            "Data Breaches / Leaks",
+            "Ransomware"
+          ],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "19d4c3de0411",
+      "rank": 15,
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Cointelegraph.com News"
+      ],
+      "first_ts": 1798286400,
+      "latest_ts": 1798286400,
+      "score": 3,
+      "stories": [
+        {
+          "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+          "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+          "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph.com News",
+          "feed_type": "news",
+          "type": "crypto-blockchain-security",
+          "type_label": "Crypto & Blockchain Security",
+          "published": "2026-12-26T12:00:00+00:00",
+          "published_ts": 1798286400,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "e9161012fd82",
+      "rank": 16,
+      "title": "Christopher Harry on the practicalities of prepping – cartoon",
+      "summary": "",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "The Guardian Cybercrime"
+      ],
+      "first_ts": 1798282819,
+      "latest_ts": 1798282819,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Christopher Harry on the practicalities of prepping – cartoon",
+          "summary": "",
+          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/26/christopher-harry-prepping-guidance-uk-government-home-cartoon",
+          "source": "The Guardian Cybercrime",
+          "feed_type": "news",
+          "type": "cybercrime-underground",
+          "type_label": "Cybercrime & Underground",
+          "published": "2026-12-26T11:00:19+00:00",
+          "published_ts": 1798282819,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "7ec337fca2d6",
+      "rank": 17,
+      "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+      "summary": "CloudSEK identifies the MOTT.ADB botnet targeting Android phones and TV boxes through exposed ADB services, with 2,720 victim IPs in 83 countries.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "HackRead"
+      ],
+      "first_ts": 1798282255,
+      "latest_ts": 1798282255,
+      "score": 3,
+      "stories": [
+        {
+          "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+          "summary": "CloudSEK identifies the MOTT.ADB botnet targeting Android phones and TV boxes through exposed ADB services, with 2,720 victim IPs in 83 countries.",
+          "link": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
+          "source": "HackRead",
+          "feed_type": "news",
+          "type": "security-news-media",
+          "type_label": "Security News & Media",
+          "published": "2026-12-26T10:50:55+00:00",
+          "published_ts": 1798282255,
+          "smart_groups": [
+            "Malware / Payloads"
+          ],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "cca13ec83181",
+      "rank": 18,
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "WIRED"
+      ],
+      "first_ts": 1798279200,
+      "latest_ts": 1798279200,
+      "score": 3,
+      "stories": [
+        {
+          "title": "You’ll Need to Update Your Phone More Often Now",
+          "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+          "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "source": "WIRED – Security",
+          "feed_type": "news",
+          "type": "security-news-media",
+          "type_label": "Security News & Media",
+          "published": "2026-12-26T10:00:00+00:00",
+          "published_ts": 1798279200,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "78ed584ad092",
+      "rank": 19,
+      "title": "Практический гайд: как безопасно купить автомобиль с пробегом",
+      "summary": "Рынок подержанных автомобилей в России остаётся объёмным и привлекательным для тех, кто хочет получить больше машины за свои деньги. Однако покупка автомобиля с пробегом сопряжена с рисками, от скрытых технических неисправностей до юридических проблем с документами.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "observationsinsecurity.com"
+      ],
+      "first_ts": 1798277151,
+      "latest_ts": 1798277151,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Практический гайд: как безопасно купить автомобиль с пробегом",
+          "summary": "Рынок подержанных автомобилей в России остаётся объёмным и привлекательным для тех, кто хочет получить больше машины за свои деньги. Однако покупка автомобиля с пробегом сопряжена с рисками, от скрытых технических неисправностей до юридических проблем с документами. Грамотный подход, основанный на…",
+          "link": "https://observationsinsecurity.com/pokupka-poderzhannogo-avtomobilya-kak-izbezhat-podvodnyh-kamney/",
+          "source": "https://observationsinsecurity.com/feed/",
+          "feed_type": "blog",
+          "type": "security-researcher-blogs",
+          "type_label": "Security Researcher Blogs",
+          "published": "2026-12-26T09:25:51+00:00",
+          "published_ts": 1798277151,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "83f30dee849d",
+      "rank": 20,
+      "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+      "summary": "Google found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Security Affairs"
+      ],
+      "first_ts": 1798270851,
+      "latest_ts": 1798270851,
+      "score": 3,
+      "stories": [
+        {
+          "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+          "summary": "Google found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year. The code lets someone with limited access to a Linux m…",
+          "link": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+          "source": "Security Affairs",
+          "feed_type": "news",
+          "type": "security-news-media",
+          "type_label": "Security News & Media",
+          "published": "2026-12-26T07:40:51+00:00",
+          "published_ts": 1798270851,
+          "smart_groups": [
+            "Vulnerabilities / CVEs",
+            "Linux / Unix",
+            "Malware / Payloads"
+          ],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "5371a5945cb8",
+      "rank": 21,
+      "title": "С чего начать инвестировать: пошаговый план для новичка в 2026 году",
+      "summary": "Мысль о том, чтобы начать инвестировать, посещает многих, но часто так и остаётся мыслью из-за кажущейся сложности. На деле процесс можно разложить на понятные этапы, следуя которым вы перестанете откладывать и сделаете первый вклад в своё финансовое будущее.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "observationsinsecurity.com"
+      ],
+      "first_ts": 1798265412,
+      "latest_ts": 1798265412,
+      "score": 3,
+      "stories": [
+        {
+          "title": "С чего начать инвестировать: пошаговый план для новичка в 2026 году",
+          "summary": "Мысль о том, чтобы начать инвестировать, посещает многих, но часто так и остаётся мыслью из-за кажущейся сложности. На деле процесс можно разложить на понятные этапы, следуя которым вы перестанете откладывать и сделаете первый вклад в своё финансовое будущее. Главное — начать с чёткого плана и базо…",
+          "link": "https://observationsinsecurity.com/pervye-shagi-v-investirovanii-rukovodstvo-dlya-nachinayushchih/",
+          "source": "https://observationsinsecurity.com/feed/",
+          "feed_type": "blog",
+          "type": "security-researcher-blogs",
+          "type_label": "Security Researcher Blogs",
+          "published": "2026-12-26T06:10:12+00:00",
+          "published_ts": 1798265412,
+          "smart_groups": [],
+          "curated": false
+        }
+      ]
+    },
+    {
+      "id": "dc120c04a99d",
+      "rank": 22,
+      "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+      "summary": "Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "Cyber Security News (FeedBurner)"
+      ],
+      "first_ts": 1798255892,
+      "latest_ts": 1798255892,
+      "score": 3,
+      "stories": [
+        {
+          "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+          "summary": "Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination. Apple released the fix on De…",
+          "link": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+          "source": "Cyber Security News (FeedBurner)",
+          "feed_type": "blog",
+          "type": "security-researcher-blogs",
+          "type_label": "Security Researcher Blogs",
+          "published": "2026-12-26T03:31:32+00:00",
+          "published_ts": 1798255892,
+          "smart_groups": [
+            "Vulnerabilities / CVEs",
+            "Product News"
+          ],
+          "curated": true
+        }
+      ]
+    },
+    {
+      "id": "0c41f6d64b60",
+      "rank": 23,
+      "title": "A Vulnerability in Node.js Could Allow for Remote Code Execution",
+      "summary": "A vulnerability has been discovered in Node.js, which could allow for remote code execution. Node.js is an open-source, cross-platform JavaScript runtime environment.",
+      "origin": "rules",
+      "size": 1,
+      "source_count": 1,
+      "sources": [
+        "CIS"
+      ],
+      "first_ts": 1798253394,
+      "latest_ts": 1798253394,
+      "score": 3,
+      "stories": [
+        {
+          "title": "A Vulnerability in Node.js Could Allow for Remote Code Execution",
+          "summary": "A vulnerability has been discovered in Node.js, which could allow for remote code execution. Node.js is an open-source, cross-platform JavaScript runtime environment. Successful exploitation of this vulnerability could result in arbitrary code execution. Depending on the privileges associated with…",
+          "link": "https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165",
+          "source": "CIS – Advisories",
+          "feed_type": "news",
+          "type": "government-cert-advisories",
+          "type_label": "Government, CERT & Advisories",
+          "published": "2026-12-26T02:49:54+00:00",
+          "published_ts": 1798253394,
+          "smart_groups": [
+            "Vulnerabilities / CVEs"
+          ],
+          "curated": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,202 +1,191 @@
 {
-  "generated_at": "2026-12-26T01:30:41.061623+00:00",
-  "analysis_date": "2026-12-25",
+  "generated_at": "2026-12-27T01:30:36.898497+00:00",
+  "analysis_date": "2026-12-26",
   "vertical": "k5",
   "model": "qwen38-27b-mtp2:latest",
   "llm_endpoint": "127.0.0.1:11434",
   "window_hours": 24,
-  "source_file": "archive/*/daily/2026-12-25.json",
-  "total_items_in_window_all": 41,
-  "total_items_in_window_curated": 19,
+  "source_file": "archive/*/daily/2026-12-26.json",
+  "total_items_in_window_all": 25,
+  "total_items_in_window_curated": 10,
   "sections_from": "topics",
-  "topics_file": "archive/news/topics/2026-12-25.json",
+  "topics_file": "archive/news/topics/2026-12-26.json",
   "chunks": 0,
   "llm_calls": 1,
-  "duration_seconds": 6.0,
-  "daily_report_markdown": "### Headline summary\n- Google researchers discovered a root-level backdoor in the Debian Anacron package that has been present for a year. ([grahamhelton.com](https://grahamhelton.com/blog/anacron-backdoor.html), [Cyber Security News (FeedBurner)](https://cybersecuritynews.com/debian-anacron-backdoor/))\n- Coinbase confirmed that attackers exploited a deposit processing bug to steal corporate funds, though user accounts were unaffected. ([Cointelegraph.com News](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound), [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html))\n- PaperCut is urging customers to disconnect internet-facing servers immediately as it prepares fixes for AI-assisted exploit chains. ([Security Affairs](https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html))\n\n### Google Discovers Backdoor in Debian Anacron Package\nGoogle security researchers uncovered a backdoor in the Anacron package shipped with Debian and Ubuntu that allows hidden payloads to execute as root. The vulnerability, planted a year ago, affects multiple Linux distributions including Kali Linux. ([grahamhelton.com](https://grahamhelton.com/blog/anacron-backdoor.html), [Cyber Security News (FeedBurner)](https://cybersecuritynews.com/debian-anacron-backdoor/), [The Hacker News](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/))\n\n### Coinbase Exploits Deposit Bug to Steal Corporate Funds\nCoinbase confirmed that attackers exploited a bug in its deposit processing system to steal corporate cash. The company stated that user funds were not affected by the incident. ([Cointelegraph.com News](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound), [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html))\n\n### PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers\nPaperCut urges customers to disconnect internet-facing servers as it prepares security fixes for AI-assisted attacks due on December 29. PaperCut is telling customers to pull their servers off the internet before the holidays, five days before it will release the fix. ([Security Affairs](https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html))\n\n### Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version\nAdminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. ([The Hacker News](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html))\n\n### Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords\nCybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its c… ([The Hacker News](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html))\n\n### Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers\nJapan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addresses account for most of the potential exposure. ([Cyber Security News (FeedBurner)](https://cybersecuritynews.com/japan-my-number-portal-breach/))\n\n### Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People\nSingapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration. NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the p… ([Security Affairs](https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html))\n\n### Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL\nA bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify agains… ([The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html))",
+  "duration_seconds": 5.2,
+  "daily_report_markdown": "### Headline summary\n- Major financial and healthcare organizations confirmed significant data breaches and active cyberattacks, including Nexi, Orlando Health, and Coinbase. ([The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html), [Cyber Security News (FeedBurner)](https://cybersecuritynews.com/nexi-data-breach/), [BleepingComputer](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/), [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/))\n- Critical vulnerabilities in Linux and Node.js pose severe risks for remote root access and code execution. ([Security Affairs](https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html), [Security Affairs](https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html), [CIS](https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165))\n- State-sponsored actors and botnets continue to target infrastructure and mobile devices globally. ([Security Affairs](https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html), [HackRead](https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/))\n\n### Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals\nCryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. ([BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/))\n\n### Nexi confirms breach of 42,000 card transactions\nItalian payments group Nexi disclosed that hackers stole payment card data and CVV codes linked to approximately 42,000 transactions. ([The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html), [Cyber Security News (FeedBurner)](https://cybersecuritynews.com/nexi-data-breach/))\n\n### Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack\nFlorida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. ([BleepingComputer](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/))\n\n### Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access\nA Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. ([Security Affairs](https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html))\n\n### CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron\nGoogle found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year. ([Security Affairs](https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html))\n\n### A Vulnerability in Node.js Could Allow for Remote Code Execution\nA vulnerability has been discovered in Node.js, which could allow for remote code execution. Node.js is an open-source, cross-platform JavaScript runtime environment. ([CIS](https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165))\n\n### Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan\nGen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. ([Security Affairs](https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html))\n\n### Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi\nApple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination. ([Cyber Security News (FeedBurner)](https://cybersecuritynews.com/apple-tls-vulnerability/))",
   "headline": [
     {
-      "text": "Google researchers discovered a root-level backdoor in the Debian Anacron package that has been present for a year.",
+      "text": "Major financial and healthcare organizations confirmed significant data breaches and active cyberattacks, including Nexi, Orlando Health, and Coinbase.",
       "links": [
-        "https://grahamhelton.com/blog/anacron-backdoor.html",
-        "https://cybersecuritynews.com/debian-anacron-backdoor/"
+        "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "https://cybersecuritynews.com/nexi-data-breach/",
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
       ]
     },
     {
-      "text": "Coinbase confirmed that attackers exploited a deposit processing bug to steal corporate funds, though user accounts were unaffected.",
+      "text": "Critical vulnerabilities in Linux and Node.js pose severe risks for remote root access and code execution.",
       "links": [
-        "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+        "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+        "https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165"
       ]
     },
     {
-      "text": "PaperCut is urging customers to disconnect internet-facing servers immediately as it prepares fixes for AI-assisted exploit chains.",
+      "text": "State-sponsored actors and botnets continue to target infrastructure and mobile devices globally.",
       "links": [
-        "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html"
+        "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+        "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/"
       ]
     }
   ],
   "top_stories": [
     {
-      "title": "Google Discovers Backdoor in Debian Anacron Package",
-      "summary": "Google security researchers uncovered a backdoor in the Anacron package shipped with Debian and Ubuntu that allows hidden payloads to execute as root. The vulnerability, planted a year ago, affects multiple Linux distributions including Kali Linux.",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
       "links": [
-        "https://grahamhelton.com/blog/anacron-backdoor.html",
-        "https://cybersecuritynews.com/debian-anacron-backdoor/",
-        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
       ],
-      "topic_id": "aecbaa6fb46c"
+      "topic_id": "17a9de14ad22"
     },
     {
-      "title": "Coinbase Exploits Deposit Bug to Steal Corporate Funds",
-      "summary": "Coinbase confirmed that attackers exploited a bug in its deposit processing system to steal corporate cash. The company stated that user funds were not affected by the incident.",
+      "title": "Nexi confirms breach of 42,000 card transactions",
+      "summary": "Italian payments group Nexi disclosed that hackers stole payment card data and CVV codes linked to approximately 42,000 transactions.",
       "links": [
-        "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "https://cybersecuritynews.com/nexi-data-breach/"
       ],
-      "topic_id": "e627c7f950fb"
+      "topic_id": "0b193ce05ed9"
     },
     {
-      "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
-      "summary": "PaperCut urges customers to disconnect internet-facing servers as it prepares security fixes for AI-assisted attacks due on December 29. PaperCut is telling customers to pull their servers off the internet before the holidays, five days before it will release the fix.",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
       "links": [
-        "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html"
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
       ],
-      "topic_id": "dbe10641557b"
+      "topic_id": "ada30f1d438a"
     },
     {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code.",
+      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+      "summary": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation.",
       "links": [
-        "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html"
       ],
-      "topic_id": "e0673355fb32"
+      "topic_id": "e14bc026d060"
     },
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its c…",
+      "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+      "summary": "Google found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year.",
       "links": [
-        "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+        "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
       ],
-      "topic_id": "ae09608f5ff7"
+      "topic_id": "83f30dee849d"
     },
     {
-      "title": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
-      "summary": "Japan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addresses account for most of the potential exposure.",
+      "title": "A Vulnerability in Node.js Could Allow for Remote Code Execution",
+      "summary": "A vulnerability has been discovered in Node.js, which could allow for remote code execution. Node.js is an open-source, cross-platform JavaScript runtime environment.",
       "links": [
-        "https://cybersecuritynews.com/japan-my-number-portal-breach/"
+        "https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165"
       ],
-      "topic_id": "72054ce550f8"
+      "topic_id": "0c41f6d64b60"
     },
     {
-      "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
-      "summary": "Singapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration. NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the p…",
+      "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+      "summary": "Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside.",
       "links": [
-        "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html"
+        "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html"
       ],
-      "topic_id": "631df2b3d84d"
+      "topic_id": "e6d373c958a6"
     },
     {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify agains…",
+      "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+      "summary": "Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination.",
       "links": [
-        "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+        "https://cybersecuritynews.com/apple-tls-vulnerability/"
       ],
-      "topic_id": "352d4106f9cb"
+      "topic_id": "dc120c04a99d"
     }
   ],
   "highlights": [
     {
-      "title": "Anacron Backdoor",
-      "link": "https://grahamhelton.com/blog/anacron-backdoor.html",
-      "source": "grahamhelton.com",
-      "published": "2026-12-25T00:00:00+00:00",
-      "smart_groups": [
-        "Malware / Payloads",
-        "Linux / Unix"
-      ],
-      "curated": true
-    },
-    {
-      "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
-      "link": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-      "source": "Cyber Security News (FeedBurner)",
-      "published": "2026-12-25T02:41:25+00:00",
-      "smart_groups": [
-        "Linux / Unix",
-        "Malware / Payloads",
-        "Vulnerabilities / CVEs"
-      ],
-      "curated": true
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "source": "The Hacker News",
-      "published": "2026-12-25T05:46:28+00:00",
-      "smart_groups": [
-        "Linux / Unix",
-        "Malware / Payloads"
-      ],
-      "curated": true
-    },
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "source": "BleepingComputer",
-      "published": "2026-12-25T15:21:32+00:00",
+      "published": "2026-12-26T15:32:34+00:00",
       "smart_groups": [
-        "Linux / Unix",
-        "Malware / Payloads"
-      ],
-      "curated": true
-    },
-    {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph.com News",
-      "published": "2026-12-25T13:31:41+00:00",
-      "smart_groups": [],
-      "curated": true
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News",
-      "published": "2026-12-25T17:19:21+00:00",
-      "smart_groups": [
+        "Vulnerabilities / CVEs",
         "Crypto / Web3"
       ],
       "curated": true
     },
     {
-      "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
-      "link": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
-      "source": "Security Affairs",
-      "published": "2026-12-25T13:45:20+00:00",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "published": "2026-12-26T08:47:44+00:00",
+      "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+      "link": "https://cybersecuritynews.com/nexi-data-breach/",
+      "source": "Cyber Security News (FeedBurner)",
+      "published": "2026-12-26T13:22:23+00:00",
       "smart_groups": [
+        "Data Breaches / Leaks",
+        "Phishing / Social Engineering",
+        "Privacy & Compliance"
+      ],
+      "curated": false
+    },
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T16:49:38+00:00",
+      "smart_groups": [],
+      "curated": true
+    },
+    {
+      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+      "link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+      "source": "Security Affairs",
+      "published": "2026-12-26T18:02:12+00:00",
+      "smart_groups": [
+        "Linux / Unix",
         "Vulnerabilities / CVEs",
-        "AI/ML Security",
-        "Product News"
+        "Exploit / PoC"
       ],
       "curated": true
     },
     {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "The Hacker News",
-      "published": "2026-12-25T15:53:47+00:00",
+      "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+      "link": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+      "source": "Security Affairs",
+      "published": "2026-12-26T07:40:51+00:00",
+      "smart_groups": [
+        "Vulnerabilities / CVEs",
+        "Linux / Unix",
+        "Malware / Payloads"
+      ],
+      "curated": true
+    },
+    {
+      "title": "A Vulnerability in Node.js Could Allow for Remote Code Execution",
+      "link": "https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165",
+      "source": "CIS",
+      "published": "2026-12-26T02:49:54+00:00",
       "smart_groups": [
         "Vulnerabilities / CVEs"
       ],
       "curated": true
     },
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source": "The Hacker News",
-      "published": "2026-12-25T10:01:01+00:00",
+      "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+      "link": "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+      "source": "Security Affairs",
+      "published": "2026-12-26T14:24:13+00:00",
       "smart_groups": [
         "Ransomware",
         "Threat Actors / APT",
@@ -205,12 +194,23 @@
       "curated": true
     },
     {
-      "title": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
-      "link": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
+      "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+      "link": "https://cybersecuritynews.com/apple-tls-vulnerability/",
       "source": "Cyber Security News (FeedBurner)",
-      "published": "2026-12-25T15:23:10+00:00",
+      "published": "2026-12-26T03:31:32+00:00",
       "smart_groups": [
-        "Phishing / Social Engineering"
+        "Vulnerabilities / CVEs",
+        "Product News"
+      ],
+      "curated": true
+    },
+    {
+      "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+      "link": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
+      "source": "HackRead",
+      "published": "2026-12-26T10:50:55+00:00",
+      "smart_groups": [
+        "Malware / Payloads"
       ],
       "curated": false
     }
