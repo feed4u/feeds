@@ -1,18 +1,373 @@
 [
   {
+    "title": "Show HN: PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://prburn.pages.dev/\">https://prburn.pages.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070856\">https://news.ycombinator.com/item?id=51070856</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://prburn.pages.dev/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T05:56:09+00:00",
+    "published_ts": 1798350969,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "OpenAI's AI Agents Got Married. Look at What the Human Said [video]",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=IGUfJeCfVQQ\">https://www.youtube.com/watch?v=IGUfJeCfVQQ</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070772\">https://news.ycombinator.com/item?id=51070772</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://www.youtube.com/watch?v=IGUfJeCfVQQ",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T05:41:12+00:00",
+    "published_ts": 1798350072,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://github.com/rockpunkgod/coevon\">https://github.com/rockpunkgod/coevon</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070732\">https://news.ycombinator.com/item?id=51070732</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://github.com/rockpunkgod/coevon",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T05:34:50+00:00",
+    "published_ts": 1798349690,
+    "smart_groups": [
+      "Agents & automation",
+      "Coding & dev tools"
+    ],
+    "curated": false
+  },
+  {
     "title": "Preview seed fixture (rolling)",
-    "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@7f1f54c8b4ab (migration head: 20261226120000_prepaid_refusal_leaves_trial_unused). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.",
-    "summary_html": "<p>Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@7f1f54c8b4ab (migration head: 20261226120000_prepaid_refusal_leaves_trial_unused). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d  --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.</p>",
+    "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@939668439cad (migration head: 20261226140000_show_team_experts_workflows). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.",
+    "summary_html": "<p>Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@939668439cad (migration head: 20261226140000_show_team_experts_workflows). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d  --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.</p>",
     "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
     "source": "AutoGPT Releases - GitHub releases for AutoGPT",
     "feed_type": "blog",
     "type": "media-tech-analysis",
     "type_label": "Media & Tech Analysis",
-    "published": "2026-12-26T16:59:00+00:00",
-    "published_ts": 1798304340,
+    "published": "2026-12-27T05:23:35+00:00",
+    "published_ts": 1798349015,
     "smart_groups": [
       "Agents & automation",
       "Data & analytics"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070459\">https://news.ycombinator.com/item?id=51070459</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T04:46:00+00:00",
+    "published_ts": 1798346760,
+    "smart_groups": [
+      "Chips & hardware"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Silicon Valley's sex parties where AI insiders indulge in",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.dailymail.com/news/article-16354409/silicon-valley-ai-sex-parties-orgies.html\">https://www.dailymail.com/news/article-16354409/silicon-valley-ai-sex-parties-orgies.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070358\">https://news.ycombinator.com/item?id=51070358</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+    "link": "https://www.dailymail.com/news/article-16354409/silicon-valley-ai-sex-parties-orgies.html",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T04:32:52+00:00",
+    "published_ts": 1798345972,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+    "summary": "",
+    "summary_html": "<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070265\">https://news.ycombinator.com/item?id=51070265</a></p>\n<p>Points: 5</p>\n<p># Comments: 7</p>",
+    "link": "https://news.ycombinator.com/item?id=51070265",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T04:17:39+00:00",
+    "published_ts": 1798345059,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "OpenWALDO – The First Open-Source AI Project and Community",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://openwaldo.org/\">https://openwaldo.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070262\">https://news.ycombinator.com/item?id=51070262</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "link": "https://openwaldo.org/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T04:17:03+00:00",
+    "published_ts": 1798345023,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://osaidefense.org/\">https://osaidefense.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070257\">https://news.ycombinator.com/item?id=51070257</a></p>\n<p>Points: 34</p>\n<p># Comments: 1</p>",
+    "link": "https://osaidefense.org/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T04:16:32+00:00",
+    "published_ts": 1798344992,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Hater's Guide to the AI Bubble",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/\">https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069941\">https://news.ycombinator.com/item?id=51069941</a></p>\n<p>Points: 15</p>\n<p># Comments: 3</p>",
+    "link": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T03:27:47+00:00",
+    "published_ts": 1798342067,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "AI Agent Isn't Working for You",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/\">https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069756\">https://news.ycombinator.com/item?id=51069756</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "link": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T03:02:45+00:00",
+    "published_ts": 1798340565,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Ask HN: Are patent trolls benefiting from the new AI era?",
+    "summary": "A firehouse of potential patent infringing Ai generated software is pouring into the world at an increasing rate… which makes me wonder if patent trolls still a thing? I thought I’d be seeing more news about patent trolls, as there’s so many opportunities for claiming patent violations in the current era of AI generated code…",
+    "summary_html": "<p>A firehouse of potential patent infringing Ai generated software is pouring into the world at an increasing rate… which makes me wonder if patent trolls still a thing?<p>I thought I’d be seeing more news about patent trolls, as there’s so many opportunities for claiming patent violations in the current era of AI generated code…</p>\n\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069713\">https://news.ycombinator.com/item?id=51069713</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p></p>",
+    "link": "https://news.ycombinator.com/item?id=51069713",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T02:55:39+00:00",
+    "published_ts": 1798340139,
+    "smart_groups": [
+      "Legal & copyright"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Ask HN: How Would AI Smell?",
+    "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?",
+    "summary_html": "<p>If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?<p>Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?</p>\n\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069669\">https://news.ycombinator.com/item?id=51069669</a></p>\n<p>Points: 53</p>\n<p># Comments: 53</p></p>",
+    "link": "https://news.ycombinator.com/item?id=51069669",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T02:48:26+00:00",
+    "published_ts": 1798339706,
+    "smart_groups": [
+      "Vision, audio & video"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Keep your AI agent working until it's done",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://noteai.com/ai-agent-loop-prompt\">https://noteai.com/ai-agent-loop-prompt</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069519\">https://news.ycombinator.com/item?id=51069519</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "link": "https://noteai.com/ai-agent-loop-prompt",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T02:29:16+00:00",
+    "published_ts": 1798338556,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "NSA is working with AI companies to ward off spies",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/\">https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069462\">https://news.ycombinator.com/item?id=51069462</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "link": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T02:19:39+00:00",
+    "published_ts": 1798337979,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "How an AI and a medicinal chemist can work together",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist\">https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069454\">https://news.ycombinator.com/item?id=51069454</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "link": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T02:18:59+00:00",
+    "published_ts": 1798337939,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Security in the Age of AI – Communications of the ACM",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/\">https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069030\">https://news.ycombinator.com/item?id=51069030</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+    "link": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T01:19:49+00:00",
+    "published_ts": 1798334389,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Why Analog AI Chips Could Tame Data Center Energy",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://spectrum.ieee.org/analog-ai-chips\">https://spectrum.ieee.org/analog-ai-chips</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069022\">https://news.ycombinator.com/item?id=51069022</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "link": "https://spectrum.ieee.org/analog-ai-chips",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T01:18:45+00:00",
+    "published_ts": 1798334325,
+    "smart_groups": [
+      "Chips & hardware",
+      "Energy & data centers"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Mexico's drive to build a chip sector on back of AI boom",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e\">https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068993\">https://news.ycombinator.com/item?id=51068993</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T01:15:00+00:00",
+    "published_ts": 1798334100,
+    "smart_groups": [
+      "Chips & hardware"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Cyberbound.world –> an infinite 3D MMO via your own AI agents",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://cyberbound.world/\">https://cyberbound.world/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068748\">https://news.ycombinator.com/item?id=51068748</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "link": "https://cyberbound.world/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T00:39:36+00:00",
+    "published_ts": 1798331976,
+    "smart_groups": [
+      "Agents & automation"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
+    "summary": "",
+    "summary_html": "<p>Article URL: <a href=\"https://acainotes.com.br/\">https://acainotes.com.br/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068743\">https://news.ycombinator.com/item?id=51068743</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "link": "https://acainotes.com.br/",
+    "source": "Hacker News (AI tag) - Filtered Hacker News posts mentioning AI",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-27T00:39:05+00:00",
+    "published_ts": 1798331945,
+    "smart_groups": [
+      "Security & misuse"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Auto Routing is now available on AI Gateway",
+    "summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently. You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the pareto frontier. How it works When you use Auto Routing, AI Gateway's decision model, vercel/decision , rates the request across four difficulty tiers: Light , Standard , Advanced , and Frontier . Once rated, the request is routed to the top-ranked model in its tier based on capability and estimated cost. vercel/decision never answers your prompt itself. AI Gateway drops models and providers that can't serve the request, such as those excluded by context limits or team controls. It then ranks the rest by capability first and estimated cache-adjusted price second, so a cheaper model wins when it can satisfy the rated tier as well as a more expensive model. Cache-aware and transparent vercel/auto enables automatic caching by default and uses session affinity to preserve warm prompt caches. Cache-aware routing controls for situations where switching to a cheaper model mid-conversation would mean losing the existing prompt cache and paying to process context again. For example, in a coding agent, a simple follow-up request can include tens of thousands of tokens of previously read files, conversation history, and tool results. AI Gateway accounts for both the state of the cache and the type of request when deciding whether to switch models: While the cache is warm , AI Gateway keeps the conversation on the same model and provider, even if a simpler request could be handled by a less expensive model. It switches to a more capable model only when the additional capability outweighs the cost of losing the cache. During tool calls , tool results stay on the same model and provider without an additional decision call. Once the cache expires , AI Gateway evaluates the next user request against the full set of eligible models, including cheaper ones. You can also ask to switch models mid-conversation, regardless of cache state, if the task you are working on will become harder or easier moving forward. Cache-aware with session affinity Naive per-prompt routing breaks prompt caches in multi-turn and agent workflows. vercel/auto uses session affinity and enables automatic caching by default: Tool loops stay pinned: Tool-result turns stay on the same model and provider with no decision call. If a pin expires between tool steps, AI Gateway reuses the session's stored rating. Cold caches re-route freely: Once the cache expires, the next user message is re-rated and can move to any model, including a cheaper one. Steering and transparency Users can steer routing in plain language inside any client, including coding agents like Claude Code, with no extra commands: \"Use your smartest model\" routes to the most capable eligible target. \"Switch to a lower intelligence model\" steps down one target. \"Go back to auto\" re-ranks immediately and clears the override. Steering and routing are never hidden state. AI Gateway reports the served model and the routing decision in response metadata ( providerMetadata.gateway.router ), and cooperating harnesses like fx show the active sub-routing directly in the UI, for example, auto → Neon, so you always know which model is answering. Curated models and heuristics Auto routing chooses from a curated set of models chosen based on their benchmark scores. The curated list is automatically updated as new models launch, and you can inspect the active lineup on the Auto Routing page in your dashboard. On top of vercel/decision , AI Gateway also applies routing heuristics: It preserves earlier context after tool calls, so short replies like \"go ahead\" are rated by the work they approve. It weighs price less as Frontier probability rises, ranking on capability alone at 100%. It deprioritizes degraded providers on near ties. Get started To use Auto Routing, pass vercel/auto as your model: Auto Routing works with AI SDK 6 or later, and the OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages APIs. To adopt vercel/auto without code changes, point a routing rule at it. Bring Your Own Key (BYOK) is not currently supported. Pricing There is no routing surcharge. You pay standard per-token rates for the served model and, when one runs, the vercel/decision call. Observability You can inspect the served model, tier probabilities, and candidates in providerMetadata.gateway.router or AI Gateway logs . Privacy and scope Auto Routing routes only to providers on Vercel's subprocessor list . vercel/decision always runs on Zero Data Retention (ZDR), no-training providers. Target calls follow your team's allowlists, ZDR, and Disallow Prompt Training settings (not required by default). Resources Read the Auto Routing documentation or view the current configuration on the Auto Routing dashboard page.",
+    "summary_html": "<p><a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing\">Auto Routing</a> is now available in public beta on <a href=\"https://vercel.com/ai-gateway/\">AI Gateway</a>. </p><p>Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.</p><p>You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the pareto frontier. </p>How it works<p>When you use Auto Routing, AI Gateway's decision model, <code>vercel/decision</code>, rates the request across four difficulty tiers: <b>Light</b>, <b>Standard</b>, <b>Advanced</b>, and <b>Frontier</b>. Once rated, the request is routed to the top-ranked model in its tier based on capability and estimated cost.</p><p><code>vercel/decision</code> never answers your prompt itself. AI Gateway drops models and providers that can't serve the request, such as those excluded by context limits or team controls. It then ranks the rest by capability first and estimated cache-adjusted price second, so a cheaper model wins when it can satisfy the rated tier as well as a more expensive model. </p>Cache-aware and transparent<p><code>vercel/auto</code> enables <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/automatic-caching\">automatic caching</a> by default and uses <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/session-affinity\">session affinity</a> to preserve warm prompt caches.</p><p>Cache-aware routing controls for situations where switching to a cheaper model mid-conversation would mean losing the existing prompt cache and paying to process context again. For example, in a coding agent, a simple follow-up request can include tens of thousands of tokens of previously read files, conversation history, and tool results. </p><p>AI Gateway accounts for both the state of the cache and the type of request when deciding whether to switch models:</p><ul><li><p><b>While the cache is warm</b>, AI Gateway keeps the conversation on the same model and provider, even if a simpler request could be handled by a less expensive model. It switches to a more capable model only when the additional capability outweighs the cost of losing the cache.</p></li><li><p><b>During tool calls</b>, tool results stay on the same model and provider without an additional decision call.</p></li><li><p><b>Once the cache expires</b>, AI Gateway evaluates the next user request against the full set of eligible models, including cheaper ones.</p></li></ul><p>You can also ask to switch models mid-conversation, regardless of cache state, if the task you are working on will become harder or easier moving forward. </p>Cache-aware with session affinity<p>Naive per-prompt routing breaks prompt caches in multi-turn and agent workflows. <code>vercel/auto</code> uses <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/session-affinity\">session affinity</a> and enables <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/automatic-caching\">automatic caching</a> by default:</p><ul><li><p><b>Tool loops stay pinned:</b> Tool-result turns stay on the same model and provider with no decision call. If a pin expires between tool steps, AI Gateway reuses the session's stored rating.</p></li><li><p><b>Cold caches re-route freely:</b> Once the cache expires, the next user message is re-rated and can move to any model, including a cheaper one.</p></li></ul>Steering and transparency<p>Users can steer routing in plain language inside any client, including coding agents like Claude Code, with no extra commands:</p><ul><li><p><b>\"Use your smartest model\"</b> routes to the most capable eligible target.</p></li><li><p><b>\"Switch to a lower intelligence model\"</b> steps down one target.</p></li><li><p><b>\"Go back to auto\"</b> re-ranks immediately and clears the override.</p></li></ul><p>Steering and routing are never hidden state. AI Gateway reports the served model and the routing decision in response metadata (<code>providerMetadata.gateway.router</code>), and cooperating harnesses like <a href=\"https://fx.sh/\"><code>fx</code></a> show the active sub-routing directly in the UI, for example, auto → Neon, so you always know which model is answering.</p><div></div>Curated models and heuristics<p>Auto routing chooses from a curated set of models chosen based on their benchmark scores. The curated list is automatically updated as new models launch, and you can inspect the active lineup on the <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Fauto-routing\">Auto Routing</a> page in your dashboard.</p><p>On top of <code>vercel/decision</code>, AI Gateway also applies routing heuristics:</p><ul><li><p>It preserves earlier context after tool calls, so short replies like \"go ahead\" are rated by the work they approve.</p></li><li><p>It weighs price less as <b>Frontier</b> probability rises, ranking on capability alone at 100%.</p></li><li><p>It deprioritizes degraded providers on near ties.</p></li></ul>Get started<p>To use Auto Routing, pass <code>vercel/auto</code> as your model: </p><div></div><p>Auto Routing works with AI SDK 6 or later, and the OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages APIs. To adopt <code>vercel/auto</code> without code changes, point a <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/routing-rules\">routing rule</a> at it.</p><p>Bring Your Own Key (BYOK) is not currently supported. </p><b>Pricing</b><p>There is no routing surcharge. You pay standard per-token rates for the served model and, when one runs, the <code>vercel/decision</code> call.</p>Observability<p>You can inspect the served model, tier probabilities, and candidates in <code>providerMetadata.gateway.router</code> or <a href=\"https://vercel.com/docs/ai-gateway/observability-and-spend/logs\">AI Gateway logs</a>.</p>Privacy and scope<p>Auto Routing routes only to providers on <a href=\"https://vercel.com/legal/sub-processors\">Vercel's subprocessor list</a>. <code>vercel/decision</code> always runs on Zero Data Retention (ZDR), no-training providers. </p><p>Target calls follow your team's allowlists, ZDR, and Disallow Prompt Training settings (not required by default). </p>Resources<p>Read the <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing\">Auto Routing documentation</a> or view the current configuration on the <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Fauto-routing\">Auto Routing</a> dashboard page.</p>\n<p>\n<a href=\"https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway\">Read more</a>\n</p>",
+    "link": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "source": "Vercel Blog - Frontend and AI infrastructure updates from Vercel",
+    "feed_type": "blog",
+    "type": "company-engineering",
+    "type_label": "Company Engineering",
+    "published": "2026-12-26T23:44:00+00:00",
+    "published_ts": 1798328640,
+    "smart_groups": [
+      "Infra & model ops"
+    ],
+    "curated": false
+  },
+  {
+    "title": "1.15.55",
+    "summary": "What's Changed Features Add XLSXSearchTool for semantic search over Excel files Implement reasoning_effort for GPT-6 Luna when it uses tools Strengthen the standalone kickoff loop for agents Allow agents to read the files of an always-on skill Export spans with CrewAI's own OTLP encoder Replace the MCP SDK with CrewAI's own client Send older tool results as outlines the agent can reread Show how long a chat turn has been waiting in the TUI Bug Fixes Fix restored memory to retain its model Resolve issues with resuming credentials by default in checkpoints Hide credentials in traces for crews, agents, and tasks Block private URLs in SeleniumScrapingTool Ensure only repository-loaded agents build tools Keep the database for NL2SQLTool read-only Fetch FileUrl and spreadsheet URLs through the SSRF guard Maintain keys of tools and MCP servers out of checkpoints Check audience and issuer when introspecting OAuth2 tokens Prevent double-counting turns in telemetry and close attribution gaps Ensure restored crews keep agents' settings, such as tool approvals Log no second error when a timed-out kickoff stops Validate timeout/retry/token limits in OpenAICompletion Keep tool calls that ran before an approval pause Resume a turn after a tool approval without repeating the action Make Esc cancel arrow-key pickers on Windows Documentation Update login, telemetry, and install documentation to reflect recent changes Add AG-UI on CrewAI AMP Performance Optimize agent's model connection opening when a chat starts Improve chat TUI by only redrawing what has changed Optimize memory by building the storage backend on first use Load numpy on first use List an agent's MCP servers at once instead of one by one Summarize a long chat once instead of on every turn Refactoring Move the SSRF guard to crewai-core and refuse hidden hosts Contributors Raghav Chamadiya (@RaghavChamadiya) , Vidit Ostwal (@Vidit-Ostwal) , Alex Marchenko (CrewAI) (@alexmarchenko-crewai) , gangjig , @github-actions[bot], João Moura (@joaomdmoura) , Kunal Singh (@kunal8164705) , Lorenze Jay (@lorenzejay) , Nick (@surlymochan)",
+    "summary_html": "What's Changed\nFeatures\n<ul>\n<li>Add XLSXSearchTool for semantic search over Excel files</li>\n<li>Implement reasoning_effort for GPT-6 Luna when it uses tools</li>\n<li>Strengthen the standalone kickoff loop for agents</li>\n<li>Allow agents to read the files of an always-on skill</li>\n<li>Export spans with CrewAI's own OTLP encoder</li>\n<li>Replace the MCP SDK with CrewAI's own client</li>\n<li>Send older tool results as outlines the agent can reread</li>\n<li>Show how long a chat turn has been waiting in the TUI</li>\n</ul>\nBug Fixes\n<ul>\n<li>Fix restored memory to retain its model</li>\n<li>Resolve issues with resuming credentials by default in checkpoints</li>\n<li>Hide credentials in traces for crews, agents, and tasks</li>\n<li>Block private URLs in SeleniumScrapingTool</li>\n<li>Ensure only repository-loaded agents build tools</li>\n<li>Keep the database for NL2SQLTool read-only</li>\n<li>Fetch FileUrl and spreadsheet URLs through the SSRF guard</li>\n<li>Maintain keys of tools and MCP servers out of checkpoints</li>\n<li>Check audience and issuer when introspecting OAuth2 tokens</li>\n<li>Prevent double-counting turns in telemetry and close attribution gaps</li>\n<li>Ensure restored crews keep agents' settings, such as tool approvals</li>\n<li>Log no second error when a timed-out kickoff stops</li>\n<li>Validate timeout/retry/token limits in OpenAICompletion</li>\n<li>Keep tool calls that ran before an approval pause</li>\n<li>Resume a turn after a tool approval without repeating the action</li>\n<li>Make Esc cancel arrow-key pickers on Windows</li>\n</ul>\nDocumentation\n<ul>\n<li>Update login, telemetry, and install documentation to reflect recent changes</li>\n<li>Add AG-UI on CrewAI AMP</li>\n</ul>\nPerformance\n<ul>\n<li>Optimize agent's model connection opening when a chat starts</li>\n<li>Improve chat TUI by only redrawing what has changed</li>\n<li>Optimize memory by building the storage backend on first use</li>\n<li>Load numpy on first use</li>\n<li>List an agent's MCP servers at once instead of one by one</li>\n<li>Summarize a long chat once instead of on every turn</li>\n</ul>\nRefactoring\n<ul>\n<li>Move the SSRF guard to crewai-core and refuse hidden hosts</li>\n</ul>\nContributors\n<p><a href=\"https://github.com/RaghavChamadiya\">Raghav Chamadiya (@RaghavChamadiya)</a>, <a href=\"https://github.com/Vidit-Ostwal\">Vidit Ostwal (@Vidit-Ostwal)</a>, <a href=\"https://github.com/alexmarchenko-crewai\">Alex Marchenko (CrewAI) (@alexmarchenko-crewai)</a>, <a href=\"https://github.com/gangjig\">gangjig</a>, @github-actions[bot], <a href=\"https://github.com/joaomdmoura\">João Moura (@joaomdmoura)</a>, <a href=\"https://github.com/kunal8164705\">Kunal Singh (@kunal8164705)</a>, <a href=\"https://github.com/lorenzejay\">Lorenze Jay (@lorenzejay)</a>, <a href=\"https://github.com/surlymochan\">Nick (@surlymochan)</a></p>",
+    "link": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+    "source": "crewAI Releases - GitHub releases for the crewAI agentic framework",
+    "feed_type": "blog",
+    "type": "media-tech-analysis",
+    "type_label": "Media & Tech Analysis",
+    "published": "2026-12-26T22:01:52+00:00",
+    "published_ts": 1798322512,
+    "smart_groups": [
+      "Agents & automation",
+      "Coding & dev tools"
     ],
     "curated": false
   },
