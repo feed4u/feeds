@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-29T16:47:49.317323+00:00",
+  "generated_at": "2026-12-30T07:02:47.361320+00:00",
   "date": "2026-12-24",
-  "total_items": 32,
+  "total_items": 38,
   "next_chunk": "archive/blog/daily/2026-12-23.json",
   "items": [
+    {
+      "title": "Alfa Group Data Breach \u2013 SafePay Attack Explained (2026)",
+      "summary": "A data breach involving Alfa Group was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "summary_html": "A data breach involving Alfa Group was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "link": "https://www.upguard.com/news/alfa-group-data-breach-2026-12-22",
+      "source": "UpGuard \u2013 News",
+      "feed_type": "blog",
+      "type": "vendors-product-blogs",
+      "type_label": "Vendors & Product Blogs",
+      "published": "2026-12-24T21:00:44+00:00",
+      "published_ts": 1798146044,
+      "smart_groups": [
+        "Data Breaches / Leaks"
+      ],
+      "curated": false
+    },
     {
       "title": "How to build your own DBaaS",
       "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high availability, simplified scalability, optimized performance, enhanced security, and, most importantly, the fact that you can focus on adding business value instead of managing every DB instance on your own. But at the same time, you need to consider the disadvantages inherent in choosing a predefined offering: higher costs, loss of control, vendor lock-in, inconvenient maintenance windows, or noisy neighbors on shared cloud infrastructure. Considering the above, building your own solution is tempting. However, if you\u2019d like to build everything from scratch, it\u2019s a super complex task \u2014 and even when it\u2019s done, you need to spend hours maintaining it and managing all the moving parts. The easiest way is to use some battle-tested components. Kubernetes, with its automation capabilities and reliability, sounds good, but how do you run stateful workloads in an environment traditionally associated with stateless applications? Fortunately, there are database operators available that can leverage these capabilities and help you orchestrate containers by automating deployment, scaling, and other operations, as well as reconciling the cluster to its desired state. All you need to do is define it in a Custom Resource (CR). However, even if database operators share common features, they still differ in their custom configurations. Scaling, configuring database engine parameters (e.g., postgresql.conf, mysqld), external access configuration (e.g., pooling, load balancers), backups, restores, and monitoring can differ in each case. This is a huge problem, especially when we want to use more than one database engine. So what can be done? Recently, the OpenEverest project was donated to CNCF and achieved Sandbox status. It\u2019s fully open source software designed for database management and provisioning on any Kubernetes cluster. It abstracts the complexity of database operators, unifies configurations of common features, and introduces common OpenEverest CRs instead of operator-specific ones. All under the Apache License 2.0. Challenges we faced during OpenEverest development: some history OpenEverest started as Percona Everest, a DBaaS layer on top of the Percona operators for MySQL, PostgreSQL, and MongoDB. To give users a consistent experience across all three, we introduced a single common custom resource in v1, DatabaseCluster , which the OpenEverest operator translated into each engine\u2019s own CR. The unified experience was the right goal, and so was a shared CR. But DatabaseCluster was simple and opinionated by design, which made it easy to use but hard to extend. We designed it around what the engines had in common, so we could only accommodate engine-specific features by hacking engine-specific sections into the shared CRD. Even a single new feature meant changing the CRD, the operator, the API, and the UI, and adding a whole new technology took weeks or even months. And because all engine-specific logic lived in the core, shipping any of it \u2014 even a security fix for a single engine \u2014 meant a new OpenEverest release. Upgrades made this coupling especially painful. Each OpenEverest release supported a fixed set of operator versions, so a new operator version only reached users with the next OpenEverest release. Before upgrading OpenEverest, one minor version at a time, users had to upgrade the operators in every namespace to the versions required by the new release, and then migrate each database cluster to the new operator\u2019s CR version, which restarted the databases. Upgrading for a MongoDB fix could therefore mean restarting your PostgreSQL clusters too. Lessons learned We learned four lessons from v1: Unify the experience by sharing the building blocks, not every field. Every database needs replicas, storage, and resources, but each engine also has unique features and configurations that no shared schema can anticipate. Keep engine-specific logic out of the core, so each engine can ship features and fixes at its own pace. A project is only as vendor-neutral as its architecture. DatabaseCluster was shaped around Percona\u2019s operators, so others had no natural place in its API. Extending the platform shouldn\u2019t mean learning all of it. In v1, adding an engine meant learning everything from the Go operator to the React UI, so only the core team did it. Differences between v1 and v2 In v2, we kept the unified experience but changed how it is built. A common Instance describes every database using the same building blocks, such as topology, components, storage, and resources, while everything engine-specific moves out of the core into a provider \u2014 one per technology \u2014 which ships on its own schedule. Operators are battle-tested and already automate failover, upgrades, and backups, so providers build on them instead of replacing them. Each provider also describes its create and edit forms in a UI schema \u2014 a YAML file that the OpenEverest UI renders \u2014 so adding an engine requires no frontend code at all. Each provider decides which topologies and components it offers and defines custom parameters for each of them. Sharding in MongoDB is a good example. Besides the shards themselves, a sharded cluster needs config servers, which store the cluster\u2019s metadata, and mongos routers, which route queries to the appropriate shards. The other v1 engines had no such components, which is why sharding was one of those MongoDB-only sections in DatabaseCluster . In v2, the MongoDB provider simply offers a sharded topology built from generic components: shard members, config servers, and routers are all described using the same fields, such as replicas, storage, and resources. Here is a sharded MongoDB Instance : apiVersion: core.openeverest.io/v1alpha1 kind: Instance metadata: name: orders spec: providerRef: name: percona-server-mongodb topology: type: sharded parameters: # defined by the MongoDB provider numShards: 2 components: engine: # the members of each shard type: mongod replicas: 3 storage: {size: 10Gi} resources: limits: {cpu: \"1\", memory: 2G} configServer: # the cluster's metadata type: mongod replicas: 3 storage: {size: 10Gi} proxy: # the mongos routers type: mongod replicas: 2 We built the Provider SDK to do the heavy lifting, so writing a provider is mostly mapping an Instance to the operator\u2019s own CR. v1 supported three databases, while the [Extension Hub](https://openeverest.io/extensions/) already lists 16 providers, some of them built with community contributors, such as CloudNativePG and KServe. Next to them, generic plugins add new features to the UI and API, such as an audit log. High level architecture: OpenEverest v2 has two kinds of building blocks. The core installs the common CRDs, such as Instance , and runs the UI and the API server; it has no engine-specific logic. Each provider adds one technology and bundles: \u2013 The upstream operator, for example the Percona Operator for MongoDB, which runs the database. \u2013 A translation layer that turns an Instance into the operator\u2019s own CR. \u2013 The schema of its engine-specific parameters. \u2013 A UI schema describing the create and edit forms for each of its topologies, from sections and fields to defaults and validation, which the OpenEverest UI renders. Users install each provider with its own Helm chart, next to the core. Creating a database then works like this: 1. An Instance is created through the OpenEverest UI or API, or applied directly, for example with Argo CD, Flux or kubectl . Either way, the result is the same Kubernetes object. 2. The provider watches for Instance changes and reconciles them: it validates the spec, turns it into its operator\u2019s CR and reports the status back on the Instance . An invalid spec is rejected as soon as it is submitted, from the UI or from Git. 3. The operator runs the database. Backups, restores and monitoring follow the same approach, even though they differ a lot between operators. Each provider ships the backup tool for its engine. Backup storages, such as S3, and monitoring backends, such as Prometheus, are described by classes, so new ones can be added without a core release. On the Instance , you then set up backups and monitoring the same way for every engine: pick a backup storage and its schedules, and choose where to send monitoring data. So the modular design goes beyond engines: backup tools, backup storages and monitoring backends plug in the same way, while the core only defines what they have in common. Plugins \u2013 extend your possibilities: OpenEverest architecture allows you to tailor the solution to your needs. Extensibility allows you to choose from available plugins published on Extension Hub , or build your own desired feature. For example, if you\u2019re using a monitoring tool that is not supported yet, you can easily add it through a plugin. You can create three different type of extensions: Provider: An extension that integrates a database technology with OpenEverest. It defines supported versions, topologies, components and UI forms, and translates OpenEverest Instance resources into the database operator\u2019s resources. See the Provider Development Guide . Plugin: A UI / backend extension of OpenEverest itself. Start with the Generic Plugin Template . Integration: A connection between OpenEverest and an external system. For instructions on publishing an extension to the Extension Hub, see the Publishing Guide . How to build your DBaaS? Everything depends on you. There are several possible options: You can install OpenEverest on any Kubernetes cluster and provide a UI to your developers or end customers Integrate through API and build your own UI: here OpenEverest acts like a backend. That might be useful for Public DBaaS, where UIs are usually set in stone already. Gitops approach for skilled developers and teams, who already standardize on k8s. So you can give developers a portal, plug provisioning into the tools you already have, or manage everything as code. Depending on your needs, you can mix them, as software is working on the same instances. Creating a PostgreSQL database in the web UI: The same resource kind for every technology, ready for Git. apiVersion: core.openeverest.io/v1alpha1 kind: Instance metadata: name: orders-db spec: providerRef: name: provider-percona-postgresql topology: type: cluster components: engine: type: postgresql replicas: 3 Quickstart guide for OpenEverest Long term goals We want OpenEverest to run more than databases. The provider model fits any data technology that has an operator, and the Extension Hub already lists object storage with SeaweedFS and serving models, including large language models, with KServe. Message queues such as Kafka are a natural next step. Plugins will keep adding features on top, such as data explorers, migration tools or an AI copilot for your data. And we want this ecosystem to be built by the community, not only by the core team. The full roadmap can be found here . Conclusion: Do you want to spin up your own DBaaS? All you need is Kubernetes cluster up and running, then install OpenEverest on top. That\u2019s all. One command and your DBaaS is up and running in the environment of your choice. No vendor lock-in, full control, growing community and capabilities. Give it a try! Do you want to learn more about the project? Check website: www.openeverest.io Contribute: dive into our Good First Issues and repositories. Chat: join the conversation in the CNCF Slack (channel: #openeverest-users).",
@@ -66,6 +82,24 @@
       "published_ts": 1798133636,
       "smart_groups": [],
       "curated": false
+    },
+    {
+      "title": "Transcash France Data Breach \u2013 What We Know So Far (2026)",
+      "summary": "A data breach involving Transcash France was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "summary_html": "A data breach involving Transcash France was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "link": "https://www.upguard.com/news/transcash-france-data-breach-2026-12-23",
+      "source": "UpGuard \u2013 News",
+      "feed_type": "blog",
+      "type": "vendors-product-blogs",
+      "type_label": "Vendors & Product Blogs",
+      "published": "2026-12-24T17:00:42+00:00",
+      "published_ts": 1798131642,
+      "smart_groups": [
+        "Data Breaches / Leaks"
+      ],
+      "curated": false,
+      "story_id": "5a31334d660a",
+      "story_size": 14
     },
     {
       "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
@@ -201,6 +235,22 @@
         "Malware / Payloads"
       ],
       "curated": true
+    },
+    {
+      "title": "B.one Furniture Data Breach \u2013 Ransomhouse Attack (2026)",
+      "summary": "A data breach involving B.one Furniture Co. was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "summary_html": "A data breach involving B.one Furniture Co. was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "link": "https://www.upguard.com/news/b-one-furniture-co-data-breach-2026-12-23",
+      "source": "UpGuard \u2013 News",
+      "feed_type": "blog",
+      "type": "vendors-product-blogs",
+      "type_label": "Vendors & Product Blogs",
+      "published": "2026-12-24T13:00:49+00:00",
+      "published_ts": 1798117249,
+      "smart_groups": [
+        "Data Breaches / Leaks"
+      ],
+      "curated": false
     },
     {
       "title": "Phish Hard #3: The Sunglasses Problem",
@@ -371,6 +421,22 @@
       "curated": true
     },
     {
+      "title": "Hallmark Luxury Care Homes Breach \u2013 Space Bears Attack (2026)",
+      "summary": "A data breach involving Hallmark Luxury Care Homes was reported in December 2026. See incident details, impact on residents and staff, and recommended security measures.",
+      "summary_html": "A data breach involving Hallmark Luxury Care Homes was reported in December 2026. See incident details, impact on residents and staff, and recommended security measures.",
+      "link": "https://www.upguard.com/news/hallmark-care-homes-data-breach-2026-12-22",
+      "source": "UpGuard \u2013 News",
+      "feed_type": "blog",
+      "type": "vendors-product-blogs",
+      "type_label": "Vendors & Product Blogs",
+      "published": "2026-12-24T09:00:43+00:00",
+      "published_ts": 1798102843,
+      "smart_groups": [
+        "Data Breaches / Leaks"
+      ],
+      "curated": false
+    },
+    {
       "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
       "summary": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts.",
       "summary_html": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts.\n\nRead more in my article on the Hot for Security blog.",
@@ -432,6 +498,22 @@
       "published": "2026-12-24T06:10:08+00:00",
       "published_ts": 1798092608,
       "smart_groups": [],
+      "curated": false
+    },
+    {
+      "title": "Crowell & Moring Data Breach \u2013 Redwire Attack (2026)",
+      "summary": "A data breach involving Crowell & Moring was reported in December 2026. See incident details, impact on clients and employees, and recommended security measures.",
+      "summary_html": "A data breach involving Crowell &amp; Moring was reported in December 2026. See incident details, impact on clients and employees, and recommended security measures.",
+      "link": "https://www.upguard.com/news/crowell-moring-data-breach-2026-12-22",
+      "source": "UpGuard \u2013 News",
+      "feed_type": "blog",
+      "type": "vendors-product-blogs",
+      "type_label": "Vendors & Product Blogs",
+      "published": "2026-12-24T05:00:44+00:00",
+      "published_ts": 1798088444,
+      "smart_groups": [
+        "Data Breaches / Leaks"
+      ],
       "curated": false
     },
     {
@@ -504,6 +586,24 @@
       "curated": true,
       "story_id": "213f4ab6d70f",
       "story_size": 2
+    },
+    {
+      "title": "Muziker Data Breach \u2013 What We Know So Far (2026)",
+      "summary": "A data breach involving Muziker was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "summary_html": "A data breach involving Muziker was reported in December 2026. See incident details, impact on customers, and recommended security measures.",
+      "link": "https://www.upguard.com/news/muziker-data-breach-2026-12-22",
+      "source": "UpGuard \u2013 News",
+      "feed_type": "blog",
+      "type": "vendors-product-blogs",
+      "type_label": "Vendors & Product Blogs",
+      "published": "2026-12-24T01:00:44+00:00",
+      "published_ts": 1798074044,
+      "smart_groups": [
+        "Data Breaches / Leaks"
+      ],
+      "curated": false,
+      "story_id": "5a31334d660a",
+      "story_size": 14
     },
     {
       "title": "HTTP Accept Header Explained, with Examples",
