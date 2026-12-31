@@ -1,5 +1,578 @@
 [
   {
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+    "summary_html": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "source": "BleepingComputer – Cybercrime",
+    "feed_type": "news",
+    "type": "cybercrime-underground",
+    "type_label": "Cybercrime & Underground",
+    "published": "2026-12-31T16:14:11+00:00",
+    "published_ts": 1798733651,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "What 2026&#039;s OT Security Reports Say When You Read Them Together",
+    "summary": "For the past several years, attacks on industrial systems were something our industry talked about among ourselves. Somewhere around July that stopped being true.A milk brand's plants went quiet for eleven days. More than a hundred US water utilities had their controllers tampered with in a single week, and some ran by hand while others told customers to boil their water. A medical device maker lost two weeks of manufacturing. Freezers at about 700 French supermarkets were driven to about 50 degrees Celsius overnight. In December a battery maker stopped all fifteen of its plants. Along the way, a federal advisory confirmed that attackers were using AI to write code aimed at factory controllers.If it felt like something changed, you aren't alone in that feeling. Was this happening more or was the news finally amplifying these for all to hear? I spent the last week of the year rereading the year's reports, advisories and surveys, along with what my team wrote as things happened, to see whether the record agrees.It does, but not in the way the headlines suggested. Attackers didn't get infinitely smarter in 2026. More of what they did landed where the public could see it and feel it. And it landed on an assumption that almost nobody has tested: that the plant keeps running when the network can't be trusted. What actually changedStart with the count, because it didn't exponentially jump even though it may have felt that way. Dragos publishes a tally of ransomware incidents at industrial organizations every quarter: 1,020 in the first quarter of 2026, 1,140 in the second, 1,266 in the third. That is a steady climb. It is not a summer spike.What changed is how much of it the rest of the world could see. The big annual reports came out in February and March, and they describe 2025, a year when very little reached the public. The Waterfall and ICS STRIVE report found 57 attacks with physical consequences in the public record, down from 76 the year before. Dale Peterson, one of the common voices in our field, had called those years very good ones for OT security because the impact of attacks was so small. In December he titled his annual review \"2026: A Bad Year in OT Security.\"The incidents that broke through this year came in two kinds.Production stopped after an intrusion on the IT side. Fairlife in July. Boston Scientific in August, where Dragos reports the intruder came in through a network management device and found no evidence of encryption or of access to manufacturing systems. The company still lost about two weeks. Kinnarps, AGCO and Osaki Electric in November. LG Energy Solution in December, which cut its networks about two and a half hours after detecting an attack and stopped all fifteen plants, though the company says the malware never activated. In its second and third quarter reports, Dragos saw no ransomware operator reach a control system. The plants stopped because the company stopped them. In September we called this the containment tax, and the rest of the year kept adding to the bill.Controllers reached directly. In late July a campaign targeted more than 2,000 industrial controllers that could be reached from the internet, in two dozen countries. Dragos later identified the tool as only the tenth known piece of malware built for industrial control systems. It needed no exploit and no password. More than 100 US water utilities were affected. In October and November, refrigeration controllers at supermarkets across Europe were driven hot, and French authorities pointed to internet exposure and weak passwords. In November a uranium producer disclosed that its plant control systems had been hit.These look like opposite problems. In the first, the attacker never touches the plant. In the second, the attacker touches nothing else. But the same thing decided the outcome both times: what could be reached, and by whom.The \"by whom\" half deserves more attention than it gets. The SANS survey found that compromise of credentials shared between IT and OT, such as a common Active Directory, tied with ransomware as the most common type of incident, at 31 percent. Was it AI?The obvious explanation for a rough second half is AI, and the timing fits. In August a joint federal advisory documented AI-generated scripts being used against industrial controllers. We wrote then that it no longer takes an expert to attack a factory. At the ICS Cybersecurity Conference in October, one team described an AI model going from a compromised perimeter to acting inside a test control network in just over 16 minutes.The record supports a narrower claim than the coverage did. Dragos assessed only with low confidence that a language model helped build the tool used in July. The same conference heard a review of 23 OT attacks in which fewer than two involved a true zero-day. And ThreatLabz found that the most-attacked vulnerability on our cloud dates to 2017.AI made attackers faster and cheaper at things that already worked: finding what's exposed, guessing a password, writing a short script. I can't tell you how much of the second half was AI and how much was AI making everyone pay closer attention, and I don't think anyone can yet. Either way, what got attacked had been reachable for years. The guidance had already changed its premiseGovernment guidance reached the same conclusion this year. For years the official advice to plants amounted to keeping attackers out. In 2026 it started assuming you won't.In July, in the same week as the controller campaign, CISA and its counterparts in Australia, the UK and Canada published CI Fortify. It asks operators to be able to cut vital systems off from corporate networks, the internet and third parties, and to keep delivering while cut off. We wrote about it at the time. Its last step is the one that matters here: build a graduated isolation plan and test it. In September, NIST's draft revision of its OT guide brought zero trust into the document for the first time and said plainly that a boundary between zones does nothing about movement inside one.Both documents assume someone gets in. The question they leave with every operator is how much you can keep running when that happens, and whether you have ever checked. Almost nobody has checkedIn November, SANS published the one dataset this year that asks.SANS ran a separate edition of its survey for senior leaders. Asked how operations would fare if enterprise IT were fully compromised, every leader who answered expects production to continue: 38 percent indefinitely, and 62 percent on manual controls and workarounds. Not one expected a halt.The practitioners in the main survey got a more specific question: could critical processes run manually for more than 48 hours without central SCADA or DCS control? Fifteen percent said yes. Forty percent said they don't know.The leaders' confidence isn't coming from testing. Fourteen percent of them report routine technical validation. Twenty-nine percent of organizations test their OT resilience plans at least once a year. And the people who would actually run manual mode, plant managers and frontline operators, are required in 58 percent of tabletop exercises. Enterprise IT security is required in 83 percent.Put the year together and this is what it says. Manual operation stopped being a planning assumption in July, when water utilities had to do it. The guidance now asks for a tested plan to isolate and keep running. And the survey says that plan is mostly a belief, held most firmly by the people furthest from the equipment.It matches what we heard in person this fall. At ManuSec nobody needed convincing on the fundamentals. The hard part was summed up in one line from a panel: security owns the risk, and operations owns the equipment. Who actually makes the callThere is a second untested assumption underneath the first one: who decides to disconnect.When we ask that in workshops, we usually get the textbook answer. The plant manager decides, on advice from security and safety, after an hour or two spent checking how far the problem has spread. The public record reads differently. At Colonial Pipeline in 2021, a control room supervisor made the call within an hour of the ransom note appearing. At Norsk Hydro in 2019, the company shut down its network links and servers, and people arriving at work started up manual routines. At LG Energy Solution this month, it took two and a half hours.In those accounts the call was fast, it was made outside the plant or by whoever was on shift, and it was a decision about IT systems. The plant stopping was the consequence, not the decision. Five questions to take into 2027None of these needs a purchase to answer. Each needs an owner.QuestionWhy 2026 says to ask it1. Has manual operation been run for 48 hours, by the people who would run it?Utilities had to do it in July. 15 percent of practitioners say it would hold, and 40 percent don't know (SANS).2. If IT is shut down as a precaution, which lines stop, and who makes that call?Boston Scientific and LG Energy Solution both stopped production with no reported access to plant systems.3. Does the plant share identity with enterprise IT?Shared IT/OT credentials tied for the most common incident type, at 31 percent (SANS).4. Which controllers, gateways and vendor paths can be reached from outside?July's campaign needed nothing but a reachable controller.5. If a line stopped tomorrow, could you say why?56 percent are unsure how an anomaly in their environment would be detected today (SANS).The work pays off. SANS found that organizations that test their plans every year and build OT into business continuity planning bring their most critical facility back the same day 46 percent of the time, against 27 percent overall. Where architecture changes the answersQuestions 2 and 4 are about how the network is built, and question 5 partly is. That is where we can help.Question 2 is decided at the boundary between corporate and each plant. We put Zero Trust Branch at that boundary and segment inside the plant by line and device type, so that containing an incident in IT doesn't have to mean stopping every line. John Millsaps's team at Eaton wrote its ransomware response into policy ahead of time, so what gets disconnected was settled before anyone had to decide under pressure.Question 4 is about reach. Device segmentation gives each controller a segment of its own, so a path to it exists only where policy allows one. Vendor and employee access goes through the Zero Trust Exchange to a specific system instead of to the network, with nothing listening at the site. Cellular-connected equipment can be brought under the same policy as the plant. On question 5, decoys that look like PLCs and HMIs can flag someone mapping the network early. They do not replace OT monitoring inside the cell.Questions 1 and 3 are organizational work first. Nothing runs manual mode for you, untangles a shared Active Directory, or fixes a controller that accepts a write from anyone who reaches it. Where I would startIf I could ask one thing of a plant leader in January, it would be question 1. It is the cheapest to answer and the one most people have assumed. Pick one plant. Put the operators in the room. Find out what happens at hour 49.If you want help with the others, request an OT architecture workshop. We will sit down with your OT and network teams and map what would stop in an incident today and how much could keep running. You can also hear from our customers directly on how they use Zscaler for OT security.",
+    "summary_html": "For the past several years, attacks on industrial systems were something our industry talked about among ourselves. Somewhere around July that stopped being true.A milk brand's plants went quiet for eleven days. More than a hundred US water utilities had their controllers tampered with in a single week, and some ran by hand while others told customers to boil their water. A medical device maker lost two weeks of manufacturing. Freezers at about 700 French supermarkets were driven to about 50 degrees Celsius overnight. In December a battery maker stopped all fifteen of its plants. Along the way, a federal advisory confirmed that attackers were using AI to write code aimed at factory controllers.If it felt like something changed, you aren't alone in that feeling. Was this happening more or was the news finally amplifying these for all to hear? I spent the last week of the year rereading the year's reports, advisories and surveys, along with what my team wrote as things happened, to see whether the record agrees.It does, but not in the way the headlines suggested. Attackers didn't get infinitely smarter in 2026. More of what they did landed where the public could see it and feel it. And it landed on an assumption that almost nobody has tested: that the plant keeps running when the network can't be trusted.  What actually changedStart with the count, because it didn't exponentially jump even though it may have felt that way. Dragos publishes a tally of ransomware incidents at industrial organizations every quarter: 1,020 in the first quarter of 2026, 1,140 in the second, 1,266 in the third. That is a steady climb. It is not a summer spike.What changed is how much of it the rest of the world could see. The big annual reports came out in February and March, and they describe 2025, a year when very little reached the public. The Waterfall and ICS STRIVE report found 57 attacks with physical consequences in the public record, down from 76 the year before. Dale Peterson, one of the common voices in our field, had called those years very good ones for OT security because the impact of attacks was so small. In December he titled his annual review \"2026: A Bad Year in OT Security.\"The incidents that broke through this year came in two kinds.Production stopped after an intrusion on the IT side. Fairlife in July. Boston Scientific in August, where Dragos reports the intruder came in through a network management device and found no evidence of encryption or of access to manufacturing systems. The company still lost about two weeks. Kinnarps, AGCO and Osaki Electric in November. LG Energy Solution in December, which cut its networks about two and a half hours after detecting an attack and stopped all fifteen plants, though the company says the malware never activated. In its second and third quarter reports, Dragos saw no ransomware operator reach a control system. The plants stopped because the company stopped them. In September we called this the containment tax, and the rest of the year kept adding to the bill.Controllers reached directly. In late July a campaign targeted more than 2,000 industrial controllers that could be reached from the internet, in two dozen countries. Dragos later identified the tool as only the tenth known piece of malware built for industrial control systems. It needed no exploit and no password. More than 100 US water utilities were affected. In October and November, refrigeration controllers at supermarkets across Europe were driven hot, and French authorities pointed to internet exposure and weak passwords. In November a uranium producer disclosed that its plant control systems had been hit.These look like opposite problems. In the first, the attacker never touches the plant. In the second, the attacker touches nothing else. But the same thing decided the outcome both times: what could be reached, and by whom.The \"by whom\" half deserves more attention than it gets. The SANS survey found that compromise of credentials shared between IT and OT, such as a common Active Directory, tied with ransomware as the most common type of incident, at 31 percent. Was it AI?The obvious explanation for a rough second half is AI, and the timing fits. In August a joint federal advisory documented AI-generated scripts being used against industrial controllers. We wrote then that it no longer takes an expert to attack a factory. At the ICS Cybersecurity Conference in October, one team described an AI model going from a compromised perimeter to acting inside a test control network in just over 16 minutes.The record supports a narrower claim than the coverage did. Dragos assessed only with low confidence that a language model helped build the tool used in July. The same conference heard a review of 23 OT attacks in which fewer than two involved a true zero-day. And ThreatLabz found that the most-attacked vulnerability on our cloud dates to 2017.AI made attackers faster and cheaper at things that already worked: finding what's exposed, guessing a password, writing a short script. I can't tell you how much of the second half was AI and how much was AI making everyone pay closer attention, and I don't think anyone can yet. Either way, what got attacked had been reachable for years. The guidance had already changed its premiseGovernment guidance reached the same conclusion this year. For years the official advice to plants amounted to keeping attackers out. In 2026 it started assuming you won't.In July, in the same week as the controller campaign, CISA and its counterparts in Australia, the UK and Canada published CI Fortify. It asks operators to be able to cut vital systems off from corporate networks, the internet and third parties, and to keep delivering while cut off. We wrote about it at the time. Its last step is the one that matters here: build a graduated isolation plan and test it. In September, NIST's draft revision of its OT guide brought zero trust into the document for the first time and said plainly that a boundary between zones does nothing about movement inside one.Both documents assume someone gets in. The question they leave with every operator is how much you can keep running when that happens, and whether you have ever checked. Almost nobody has checkedIn November, SANS published the one dataset this year that asks.SANS ran a separate edition of its survey for senior leaders. Asked how operations would fare if enterprise IT were fully compromised, every leader who answered expects production to continue: 38 percent indefinitely, and 62 percent on manual controls and workarounds. Not one expected a halt.The practitioners in the main survey got a more specific question: could critical processes run manually for more than 48 hours without central SCADA or DCS control? Fifteen percent said yes. Forty percent said they don't know.The leaders' confidence isn't coming from testing. Fourteen percent of them report routine technical validation. Twenty-nine percent of organizations test their OT resilience plans at least once a year. And the people who would actually run manual mode, plant managers and frontline operators, are required in 58 percent of tabletop exercises. Enterprise IT security is required in 83 percent.Put the year together and this is what it says. Manual operation stopped being a planning assumption in July, when water utilities had to do it. The guidance now asks for a tested plan to isolate and keep running. And the survey says that plan is mostly a belief, held most firmly by the people furthest from the equipment.It matches what we heard in person this fall. At ManuSec nobody needed convincing on the fundamentals. The hard part was summed up in one line from a panel: security owns the risk, and operations owns the equipment. Who actually makes the callThere is a second untested assumption underneath the first one: who decides to disconnect.When we ask that in workshops, we usually get the textbook answer. The plant manager decides, on advice from security and safety, after an hour or two spent checking how far the problem has spread.  The public record reads differently. At Colonial Pipeline in 2021, a control room supervisor made the call within an hour of the ransom note appearing. At Norsk Hydro in 2019, the company shut down its network links and servers, and people arriving at work started up manual routines. At LG Energy Solution this month, it took two and a half hours.In those accounts the call was fast, it was made outside the plant or by whoever was on shift, and it was a decision about IT systems. The plant stopping was the consequence, not the decision. Five questions to take into 2027None of these needs a purchase to answer. Each needs an owner.QuestionWhy 2026 says to ask it1. Has manual operation been run for 48 hours, by the people who would run it?Utilities had to do it in July. 15 percent of practitioners say it would hold, and 40 percent don't know (SANS).2. If IT is shut down as a precaution, which lines stop, and who makes that call?Boston Scientific and LG Energy Solution both stopped production with no reported access to plant systems.3. Does the plant share identity with enterprise IT?Shared IT/OT credentials tied for the most common incident type, at 31 percent (SANS).4. Which controllers, gateways and vendor paths can be reached from outside?July's campaign needed nothing but a reachable controller.5. If a line stopped tomorrow, could you say why?56 percent are unsure how an anomaly in their environment would be detected today (SANS).The work pays off. SANS found that organizations that test their plans every year and build OT into business continuity planning bring their most critical facility back the same day 46 percent of the time, against 27 percent overall. Where architecture changes the answersQuestions 2 and 4 are about how the network is built, and question 5 partly is. That is where we can help.Question 2 is decided at the boundary between corporate and each plant. We put Zero Trust Branch at that boundary and segment inside the plant by line and device type, so that containing an incident in IT doesn't have to mean stopping every line. John Millsaps's team at Eaton wrote its ransomware response into policy ahead of time, so what gets disconnected was settled before anyone had to decide under pressure.Question 4 is about reach. Device segmentation gives each controller a segment of its own, so a path to it exists only where policy allows one. Vendor and employee access goes through the Zero Trust Exchange to a specific system instead of to the network, with nothing listening at the site. Cellular-connected equipment can be brought under the same policy as the plant. On question 5, decoys that look like PLCs and HMIs can flag someone mapping the network early. They do not replace OT monitoring inside the cell.Questions 1 and 3 are organizational work first. Nothing runs manual mode for you, untangles a shared Active Directory, or fixes a controller that accepts a write from anyone who reaches it. Where I would startIf I could ask one thing of a plant leader in January, it would be question 1. It is the cheapest to answer and the one most people have assumed. Pick one plant. Put the operators in the room. Find out what happens at hour 49.If you want help with the others, request an OT architecture workshop. We will sit down with your OT and network teams and map what would stop in an incident today and how much could keep running. You can also hear from our customers directly on how they use Zscaler for OT security.",
+    "link": "https://www.zscaler.com/blogs/company-news/what-2026-s-ot-security-reports-say-when-you-read-them-together",
+    "source": "Zscaler Research Blogs",
+    "feed_type": "news",
+    "type": "threat-intel-apt-campaigns",
+    "type_label": "Threat Intel & APT Campaigns",
+    "published": "2026-12-31T16:02:02+00:00",
+    "published_ts": 1798732922,
+    "smart_groups": [
+      "Network / OT / ICS",
+      "Ransomware",
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": true
+  },
+  {
+    "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+    "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+    "summary_html": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+    "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+    "source": "Decrypt",
+    "feed_type": "news",
+    "type": "crypto-blockchain-security",
+    "type_label": "Crypto & Blockchain Security",
+    "published": "2026-12-31T16:01:03+00:00",
+    "published_ts": 1798732863,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+    "summary_html": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "source": "BleepingComputer – Cybercrime",
+    "feed_type": "news",
+    "type": "cybercrime-underground",
+    "type_label": "Cybercrime & Underground",
+    "published": "2026-12-31T15:49:47+00:00",
+    "published_ts": 1798732187,
+    "smart_groups": [
+      "Data Breaches / Leaks",
+      "Ransomware"
+    ],
+    "curated": false
+  },
+  {
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+    "summary_html": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.\n\nIn",
+    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "source": "The Hacker News",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T15:17:26+00:00",
+    "published_ts": 1798730246,
+    "smart_groups": [
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": true
+  },
+  {
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale.",
+    "summary_html": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42.",
+    "link": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+    "source": "Unit 42 – Ransomware",
+    "feed_type": "news",
+    "type": "ransomware-extortion",
+    "type_label": "Ransomware & Extortion",
+    "published": "2026-12-31T15:00:31+00:00",
+    "published_ts": 1798729231,
+    "smart_groups": [
+      "Malware / Payloads"
+    ],
+    "curated": false
+  },
+  {
+    "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+    "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog : CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability The vulnerabilities affect three products: Trellix HX, PaperCut NG/MF and VMware vCenter. The most serious cases involve Trellix, where the vendor confirmed exploitation of a zero-day attack chain, and PaperCut, which disclosed attacks against internet-facing servers involving chains of up to four vulnerabilities. The first flaw, tracked as CVE-2026-13403 (CVSS 4.0 score of 10.0) , affects Trellix HX Console. It is a server-side request forgery (SSRF) vulnerability that allows an unauthenticated attacker to execute arbitrary commands on the appliance. The vulnerability affects the PDF generation endpoint, which can be accessed without authentication by supplying a specially crafted code query parameter. Trellix confirmed that attackers exploited this zero-day vulnerability before a patch was available. The company received reports from a small number of customers and confirmed exploitation on December 5, 2026. The attacks targeted internet-facing HX appliances and could give attackers control of the affected systems. Trellix has not publicly attributed the attacks to a specific threat actor. The second flaw, tracked as CVE-2026-94182 (CVSS 4.0 score of 9.3) , affects PaperCut NG/MF. It is a weak authentication vulnerability in the Release Station XML-RPC functionality. Under certain circumstances, an unauthenticated remote attacker with network access to the Application Server can obtain a valid authentication token and use it to access restricted application functions. These include enumerating users, accessing user information, resetting card PINs, creating internal accounts, controlling print jobs and attempting credential-guessing attacks against connected directory services. PaperCut initially addressed the vulnerability in versions 26.0.7 and 25.0.14, together with additional configuration changes. CISA subsequently added it to its Known Exploited Vulnerabilities (KEV) catalog on December 30, 2026. PaperCut’s December 29 security bulletin also reports attacks against internet-facing servers, although it does not identify this particular vulnerability as part of a confirmed attack chain. No specific threat actor has been identified. The third flaw, tracked as CVE-2026-107101 (CVSS 4.0 score of 9.2; CVSS 3.1 score of 9.8) , affects Trellix HX Console 10.0.5. The vulnerability is an authentication bypass caused by HTTP Host header injection. An unauthenticated attacker can manipulate the Host header to bypass authentication checks and access protected information. This weakness is part of the attack chain disclosed by Trellix in December. The company confirmed that attackers exploited the related vulnerabilities to compromise internet-facing HX appliances and deployed additional security measures to detect and remove malicious code and associated artifacts. No specific threat actor has been publicly identified. The fourth flaw, tracked as CVE-2026-107105 (CVSS 4.0 score of 9.2) , also affects Trellix HX Console. It is an authentication bypass vulnerability that allows an unauthenticated remote attacker to bypass application authorization controls by sending specially crafted data to the appliance. Successful exploitation allows attackers to upload arbitrary files to the security content update directory without authorization. CISA describes this vulnerability as chainable with CVE-2026-107101 and CVE-2026-13403. Together, the three flaws can provide a route to compromise an internet-facing HX appliance, starting with authentication bypass and potentially leading to arbitrary command execution. Trellix confirmed exploitation in the wild but has not disclosed the identity of the attackers. The fifth flaw, tracked as CVE-2026-149566 (CVSS score of 7.2) , affects VMware vCenter. It is an authenticated OS command injection vulnerability in the sendmail workflow. An attacker with network access to vCenter and administrative privileges can exploit the weakness to execute arbitrary commands on the server. Broadcom classified the issue as Important and released security updates for affected versions. The vulnerability was reported by researchers at Mandiant, including Bryce Greathouse, Steve Rasch, Jayson Frost and John Palmisano. Broadcom has not reported exploitation in the wild or attributed attacks to any threat actor. The sixth flaw, tracked as CVE-2026-160616 (CVSS 4.0 score of 7.1) , affects PaperCut NG/MF. It is an insufficient access control vulnerability in an external API. An authenticated attacker with limited privileges and network access to the API can bypass authorization checks to modify configuration and integration settings normally restricted to privileged users. Attackers could also use this weakness to disable or remove security controls, potentially preparing the environment for further exploitation. PaperCut credited security researcher Aharon Shuvax for reporting the issue. The company confirmed attacks against a small number of internet-facing servers involving chains of vulnerabilities, but has not established that this specific flaw was used in those incidents. CISA added the vulnerability to its KEV catalog on December 30, 2026. No threat actor has been publicly identified. The seventh flaw, tracked as CVE-2026-160618 (CVSS 4.0 score of 5.9) , affects PaperCut MF. The vulnerability is caused by insufficient validation of destination folders supplied through an external API when processing scan jobs. On servers configured with a scan-to-folder action, an attacker with privileged access and network access to the API can specify a destination path and write files containing attacker-controlled data to any directory accessible to the Application Server account. This could provide a way to place malicious files on the server and support further attacks. PaperCut credited Aharon Shuvax for reporting the vulnerability. Although CISA added the flaw to its KEV catalog on December 30, PaperCut has not specifically confirmed its use in the attacks against internet-facing servers. No threat actor has been identified. The eighth flaw, tracked as CVE-2026-160619 (CVSS 4.0 score of 9.2) , affects PaperCut MF. It is a Java deserialization vulnerability in certain device integrations. Under specific conditions, an unauthenticated attacker with network access who can place a specially crafted file in a sensitive location can trigger the deserialization of untrusted data and execute arbitrary code with the privileges of the Application Server account. This creates a potentially serious route to remote code execution and compromise of the PaperCut server. PaperCut credited Aharon Shuvax for reporting the issue. The company confirmed that attackers had chained up to four vulnerabilities and multiple exploitation steps to achieve remote code execution on a small number of internet-facing servers. However, it has not disclosed which vulnerabilities were combined in each attack or identified the threat actors responsible. rellix customers should ensure their HX appliances have received the latest security content and hotfixes. PaperCut recommends upgrading to version 26.0.8 or 25.0.15, with no fixes available for version 24 or earlier. VMware administrators should apply the security updates specified in Broadcom’s advisory. According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities , FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog. Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure. CISA has ordered U.S. federal civilian agencies to remediate the vulnerabilities according to the following deadlines: January 2, 2027: CVE-2026-13403, CVE-2026-94182, CVE-2026-107101, CVE-2026-107105, CVE-2026-149566 and CVE-2026-160619. January 13, 2027: CVE-2026-160616 and CVE-2026-160618. Follow me on Twitter: @securityaffairs and Facebook and Mastodon Pierluigi Paganini ( SecurityAffairs – hacking, CISA )",
+    "summary_html": "<div></div>\nU.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog.\n<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) <a href=\"https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog\">added</a> the following flaws to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) catalog</a>:</p>\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-13403\">CVE-2026-13403</a> Trellix HX Console Server-Side Request Forgery Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-94182\">CVE-2026-94182</a> PaperCut NG/MF Weak Authentication Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107101\">CVE-2026-107101</a> Trellix HX Console Authentication Bypass by Spoofing Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107105\">CVE-2026-107105</a> Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149566\">CVE-2026-149566</a> Broadcom VMware vCenter OS Command Injection Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-160616\">CVE-2026-160616</a> PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-160618\">CVE-2026-160618</a> PaperCut MF External Control of File Name or Path Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-160619\">CVE-2026-160619</a> PaperCut MF Deserialization of Untrusted Data Vulnerability</li>\n</ul>\n<p>The vulnerabilities affect three products: Trellix HX, PaperCut NG/MF and VMware vCenter. The most serious cases involve Trellix, where the vendor confirmed exploitation of a zero-day attack chain, and PaperCut, which disclosed attacks against internet-facing servers involving chains of up to four vulnerabilities.</p>\n<p>The first flaw, tracked as <strong><a href=\"https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html\">CVE-2026-13403</a> (CVSS 4.0 score of 10.0)</strong>, affects Trellix HX Console. It is a server-side request forgery (SSRF) vulnerability that allows an unauthenticated attacker to execute arbitrary commands on the appliance. The vulnerability affects the PDF generation endpoint, which can be accessed without authentication by supplying a specially crafted <code>code</code> query parameter. Trellix confirmed that attackers exploited this zero-day vulnerability before a patch was available. The company received reports from a small number of customers and confirmed exploitation on December 5, 2026. The attacks targeted internet-facing HX appliances and could give attackers control of the affected systems. Trellix has not publicly attributed the attacks to a specific threat actor.</p>\n<p>The second flaw, tracked as <strong>CVE-2026-94182 (CVSS 4.0 score of 9.3)</strong>, affects PaperCut NG/MF. It is a weak authentication vulnerability in the Release Station XML-RPC functionality. Under certain circumstances, an unauthenticated remote attacker with network access to the Application Server can obtain a valid authentication token and use it to access restricted application functions. These include enumerating users, accessing user information, resetting card PINs, creating internal accounts, controlling print jobs and attempting credential-guessing attacks against connected directory services. PaperCut initially addressed the vulnerability in versions 26.0.7 and 25.0.14, together with additional configuration changes. CISA subsequently added it to its Known Exploited Vulnerabilities (KEV) catalog on December 30, 2026. PaperCut’s December 29 security bulletin also reports attacks against internet-facing servers, although it does not identify this particular vulnerability as part of a confirmed attack chain. No specific threat actor has been identified.</p>\n<p>The third flaw, tracked as <strong><a href=\"https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html\">CVE-2026-107101</a> (CVSS 4.0 score of 9.2; CVSS 3.1 score of 9.8)</strong>, affects Trellix HX Console 10.0.5. The vulnerability is an authentication bypass caused by HTTP Host header injection. An unauthenticated attacker can manipulate the Host header to bypass authentication checks and access protected information. This weakness is part of the attack chain disclosed by Trellix in December. The company confirmed that attackers exploited the related vulnerabilities to compromise internet-facing HX appliances and deployed additional security measures to detect and remove malicious code and associated artifacts. No specific threat actor has been publicly identified.</p>\n<p>The fourth flaw, tracked as <strong><a href=\"https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html\">CVE-2026-107105</a> (CVSS 4.0 score of 9.2)</strong>, also affects Trellix HX Console. It is an authentication bypass vulnerability that allows an unauthenticated remote attacker to bypass application authorization controls by sending specially crafted data to the appliance. Successful exploitation allows attackers to upload arbitrary files to the security content update directory without authorization. CISA describes this vulnerability as chainable with CVE-2026-107101 and CVE-2026-13403. Together, the three flaws can provide a route to compromise an internet-facing HX appliance, starting with authentication bypass and potentially leading to arbitrary command execution. Trellix confirmed exploitation in the wild but has not disclosed the identity of the attackers.</p>\n<p>The fifth flaw, tracked as <strong>CVE-2026-149566 (CVSS score of 7.2)</strong>, affects VMware vCenter. It is an authenticated OS command injection vulnerability in the sendmail workflow. An attacker with network access to vCenter and administrative privileges can exploit the weakness to execute arbitrary commands on the server. Broadcom classified the issue as Important and released security updates for affected versions. The vulnerability was reported by researchers at Mandiant, including Bryce Greathouse, Steve Rasch, Jayson Frost and John Palmisano. Broadcom has not reported exploitation in the wild or attributed attacks to any threat actor.</p>\n<p>The sixth flaw, tracked as <strong>CVE-2026-160616 (CVSS 4.0 score of 7.1)</strong>, affects PaperCut NG/MF. It is an insufficient access control vulnerability in an external API. An authenticated attacker with limited privileges and network access to the API can bypass authorization checks to modify configuration and integration settings normally restricted to privileged users. Attackers could also use this weakness to disable or remove security controls, potentially preparing the environment for further exploitation. PaperCut credited security researcher Aharon Shuvax for reporting the issue. The company confirmed attacks against a small number of internet-facing servers involving chains of vulnerabilities, but has not established that this specific flaw was used in those incidents. CISA added the vulnerability to its KEV catalog on December 30, 2026. No threat actor has been publicly identified.</p>\n<p>The seventh flaw, tracked as <strong>CVE-2026-160618 (CVSS 4.0 score of 5.9)</strong>, affects PaperCut MF. The vulnerability is caused by insufficient validation of destination folders supplied through an external API when processing scan jobs. On servers configured with a scan-to-folder action, an attacker with privileged access and network access to the API can specify a destination path and write files containing attacker-controlled data to any directory accessible to the Application Server account. This could provide a way to place malicious files on the server and support further attacks. PaperCut credited Aharon Shuvax for reporting the vulnerability. Although CISA added the flaw to its KEV catalog on December 30, PaperCut has not specifically confirmed its use in the attacks against internet-facing servers. No threat actor has been identified.</p>\n<p>The eighth flaw, tracked as <strong>CVE-2026-160619 (CVSS 4.0 score of 9.2)</strong>, affects PaperCut MF. It is a Java deserialization vulnerability in certain device integrations. Under specific conditions, an unauthenticated attacker with network access who can place a specially crafted file in a sensitive location can trigger the deserialization of untrusted data and execute arbitrary code with the privileges of the Application Server account. This creates a potentially serious route to remote code execution and compromise of the PaperCut server. PaperCut credited Aharon Shuvax for reporting the issue. The company confirmed that attackers had chained up to four vulnerabilities and multiple exploitation steps to achieve remote code execution on a small number of internet-facing servers. However, it has not disclosed which vulnerabilities were combined in each attack or identified the threat actors responsible.</p>\n<p>rellix customers should ensure their HX appliances have received the latest security content and hotfixes. PaperCut recommends upgrading to version 26.0.8 or 25.0.15, with no fixes available for version 24 or earlier. VMware administrators should apply the security updates specified in Broadcom’s advisory.</p>\n<p>According to <a href=\"https://cyber.dhs.gov/bod/22-01/\">Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities</a>, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.</p>\n<p>Experts also recommend that private organizations review the <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Catalog</a> and address the vulnerabilities in their infrastructure.</p>\n<p>CISA has ordered U.S. federal civilian agencies to remediate the vulnerabilities according to the following deadlines:</p>\n<ul>\n<li><strong>January 2, 2027:</strong> CVE-2026-13403, CVE-2026-94182, CVE-2026-107101, CVE-2026-107105, CVE-2026-149566 and CVE-2026-160619.</li>\n<li><strong>January 13, 2027:</strong> CVE-2026-160616 and CVE-2026-160618.</li>\n</ul>\n<p><strong>Follow me on Twitter: </strong><a href=\"https://twitter.com/securityaffairs\"><strong>@securityaffairs</strong></a><strong> and </strong><a href=\"https://www.facebook.com/sec.affairs\"><strong>Facebook</strong></a><strong> and </strong><a href=\"https://infosec.exchange/@securityaffairs\"><strong>Mastodon</strong></a></p>\n<p><a href=\"http://www.linkedin.com/pub/pierluigi-paganini/b/742/559\"><strong>Pierluigi Paganini</strong></a><strong></strong></p>\n<p><strong>(</strong><a href=\"http://securityaffairs.co/wordpress/\"><strong>SecurityAffairs</strong></a><strong> – hacking, <a href=\"https://securityaffairs.com/tag/cisa\">CISA</a>)</strong></p>",
+    "link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+    "source": "Security Affairs",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T14:52:02+00:00",
+    "published_ts": 1798728722,
+    "smart_groups": [
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": true,
+    "story_id": "538006770148",
+    "story_size": 7
+  },
+  {
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+    "summary_html": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "source": "BleepingComputer – Cybercrime",
+    "feed_type": "news",
+    "type": "cybercrime-underground",
+    "type_label": "Cybercrime & Underground",
+    "published": "2026-12-31T14:45:30+00:00",
+    "published_ts": 1798728330,
+    "smart_groups": [
+      "Data Breaches / Leaks",
+      "Phishing / Social Engineering"
+    ],
+    "curated": false,
+    "story_id": "f4e48ab6d466",
+    "story_size": 3
+  },
+  {
+    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+    "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+    "summary_html": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+    "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "source": "The Record – Cybercrime",
+    "feed_type": "news",
+    "type": "cybercrime-underground",
+    "type_label": "Cybercrime & Underground",
+    "published": "2026-12-31T14:37:00+00:00",
+    "published_ts": 1798727820,
+    "smart_groups": [
+      "Ransomware"
+    ],
+    "curated": true
+  },
+  {
+    "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+    "summary": "",
+    "summary_html": "",
+    "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+    "source": "Dark Reading",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T14:30:54+00:00",
+    "published_ts": 1798727454,
+    "smart_groups": [
+      "AI/ML Security"
+    ],
+    "curated": false
+  },
+  {
+    "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+    "summary": "Orlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient services.",
+    "summary_html": "Orlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient services.",
+    "link": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network/",
+    "source": "HackRead",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T14:22:43+00:00",
+    "published_ts": 1798726963,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "GitHub Suspends HaGeZi’s Blocklists Again: Your Ad Blocker May Be Out of Date",
+    "summary": "If you block ads with Pi-hole, AdGuard Home or a similar tool, check where your lists come from. The GitHub account behind HaGeZi’s DNS blocklists is suspended, and every link to it is dead. The lists block ads, trackers and phishing sites for a whole network. They are the work of a maintainer who goes by HaGeZi. On his official mirror he writes that GitHub has suspended him “for the 4th time”. He has filed an appeal. GitHub “didn’t give me a reason and didn’t even tell me that the account had been suspended,” HaGeZi told PrivacyAffairs. He noticed it himself early this morning. We have asked GitHub for the reason and had no answer when we published. The lists themselves are fine, and he is still updating them. They are only no longer reaching everyone.",
+    "summary_html": "<p>If you block ads with Pi-hole, AdGuard Home or a similar tool, check where your lists come from. The GitHub account behind HaGeZi’s DNS blocklists is suspended, and every link to it is dead.</p>\n<p>The lists block ads, trackers and phishing sites for a whole network. They are the work of a maintainer who goes by HaGeZi. On <a href=\"https://hagezi-mirror.dnsbunker.org/\">his official mirror</a> he writes that GitHub has suspended him “for the 4th time”. He has filed an appeal.</p>\n<p>GitHub “didn’t give me a reason and didn’t even tell me that the account had been suspended,” HaGeZi told PrivacyAffairs. He noticed it himself early this morning. We have asked GitHub for the reason and had no answer when we published.</p>\n<p>The lists themselves are fine, and he is still updating them. They are only no longer reaching everyone.</p>",
+    "link": "https://www.privacyaffairs.com/hagezi-github-suspended/",
+    "source": "Privacy Affairs – Dark Web",
+    "feed_type": "news",
+    "type": "leaks-breaches",
+    "type_label": "Leaks & Breaches",
+    "published": "2026-12-31T14:15:56+00:00",
+    "published_ts": 1798726556,
+    "smart_groups": [
+      "Phishing / Social Engineering"
+    ],
+    "curated": false
+  },
+  {
+    "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+    "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+    "summary_html": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+    "link": "https://therecord.media/france-cyberattacks-website-offline",
+    "source": "The Record – Cybercrime",
+    "feed_type": "news",
+    "type": "cybercrime-underground",
+    "type_label": "Cybercrime & Underground",
+    "published": "2026-12-31T14:15:00+00:00",
+    "published_ts": 1798726500,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "summary_html": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "feed_type": "news",
+    "type": "crypto-blockchain-security",
+    "type_label": "Crypto & Blockchain Security",
+    "published": "2026-12-31T14:10:18+00:00",
+    "published_ts": 1798726218,
+    "smart_groups": [
+      "Crypto / Web3"
+    ],
+    "curated": false
+  },
+  {
+    "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+    "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+    "summary_html": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+    "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+    "source": "Decrypt",
+    "feed_type": "news",
+    "type": "crypto-blockchain-security",
+    "type_label": "Crypto & Blockchain Security",
+    "published": "2026-12-31T14:01:02+00:00",
+    "published_ts": 1798725662,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit",
+    "summary": "MCBS, LLC, has settled class action litigation stemming from a September 2025 data breach that affected 1,261,464 patients of its HIPAA-covered entity clients. MCBS is a business associate based in Augusta, Georgia, that provides revenue cycle, billing, and practice management services to HIPAA-covered entities. The company identified unauthorized access to its computer systems on September 25, 2025. A forensic investigation determined that an unauthorized third party accessed its network between September 22 and September 25, 2025. During that time, files containing patients’ protected health information may have been viewed or acquired. The affected data included names, addresses, dates of birth, Social Security numbers, medical histories, mental or physical condition information, diagnosis information, medical treatment information, and health insurance information. MCBS started notifying the affected individuals in June 2026. The PEAR threat group claimed responsibility for the incident and said it exfiltrated 3 TB of data. PEAR engages in data theft and extortion but does not use ransomware to encrypt files. Three plaintiffs filed class action lawsuits after learning that their data was exposed in the incident. The three lawsuits were consolidated into a single complaint because they had overlapping classes and made similar claims. The consolidated lawsuit, McCollum et al. v. MCBS, LLC, is pending in the State Court of Fulton County, State of Georgia. Your privacy respected – Read our privacy policy Your privacy respected – Read our privacy policy Shortly after filing the consolidated complaint, the plaintiffs contacted the defendant to discuss an early resolution of the case. The parties agreed to settle to avoid the cost of protracted litigation and the risk of a trial. The settlement terms have now been finalized and have received preliminary approval from the court. Under the terms of the settlement, MCBS has agreed to pay $2.3 million to settle the litigation. The settlement fund will be used to pay class member benefits, attorneys’ fees and expenses, settlement administration and notice costs, and service awards for the three class representatives. Class members may submit a claim for reimbursement of documented, unreimbursed losses due to the data breach up to $2,500 per class member. Individuals whose Social Security numbers were involved may also submit a claim for a pro rata cash payment. A $550,000 fund has been established to cover these payments, and everyone submitting a valid claim will receive an equal share. The deadline for objecting to or opting out of the settlement is March 1, 2027. Claims must be submitted by March 8, 2027, and the final fairness hearing has been scheduled for March 16, 2027.",
+    "summary_html": "<p>MCBS, LLC, has settled class action litigation stemming from a <a href=\"https://www.hipaajournal.com/mcbs-cyberattack-data-breach/\">September 2025 data breach</a> that affected 1,261,464 patients of its HIPAA-covered entity clients. MCBS is a business associate based in Augusta, Georgia, that provides revenue cycle, billing, and practice management services to HIPAA-covered entities. The company identified unauthorized access to its computer systems on September 25, 2025. A forensic investigation determined that an unauthorized third party accessed its network between September 22 and September 25, 2025. During that time, files containing patients’ protected health information may have been viewed or acquired.</p>\n<p>The affected data included names, addresses, dates of birth, Social Security numbers, medical histories, mental or physical condition information, diagnosis information, medical treatment information, and health insurance information. MCBS started notifying the affected individuals in June 2026.</p>\n<p>The PEAR threat group claimed responsibility for the incident and said it exfiltrated 3 TB of data. PEAR engages in data theft and extortion but does not use ransomware to encrypt files.</p>\n<p>Three plaintiffs filed class action lawsuits after learning that their data was exposed in the incident. The three lawsuits were consolidated into a single complaint because they had overlapping classes and made similar claims. The consolidated lawsuit, <em>McCollum et al. v. MCBS, LLC,</em> is pending in the State Court of Fulton County, State of Georgia.</p><div><div>\n<div>\n<a href=\"https://www.hipaajournal.com/feed/\"></a>\n<p>Your privacy respected – Read our <a href=\"https://www.hipaajournal.com/privacypolicy/\">privacy policy</a></p>\n</div>\n</div>\n<div>\n<div>\n<a href=\"https://www.hipaajournal.com/feed/\"></a>\n<p>Your privacy respected – Read our <a href=\"https://www.hipaajournal.com/privacypolicy/\">privacy policy</a></p>\n</div>\n</div>\n</div>\n<p>Shortly after filing the consolidated complaint, the plaintiffs contacted the defendant to discuss an early resolution of the case. The parties agreed to settle to avoid the cost of protracted litigation and the risk of a trial. The settlement terms have now been finalized and have received preliminary approval from the court.</p>\n<p>Under the terms of the settlement, MCBS has agreed to pay $2.3 million to settle the litigation. The settlement fund will be used to pay class member benefits, attorneys’ fees and expenses, settlement administration and notice costs, and service awards for the three class representatives.</p>\n<p>Class members may submit a claim for reimbursement of documented, unreimbursed losses due to the data breach up to $2,500 per class member. Individuals whose Social Security numbers were involved may also submit a claim for a <em>pro rata</em> cash payment. A $550,000 fund has been established to cover these payments, and everyone submitting a valid claim will receive an equal share.</p>\n<p>The deadline for objecting to or opting out of the settlement is March 1, 2027. Claims must be submitted by March 8, 2027, and the final fairness hearing has been scheduled for March 16, 2027.</p>\n<p>The post <a href=\"https://www.hipaajournal.com/mcbs-data-breach-settlement/\">MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit</a> appeared first on <a href=\"https://www.hipaajournal.com\">The HIPAA Journal</a>.</p>",
+    "link": "https://www.hipaajournal.com/mcbs-data-breach-settlement/",
+    "source": "HIPAA Journal",
+    "feed_type": "news",
+    "type": "leaks-breaches",
+    "type_label": "Leaks & Breaches",
+    "published": "2026-12-31T14:00:11+00:00",
+    "published_ts": 1798725611,
+    "smart_groups": [
+      "Data Breaches / Leaks",
+      "Ransomware",
+      "Privacy & Compliance"
+    ],
+    "curated": true
+  },
+  {
+    "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+    "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+    "summary_html": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+    "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+    "source": "Dark Reading",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T14:00:00+00:00",
+    "published_ts": 1798725600,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+    "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+    "summary_html": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+    "link": "https://therecord.media/spain-football-rfef-cyberattack",
+    "source": "The Record – Cybercrime",
+    "feed_type": "news",
+    "type": "cybercrime-underground",
+    "type_label": "Cybercrime & Underground",
+    "published": "2026-12-31T13:15:00+00:00",
+    "published_ts": 1798722900,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals",
+    "summary": "Baylor Scott & White Health, the largest nonprofit health system in Texas, has notified the Texas attorney general about a breach affecting 7,972,996 Texas residents. The data breach is not currently listed on the U.S. Department of Health and Human Services’ Office for Civil Rights breach portal, so the total number of affected individuals has not been confirmed. BreachTally has reported that 802,700 non-Texas residents were also affected, bringing the total to 8,775,696 affected individuals. If that figure is confirmed, it would be the third-largest healthcare data breach of 2026 behind the 15-million-record data breach at DentaQuest, and the 9.54-million-record data breach at Aesto. The data breach would rank as the 16th-largest U.S. healthcare data breach of all time. Baylor Scott & White Health said in its substitute data breach notice that it detected unauthorized access to certain computer systems on November 11, 2026. It engaged a third-party digital forensics firm to assist with the investigation and determine the nature and scope of the unauthorized access. The investigation determined that an unauthorized third party had accessed certain computer systems between November 7, 2026, and November 11, 2026, and exfiltrated data. The data involved varied from individual to individual and may have included names, dates of birth, gender, race, ethnicity, contact information, and Social Security numbers. Baylor Scott & White Health said there was no unauthorized access to electronic health records and no impact on its operations or patient care. Your privacy respected – Read our privacy policy Your privacy respected – Read our privacy policy Baylor Scott & White Health started mailing notification letters to the affected individuals on December 26, 2026, and has offered complimentary credit monitoring and identity theft protection services to individuals whose Social Security numbers were involved. The affected individuals have been advised to monitor statements from healthcare providers and insurers and report any inaccuracies. Baylor Scott & White Health said it continually updates and enhances its systems to protect patient information and will continue to do so. At the time of publication, no threat group appears to have claimed responsibility for the incident.",
+    "summary_html": "<p>Baylor Scott &amp; White Health, the largest nonprofit health system in Texas, has notified the Texas attorney general about a breach affecting 7,972,996 Texas residents. The data breach is not currently listed on the U.S. Department of Health and Human Services’ Office for Civil Rights breach portal, so the total number of affected individuals has not been confirmed.</p>\n<p><em>BreachTally</em> has reported that 802,700 non-Texas residents were also affected, bringing the total to 8,775,696 affected individuals. If that figure is confirmed, it would be the third-largest healthcare data breach of 2026 behind the 15-million-record data breach at DentaQuest, and the 9.54-million-record data breach at Aesto. The data breach would rank as the 16th-largest U.S. healthcare data breach of all time.</p>\n<p>Baylor Scott &amp; White Health said in its substitute data breach notice that it detected unauthorized access to certain computer systems on November 11, 2026. It engaged a third-party digital forensics firm to assist with the investigation and determine the nature and scope of the unauthorized access. The investigation determined that an unauthorized third party had accessed certain computer systems between November 7, 2026, and November 11, 2026, and exfiltrated data.</p>\n<p>The data involved varied from individual to individual and may have included names, dates of birth, gender, race, ethnicity, contact information, and Social Security numbers. Baylor Scott &amp; White Health said there was no unauthorized access to electronic health records and no impact on its operations or patient care.</p><div><div>\n<div>\n<a href=\"https://www.hipaajournal.com/feed/\"></a>\n<p>Your privacy respected – Read our <a href=\"https://www.hipaajournal.com/privacypolicy/\">privacy policy</a></p>\n</div>\n</div>\n<div>\n<div>\n<a href=\"https://www.hipaajournal.com/feed/\"></a>\n<p>Your privacy respected – Read our <a href=\"https://www.hipaajournal.com/privacypolicy/\">privacy policy</a></p>\n</div>\n</div>\n</div>\n<p>Baylor Scott &amp; White Health started mailing notification letters to the affected individuals on December 26, 2026, and has offered complimentary credit monitoring and identity theft protection services to individuals whose Social Security numbers were involved. The affected individuals have been advised to monitor statements from healthcare providers and insurers and report any inaccuracies. Baylor Scott &amp; White Health said it continually updates and enhances its systems to protect patient information and will continue to do so.</p>\n<p>At the time of publication, no threat group appears to have claimed responsibility for the incident.</p>\n<p>The post <a href=\"https://www.hipaajournal.com/baylor-scott-white-health-data-breach/\">Baylor Scott &amp; White Health Data Breach May Affect Almost 8.78M Individuals</a> appeared first on <a href=\"https://www.hipaajournal.com\">The HIPAA Journal</a>.</p>",
+    "link": "https://www.hipaajournal.com/baylor-scott-white-health-data-breach/",
+    "source": "HIPAA Journal",
+    "feed_type": "news",
+    "type": "leaks-breaches",
+    "type_label": "Leaks & Breaches",
+    "published": "2026-12-31T13:12:52+00:00",
+    "published_ts": 1798722772,
+    "smart_groups": [
+      "Data Breaches / Leaks"
+    ],
+    "curated": false
+  },
+  {
+    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+    "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+    "summary_html": "<p></p><p>Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.</p>",
+    "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "feed_type": "news",
+    "type": "crypto-blockchain-security",
+    "type_label": "Crypto & Blockchain Security",
+    "published": "2026-12-31T12:40:29+00:00",
+    "published_ts": 1798720829,
+    "smart_groups": [],
+    "curated": true
+  },
+  {
+    "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+    "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward. I started working full-time with SANS in 2001. I am grateful for the incredible opportunity, and SANS has always been supportive and has allowed me to operate the Internet Storm Center with little interference. I am also proud of what our Internet Storm Center handlers, our volunteers running sensors, and, more recently, our SANS.edu undergraduate interns have helped me accomplish over the years. Thanks to everybody who helped me make this the community it has become. At the same time, I realize th ???????at I have not been all that great in moving the Internet Storm Center forward. I have not been willing to take some of the risks and make some of the changes needed to move Internet Storm Center forward. Many years and many jobs ago, as part of an annual performance review, my manager at the time pointed out that I was able to make the “right number of mistakes”. The idea was that if you do not make mistakes, you do not take the risks necessary to move forward. Thinking back to the early days of DShield.org and Internet Storm Center, I was a different person back then. I traveled to DC for a meeting after a phone call from someone I had never heard of before (Alan Paller), who ran a company I was completely unfamiliar with (SANS). I am not sure whether it helped that the meeting took place at the FBI headquarters. Sometimes, ignorance is bliss, or, to paraphrase the famous JFK quote: We do these things not because they are easy, but we do it because we think they are easy. Knowing too much about how hard a problem is can sometimes prevent you from solving it. SANS refused to fire me, so I had to fire myself. I do see the upcoming years a bit as a sabbatical. Finding new interesting (easy :) ) problems and solving them. I will continue to teach for SANS occasionally. Connections to the community will continue to be important. But what does this mean for Internet Storm Center? I am happy to announce that we were able to convince Jesse La Grewe to take over. Jesse has been an ISC handler for four (?) years now. He is a graduate of the SANS.edu college and has mentored our undergraduate interns. I have high hopes that Jesse will move Internet Storm Center ahead in the right direction and bring new energy and ideas. He is “young and stupid” enough to believe he can do it, and I am sure he will. I will leave him with a long list of suggestions and hope he ignores them (at least most of them). Please support him as you have supported me all these years. Many challenges are emerging for the community. It will be much easier for everyone if we solve them together. You can reach Jesse, or any of our handlers, via our contact form ( https://isc.sans.edu/contact.html ) ------------------ I also talked about some of my experiences on two podcasts recently: Cybersecurity Where You Are, Episode 220: Building the SANS Internet Storm Center https://www.youtube.com/watch?v=ur6HjfUfAuw N2K CyberWire: A career spent defending the internet https://thecyberwire.com/dr-johannes-ullrich -- Johannes B. Ullrich, Ph.D. , Dean of Research, SANS.edu Twitter | (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+    "summary_html": "<p>As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the <a href=\"https://SANS.edu\">SANS.edu</a> college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.</p>\n<p>I started working full-time with SANS in 2001. I am grateful for the incredible opportunity, and SANS has always been supportive and has allowed me to operate the Internet Storm Center with little interference. I am also proud of what our Internet Storm Center handlers, our volunteers running sensors, and, more recently, our <a href=\"https://SANS.edu\">SANS.edu</a> undergraduate interns have helped me accomplish over the years. Thanks to everybody who helped me make this the community it has become.</p>\n<p>At the same time, I realize th???????at I have not been all that great in moving the Internet Storm Center forward. I have not been willing to take some of the risks and make some of the changes needed to move Internet Storm Center forward. Many years and many jobs ago, as part of an annual performance review, my manager at the time pointed out that I was able to make the “right number of mistakes”. The idea was that if you do not make mistakes, you do not take the risks necessary to move forward. Thinking back to the early days of <a href=\"https://DShield.org\">DShield.org</a> and Internet Storm Center, I was a different person back then. I traveled to DC for a meeting after a phone call from someone I had never heard of before (Alan Paller), who ran a company I was completely unfamiliar with (SANS). I am not sure whether it helped that the meeting took place at the FBI headquarters. Sometimes, ignorance is bliss, or, to paraphrase the famous JFK quote: We do these things not because they are easy, but we do it because we think they are easy. Knowing too much about how hard a problem is can sometimes prevent you from solving it.</p>\n<p>SANS refused to fire me, so I had to fire myself. I do see the upcoming years a bit as a sabbatical. Finding new interesting (easy :) ) problems and solving them. I will continue to teach for SANS occasionally. Connections to the community will continue to be important.</p>\n<p>But what does this mean for Internet Storm Center? I am happy to announce that we were able to convince Jesse La Grewe to take over. Jesse has been an ISC handler for four (?) years now. He is a graduate of the <a href=\"https://SANS.edu\">SANS.edu</a> college and has mentored our undergraduate interns. I have high hopes that Jesse will move Internet Storm Center ahead in the right direction and bring new energy and ideas. He is “young and stupid” enough to believe he can do it, and I am sure he will. I will leave him with a long list of suggestions and hope he ignores them (at least most of them). Please support him as you have supported me all these years. Many challenges are emerging for the community. It will be much easier for everyone if we solve them together.  You can reach Jesse, or any of our handlers, via our contact form (<a href=\"https://isc.sans.edu/contact.html\">https://isc.sans.edu/contact.html</a>)</p>\n<p>------------------</p>\n<p>I also talked about some of my experiences on two podcasts recently:</p>\n<p>Cybersecurity Where You Are, Episode 220: Building the SANS Internet Storm Center <a href=\"https://www.youtube.com/watch?v=ur6HjfUfAuw\">https://www.youtube.com/watch?v=ur6HjfUfAuw</a></p>\n<p>N2K CyberWire: A career spent defending the internet <a href=\"https://thecyberwire.com/dr-johannes-ullrich\">https://thecyberwire.com/dr-johannes-ullrich</a></p>\n<p>--<br/>\nJohannes B. Ullrich, Ph.D. , Dean of Research, <a href=\"https://sans.edu\">SANS.edu</a><br/>\n<a href=\"https://jbu.me/164\">Twitter</a>|</p>\n\n \n (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+    "link": "https://isc.sans.edu/diary/rss/33664",
+    "source": "SANS Internet Storm Center",
+    "feed_type": "news",
+    "type": "government-cert-advisories",
+    "type_label": "Government, CERT & Advisories",
+    "published": "2026-12-31T12:39:55+00:00",
+    "published_ts": 1798720795,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+    "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+    "summary_html": "<p></p><p>Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.</p>",
+    "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "feed_type": "news",
+    "type": "crypto-blockchain-security",
+    "type_label": "Crypto & Blockchain Security",
+    "published": "2026-12-31T12:30:00+00:00",
+    "published_ts": 1798720200,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+    "summary_html": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.\n\n\"We took",
+    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "source": "The Hacker News",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T11:54:01+00:00",
+    "published_ts": 1798718041,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "European banks shut off online services as cyberattacks surge",
+    "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+    "summary_html": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+    "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "source": "The Record",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T11:00:00+00:00",
+    "published_ts": 1798714800,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "WhatsApp Keeps the Text of Deleted Messages on Your Phone, Study Finds",
+    "summary": "When you delete a WhatsApp message, its text stays on your phone, a study from Cornell University found. Someone who gets hold of the unlocked phone and copies the app’s files can read it. It makes no difference how the message was deleted. The result was the same for messages removed one by one, whole chats, “Delete for everyone” and disappearing messages. The paper , by PhD student Andrés Fábrega, was published on 14 November at CCS, one of the main academic security conferences. We found no news coverage of it. It came up on 30 December in a Mastodon thread about deleted Signal messages that turned up in a police file. Signal had a much smaller version of the same problem, and has changed its code. WhatsApp, according to the paper, was “still assessing” the report.",
+    "summary_html": "<p>When you delete a WhatsApp message, its text stays on your phone, a study from Cornell University found. Someone who gets hold of the unlocked phone and copies the app’s files can read it.</p>\n<p>It makes no difference how the message was deleted. The result was the same for messages removed one by one, whole chats, “Delete for everyone” and disappearing messages.</p>\n<p><a href=\"https://dl.acm.org/doi/10.1145/3830454.3846753\">The paper</a>, by PhD student Andrés Fábrega, was published on 14 November at CCS, one of the main academic security conferences. We found no news coverage of it. It came up on 30 December in <a href=\"https://kolektiva.social/@cedar/117876551649441494\">a Mastodon thread</a> about deleted Signal messages that turned up in a police file.</p>\n<p>Signal had a much smaller version of the same problem, and has changed its code. WhatsApp, according to the paper, was “still assessing” the report.</p>",
+    "link": "https://www.privacyaffairs.com/whatsapp-deleted-messages-search-index/",
+    "source": "Privacy Affairs – Dark Web",
+    "feed_type": "news",
+    "type": "leaks-breaches",
+    "type_label": "Leaks & Breaches",
+    "published": "2026-12-31T10:57:11+00:00",
+    "published_ts": 1798714631,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.",
+    "summary_html": "<p>Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.</p>\n<p>The post <a href=\"https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/\">In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "source": "SecurityWeek – Data Breaches",
+    "feed_type": "news",
+    "type": "leaks-breaches",
+    "type_label": "Leaks & Breaches",
+    "published": "2026-12-31T10:47:21+00:00",
+    "published_ts": 1798714041,
+    "smart_groups": [
+      "Linux / Unix",
+      "Malware / Payloads",
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": true
+  },
+  {
+    "title": "US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration",
+    "summary": "US agencies warn that AI advances could weaken existing encryption and urge organizations to accelerate the shift to post-quantum cryptography. The US government is stepping up its push for post-quantum cryptography (PQC), warning that recent advances in artificial intelligence could put some widely used encryption algorithms at risk sooner than expected. In a new statement published on December 30, the National Institute of Standards and Technology (NIST) has reinforced an earlier warning from the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA) , calling on organizations to speed up the replacement of vulnerable cryptographic technologies. The warning follows a joint statement issued on December 2, which highlighted new mathematical capabilities demonstrated by advanced AI models developed by US companies. These so-called Super Intelligence (SI) frontier models have solved complex mathematical problems that had remained open for years. Their capabilities could have consequences for the cryptographic systems that protect communications, digital services, and critical infrastructure. The government isn’t claiming that AI models have already broken widely deployed encryption. However, it believes their growing ability to solve difficult mathematical problems could weaken the security assumptions behind some public-key cryptographic algorithms. The December 2 statement explained the technical concern: “The latest generation of SI models—so-called “frontier” models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics.” reads the joint advisory . “These problem-solving capabilities have real implications for the digital security systems—often referred to as “cryptographic” systems—that secure our communications systems and other digital infrastructure.” At the time, the US government stressed that these advances didn’t represent an immediate, widespread threat to existing cryptography. But it also warned that the rapid development of AI capabilities made cooperation between government agencies and the private sector increasingly important. The original statement was careful to distinguish between the risks already identified and the threats that could emerge as these technologies improve. “For decades, U.S. companies and governmental entities have successfully combatted cybercriminals and nation-states that seek to do harm to the American people.” continues the advisory. “Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use. Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.” The December 30 update doesn’t withdraw that assessment. Instead, it provides more specific technical guidance and raises the urgency of replacing certain algorithms, particularly those protecting sensitive information. The US government has identified four categories of cryptographic technologies that organizations should prioritize for migration to post-quantum standards: Digital Signature Algorithm (DSA) , an algorithm used to verify digital signatures and authenticate information. Deprecated Diffie-Hellman groups , including IKE groups 22, 23 and 24, which are used in key exchange protocols. Elliptic curve pairing-based cryptography , a family of techniques based on mathematical operations over elliptic curves. Prime-field elliptic curve cryptography , except for P-384 and P-521. Examples include ECDH P-256, ECDSA P-256 and Ed25519. The distinction between these technologies matters because the government doesn’t consider all of them equally exposed. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography represent the most urgent concerns and should be addressed immediately. Organizations should disable these algorithms or replace them with approved alternatives. Where immediate replacement isn’t possible, they should introduce compensating security controls to prevent attackers from exploiting the exposure until systems can be fully updated. Elliptic curve cryptography also needs to move to safer alternatives quickly, following NSA guidance and the recommendations published by NIST and CISA. The government is also asking organizations to consider the value of the systems they need to protect. High-value assets should receive priority when they use the same vulnerable algorithms and face comparable exposure. But the assessment shouldn’t stop there. Organizations should consider how long sensitive information needs to remain confidential, whether cryptographic keys support critical authentication and trust infrastructure, how exposed systems are to external attacks, and how much time they need to complete the migration. This last point is particularly important. Information stolen today could remain useful to an adversary for years, even if the encryption protecting it is eventually replaced. Protecting long-term sensitive information therefore requires organizations to consider the security of their cryptographic systems well before a practical attack becomes possible. NIST is also pointing organizations towards its existing post-quantum standards and revised cryptographic transition guidelines. Where a full migration cannot happen immediately, companies should move to algorithms that remain approved under NIST’s current guidance. For US national security systems, the recommendation is to adopt the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0). Organizations that cannot yet implement its algorithms should continue using CNSA 1.0 until the newer implementations become available in their environments. The government also makes clear that replacing cryptographic algorithms isn’t enough on its own. Organizations should maintain basic security practices, including regularly validating credentials and applying patches as vulnerabilities emerge. The broader effort builds on a series of US government initiatives to prepare national infrastructure for the post-quantum era. These include Executive Order 14412, signed by President Donald Trump in June 2026, titled “Securing the Nation Against Advanced Cryptographic Attacks.” The December 2 statement described the administration’s intention to strengthen cooperation between AI developers, cloud providers, semiconductor manufacturers and operators of critical infrastructure. “In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture. As SI capabilities have advanced, the Administration has further accelerated this effort to strengthen cryptographic protections through a coordinated, whole-of-government and whole-of-industry approach.” states the advisory. This cooperation is important because the security of digital infrastructure depends on technologies supplied by a relatively small number of major providers. Cloud services, communications networks, financial institutions, healthcare organizations and energy companies all need to prepare for changes in the cryptographic standards they rely on. The two government statements also highlight a broader concern: AI capabilities are advancing faster than traditional security planning cycles. Even without an immediate ability to defeat widely deployed encryption, new mathematical discoveries could shorten the time organizations have to replace vulnerable technologies. For companies, the practical message is clear. They shouldn’t wait for evidence of a successful attack against their cryptographic infrastructure before acting. They need to identify where the affected algorithms are used, assess the sensitivity of the information they protect, and prioritize systems where exposure and potential impact are highest. The NSA has published a separate Cybersecurity Advisory detailing immediate actions organizations should take to accelerate the transition. Together with NIST’s cryptographic transition guidance, it provides technical direction for organizations that need to start addressing these risks now. Follow me on Twitter: @securityaffairs and Facebook and Mastodon Pierluigi Paganini ( SecurityAffairs – hacking, Encryption)",
+    "summary_html": "<div></div>\nUS agencies warn that AI advances could weaken existing encryption and urge organizations to accelerate the shift to post-quantum cryptography.\n<p>The US government is stepping up its push for post-quantum cryptography (PQC), warning that recent advances in artificial intelligence could put some widely used encryption algorithms at risk sooner than expected. In a new statement published on December 30, the <a href=\"https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography\">National Institute of Standards and Technology (NIST)</a> has reinforced an <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/\">earlier warning from the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA)</a>, calling on organizations to speed up the replacement of vulnerable cryptographic technologies.</p>\n<p>The warning follows a joint statement issued on December 2, which highlighted new mathematical capabilities demonstrated by advanced AI models developed by US companies. These so-called Super Intelligence (SI) frontier models have solved complex mathematical problems that had remained open for years. Their capabilities could have consequences for the cryptographic systems that protect communications, digital services, and critical infrastructure.</p>\n<p>The government isn’t claiming that AI models have already broken widely deployed encryption. However, it believes their growing ability to solve difficult mathematical problems could weaken the security assumptions behind some public-key cryptographic algorithms.</p>\n<p>The December 2 statement explained the technical concern:</p>\n<p><em>“The latest generation of SI models—so-called “frontier” models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics.” reads the <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/\">joint advisory</a>. “These problem-solving capabilities have real implications for the digital security systems—often referred to as “cryptographic” systems—that secure our communications systems and other digital infrastructure.”</em></p>\n<p>At the time, the US government stressed that these advances didn’t represent an immediate, widespread threat to existing cryptography. But it also warned that the rapid development of AI capabilities made cooperation between government agencies and the private sector increasingly important.</p>\n<p>The original statement was careful to distinguish between the risks already identified and the threats that could emerge as these technologies improve.</p>\n<p><em>“For decades, U.S. companies and governmental entities have successfully combatted cybercriminals and nation-states that seek to do harm to the American people.” continues the advisory. “Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use. Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.”</em></p>\n<p>The December 30 update doesn’t withdraw that assessment. Instead, it provides more specific technical guidance and raises the urgency of replacing certain algorithms, particularly those protecting sensitive information.</p>\n<p>The US government has identified four categories of cryptographic technologies that organizations should prioritize for migration to post-quantum standards:</p>\n<ul>\n<li><strong>Digital Signature Algorithm (DSA)</strong>, an algorithm used to verify digital signatures and authenticate information.</li>\n<li><strong>Deprecated Diffie-Hellman groups</strong>, including IKE groups 22, 23 and 24, which are used in key exchange protocols.</li>\n<li><strong>Elliptic curve pairing-based cryptography</strong>, a family of techniques based on mathematical operations over elliptic curves.</li>\n<li><strong>Prime-field elliptic curve cryptography</strong>, except for P-384 and P-521. Examples include ECDH P-256, ECDSA P-256 and Ed25519.</li>\n</ul>\n<p>The distinction between these technologies matters because the government doesn’t consider all of them equally exposed. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography represent the most urgent concerns and should be addressed immediately.</p>\n<p>Organizations should disable these algorithms or replace them with approved alternatives. Where immediate replacement isn’t possible, they should introduce compensating security controls to prevent attackers from exploiting the exposure until systems can be fully updated.</p>\n<p>Elliptic curve cryptography also needs to move to safer alternatives quickly, following NSA guidance and the recommendations published by NIST and CISA.</p>\n<p>The government is also asking organizations to consider the value of the systems they need to protect. High-value assets should receive priority when they use the same vulnerable algorithms and face comparable exposure. But the assessment shouldn’t stop there.</p>\n<p>Organizations should consider how long sensitive information needs to remain confidential, whether cryptographic keys support critical authentication and trust infrastructure, how exposed systems are to external attacks, and how much time they need to complete the migration.</p>\n<p>This last point is particularly important. Information stolen today could remain useful to an adversary for years, even if the encryption protecting it is eventually replaced. Protecting long-term sensitive information therefore requires organizations to consider the security of their cryptographic systems well before a practical attack becomes possible.</p>\n<p>NIST is also pointing organizations towards its existing post-quantum standards and revised cryptographic transition guidelines. Where a full migration cannot happen immediately, companies should move to algorithms that remain approved under NIST’s current guidance.</p>\n<p>For US national security systems, the recommendation is to adopt the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0). Organizations that cannot yet implement its algorithms should continue using CNSA 1.0 until the newer implementations become available in their environments.</p>\n<p>The government also makes clear that replacing cryptographic algorithms isn’t enough on its own. Organizations should maintain basic security practices, including regularly validating credentials and applying patches as vulnerabilities emerge.</p>\n<p>The broader effort builds on a series of US government initiatives to prepare national infrastructure for the post-quantum era. These include Executive Order 14412, signed by President Donald Trump in June 2026, titled “Securing the Nation Against Advanced Cryptographic Attacks.”</p>\n<p>The December 2 statement described the administration’s intention to strengthen cooperation between AI developers, cloud providers, semiconductor manufacturers and operators of critical infrastructure.</p>\n<p><em>“In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture. As SI capabilities have advanced, the Administration has further accelerated this effort to strengthen cryptographic protections through a coordinated, whole-of-government and whole-of-industry approach.” states the advisory.</em></p>\n<p>This cooperation is important because the security of digital infrastructure depends on technologies supplied by a relatively small number of major providers. Cloud services, communications networks, financial institutions, healthcare organizations and energy companies all need to prepare for changes in the cryptographic standards they rely on.</p>\n<p>The two government statements also highlight a broader concern: AI capabilities are advancing faster than traditional security planning cycles. Even without an immediate ability to defeat widely deployed encryption, new mathematical discoveries could shorten the time organizations have to replace vulnerable technologies.</p>\n<p>For companies, the practical message is clear. They shouldn’t wait for evidence of a successful attack against their cryptographic infrastructure before acting. They need to identify where the affected algorithms are used, assess the sensitivity of the information they protect, and prioritize systems where exposure and potential impact are highest.</p>\n<p>The NSA has published a separate Cybersecurity Advisory detailing immediate actions organizations should take to accelerate the transition. Together with NIST’s cryptographic transition guidance, it provides technical direction for organizations that need to start addressing these risks now.</p>\n<p><strong>Follow me on Twitter:</strong> <a href=\"https://twitter.com/securityaffairs\"><strong>@securityaffairs</strong></a> <strong>and</strong> <a href=\"https://www.facebook.com/sec.affairs\"><strong>Facebook</strong></a> <strong>and</strong> <a href=\"https://infosec.exchange/@securityaffairs\"><strong>Mastodon</strong></a><strong></strong></p>\n<p><a href=\"http://www.linkedin.com/pub/pierluigi-paganini/b/742/559\"><strong>Pierluigi Paganini</strong></a><strong></strong></p>\n<p><strong>(</strong><a href=\"http://securityaffairs.co/wordpress/\"><strong>SecurityAffairs</strong></a> <strong>– hacking, Encryption)</strong></p>\n<p></p>",
+    "link": "https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html",
+    "source": "Security Affairs",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T10:35:00+00:00",
+    "published_ts": 1798713300,
+    "smart_groups": [
+      "Vulnerabilities / CVEs",
+      "Network / OT / ICS"
+    ],
+    "curated": true
+  },
+  {
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.",
+    "summary_html": "<p>CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.</p>\n<p>The post <a href=\"https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/\">Third VMware vCenter Flaw Flagged as Exploited in Two Months</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "source": "SecurityWeek",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T10:30:44+00:00",
+    "published_ts": 1798713044,
+    "smart_groups": [
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": true
+  },
+  {
+    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+    "summary_html": "<p></p><p>Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.</p>",
+    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "feed_type": "news",
+    "type": "crypto-blockchain-security",
+    "type_label": "Crypto & Blockchain Security",
+    "published": "2026-12-31T10:25:50+00:00",
+    "published_ts": 1798712750,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.",
+    "summary_html": "<p>Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/\">Zoho Customer Data Exfiltrated in Social Engineering Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "source": "SecurityWeek – Data Breaches",
+    "feed_type": "news",
+    "type": "leaks-breaches",
+    "type_label": "Leaks & Breaches",
+    "published": "2026-12-31T10:11:07+00:00",
+    "published_ts": 1798711867,
+    "smart_groups": [
+      "Phishing / Social Engineering"
+    ],
+    "curated": false
+  },
+  {
+    "title": "The QR Code Backlash Is Back",
+    "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
+    "summary_html": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
+    "link": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+    "source": "WIRED – Security",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T10:00:00+00:00",
+    "published_ts": 1798711200,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+    "summary_html": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThere is no evidence that the incident had any material impact, with no source code, customer or",
+    "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "source": "The Hacker News",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T08:51:31+00:00",
+    "published_ts": 1798707091,
+    "smart_groups": [],
+    "curated": true
+  },
+  {
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+    "summary_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T08:48:35+00:00",
+    "published_ts": 1798706915,
+    "smart_groups": [
+      "Exploit / PoC",
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": true,
+    "story_id": "538006770148",
+    "story_size": 7
+  },
+  {
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+    "summary_html": "<p></p><p>US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.</p>",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "feed_type": "news",
+    "type": "crypto-blockchain-security",
+    "type_label": "Crypto & Blockchain Security",
+    "published": "2026-12-31T08:38:29+00:00",
+    "published_ts": 1798706309,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+    "summary_html": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+    "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "source": "The Hacker News",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T08:34:19+00:00",
+    "published_ts": 1798706059,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.",
+    "summary_html": "<p>Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.</p>\n<p>The post <a href=\"https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/\">US Government Names Crypto Algorithms at Risk From AI Discoveries</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "source": "SecurityWeek",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T08:33:19+00:00",
+    "published_ts": 1798705999,
+    "smart_groups": [],
+    "curated": false
+  },
+  {
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
+    "summary_html": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "source": "BleepingComputer – Cybercrime",
+    "feed_type": "news",
+    "type": "cybercrime-underground",
+    "type_label": "Cybercrime & Underground",
+    "published": "2026-12-31T08:15:23+00:00",
+    "published_ts": 1798704923,
+    "smart_groups": [
+      "Linux / Unix",
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": false,
+    "story_id": "2751556a0530",
+    "story_size": 2
+  },
+  {
     "title": "Chicane: Open-source deception proxy for AI attackers",
     "summary": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 200 OK. An agent that requests /.env, a configuration file that often … More →",
     "summary_html": "<p>Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 200 OK. An agent that requests /.env, a configuration file that often … <a href=\"https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/\">More <span>→</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/\">Chicane: Open-source deception proxy for AI attackers</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
@@ -12,22 +585,6 @@
     "published_ts": 1798696849,
     "smart_groups": [],
     "curated": true
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "summary_html": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph.com News",
-    "feed_type": "news",
-    "type": "crypto-blockchain-security",
-    "type_label": "Crypto & Blockchain Security",
-    "published": "2026-12-31T06:00:00+00:00",
-    "published_ts": 1798696800,
-    "smart_groups": [
-      "Crypto / Web3"
-    ],
-    "curated": false
   },
   {
     "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
@@ -116,6 +673,23 @@
     "curated": false
   },
   {
+    "title": "New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates",
+    "summary": "New RPG Stealer macOS malware uses fake Chrome updates to steal passwords, cryptocurrency wallet data and developer credentials, and hijack sessions.",
+    "summary_html": "New RPG Stealer macOS malware uses fake Chrome updates to steal passwords, cryptocurrency wallet data and developer credentials, and hijack sessions.",
+    "link": "https://hackread.com/new-rpg-stealer-mac-malware-google-chrome-updates/",
+    "source": "HackRead",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T01:50:37+00:00",
+    "published_ts": 1798681837,
+    "smart_groups": [
+      "Malware / Payloads",
+      "Crypto / Web3"
+    ],
+    "curated": false
+  },
+  {
     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
     "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
     "summary_html": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
@@ -131,7 +705,7 @@
     ],
     "curated": false,
     "story_id": "f4e48ab6d466",
-    "story_size": 2,
+    "story_size": 3,
     "story_primary": true,
     "story_others": [
       {
@@ -139,6 +713,12 @@
         "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
         "link": "https://cybersecuritynews.com/zoho-data-breach/",
         "published_ts": 1798685079
+      },
+      {
+        "source": "BleepingComputer – Cybercrime",
+        "title": "Zoho confirms data breach after hackers compromise employee accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "published_ts": 1798728330
       }
     ]
   },
@@ -155,6 +735,24 @@
     "published_ts": 1798679653,
     "smart_groups": [],
     "curated": false
+  },
+  {
+    "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+    "summary": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
+    "summary_html": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
+    "link": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
+    "source": "HackRead",
+    "feed_type": "news",
+    "type": "security-news-media",
+    "type_label": "Security News & Media",
+    "published": "2026-12-31T01:01:38+00:00",
+    "published_ts": 1798678898,
+    "smart_groups": [
+      "Vulnerabilities / CVEs"
+    ],
+    "curated": true,
+    "story_id": "3cefd144deb0",
+    "story_size": 5
   },
   {
     "title": "NSA names cryptographic algorithms at risk from AI advances",
@@ -979,7 +1577,7 @@
     ],
     "curated": true,
     "story_id": "538006770148",
-    "story_size": 4
+    "story_size": 7
   },
   {
     "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
@@ -1705,7 +2303,7 @@
     ],
     "curated": true,
     "story_id": "3cefd144deb0",
-    "story_size": 3
+    "story_size": 5
   },
   {
     "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
@@ -2157,7 +2755,7 @@
     ],
     "curated": true,
     "story_id": "3cefd144deb0",
-    "story_size": 3
+    "story_size": 5
   },
   {
     "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
@@ -2300,7 +2898,7 @@
     "smart_groups": [],
     "curated": false,
     "story_id": "3cefd144deb0",
-    "story_size": 3,
+    "story_size": 5,
     "story_primary": true,
     "story_others": [
       {
@@ -2314,6 +2912,18 @@
         "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
         "link": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
         "published_ts": 1798578683
+      },
+      {
+        "source": "HackRead",
+        "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+        "link": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
+        "published_ts": 1798678898
+      },
+      {
+        "source": "Cyber Security News (FeedBurner)",
+        "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+        "link": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+        "published_ts": 1798708169
       }
     ]
   },
@@ -2725,7 +3335,7 @@
     ],
     "curated": true,
     "story_id": "538006770148",
-    "story_size": 4
+    "story_size": 7
   },
   {
     "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
@@ -2879,7 +3489,7 @@
     ],
     "curated": true,
     "story_id": "538006770148",
-    "story_size": 4
+    "story_size": 7
   },
   {
     "title": "The Worst Hacks of 2026",
@@ -2910,7 +3520,18 @@
       "Vulnerabilities / CVEs",
       "Linux / Unix"
     ],
-    "curated": true
+    "curated": true,
+    "story_id": "2751556a0530",
+    "story_size": 2,
+    "story_primary": true,
+    "story_others": [
+      {
+        "source": "BleepingComputer – Cybercrime",
+        "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+        "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "published_ts": 1798704923
+      }
+    ]
   },
   {
     "title": "Lido plans January governance vote for post-quantum staking transition",
@@ -4340,7 +4961,7 @@
     ],
     "curated": true,
     "story_id": "538006770148",
-    "story_size": 4,
+    "story_size": 7,
     "story_primary": true,
     "story_others": [
       {
@@ -4360,6 +4981,24 @@
         "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "published_ts": 1798632000
+      },
+      {
+        "source": "The Hacker News",
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "published_ts": 1798706915
+      },
+      {
+        "source": "Cyber Security News (FeedBurner)",
+        "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "published_ts": 1798715299
+      },
+      {
+        "source": "Security Affairs",
+        "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+        "link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "published_ts": 1798728722
       }
     ]
   },
@@ -18170,9 +18809,7 @@
     "smart_groups": [
       "Data Breaches / Leaks"
     ],
-    "curated": false,
-    "story_id": "5707298eb35a",
-    "story_size": 2
+    "curated": false
   },
   {
     "title": "Vestiaire Collective : fuite de données d’anciens clients",
@@ -21691,9 +22328,7 @@
       "Windows / Microsoft",
       "Phishing / Social Engineering"
     ],
-    "curated": false,
-    "story_id": "5ba57fb4012e",
-    "story_size": 2
+    "curated": false
   },
   {
     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
